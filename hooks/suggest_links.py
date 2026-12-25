@@ -8,7 +8,7 @@ import re
 from urllib.parse import quote
 
 # Site path -> path in the repo, for files linked into docs/ under another name.
-RENAMED = {"tracker.md": "README.md", "themes.md": "THEMES.md", "index.md": "docs/index.md"}
+RENAMED = {"tracker.md": "README.md", "themes.md": "THEMES.md", "index.md": "docs/index.md", "how-to-help.md": "docs/how-to-help.md"}
 
 
 def _repo_path(src_uri: str) -> str:

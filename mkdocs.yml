@@ -1,6 +1,7 @@
 site_name: Project 2029 — Open Draft
 site_description: A chapter-by-chapter response to Project 2025. First draft, open for suggestions.
 # Repo lives under the project2029-plan organization.
+site_url: https://project2029-plan.github.io/project2029/
 repo_url: https://github.com/project2029-plan/project2029
 repo_name: project2029
 copyright: Text licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quote it, share it, build on it, with credit.
@@ -34,6 +35,7 @@ watch:
 
 hooks:
   - hooks/suggest_links.py
+  - hooks/home_page.py
 
 # Hypothesis: readers highlight any passage and comment in the margin.
 extra_javascript:
@@ -47,6 +49,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - How to help: how-to-help.md
   - Status tracker: tracker.md
   - Themes: themes.md
   - Introduction: drafts/00-introduction.md

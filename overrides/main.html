@@ -1,11 +1,24 @@
 {% extends "base.html" %}
 {% block announce %}
   <strong>First draft, open for edits.</strong> Every page can be edited, commented on, or annotated.
-  <a href="{{ 'index.html#how-to-suggest-changes' | url }}">How to help</a>
+  <a href="{{ 'how-to-help/' | url }}">How to help</a>
 {% endblock %}
 {% block extrahead %}
   <style>
     .suggest-bar { font-size: .8rem; padding: .4rem .7rem; border-left: 3px solid var(--md-primary-fg-color);
                    background: var(--md-code-bg-color); }
+    .home-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2.5rem; align-items: start; }
+    .home-figure { position: sticky; top: 4.5rem; margin: 0; }
+    .home-figure img { width: 100%; border-radius: 4px; }
+    .home-figure figcaption { font-size: .95rem; line-height: 1.45; margin-top: .6rem; }
+    .home-figure .credit { display: block; font-size: .7rem; color: var(--md-default-fg-color--light); margin-top: .5rem; }
+    .home-totals { font-size: .8rem; color: var(--md-default-fg-color--light); margin: 0 0 1rem; }
+    .home-toc h3 { margin: 1.4rem 0 .3rem; font-size: .9rem; text-transform: uppercase; letter-spacing: .03em; }
+    .home-toc ul { list-style: none; margin: 0; padding: 0; }
+    .home-toc li { margin: 0 0 .55rem; padding: 0; }
+    .home-toc li a { font-weight: 600; }
+    .home-toc .stats { display: block; font-size: .72rem; color: var(--md-default-fg-color--light); }
+    .home-toc .legend { font-size: .7rem; color: var(--md-default-fg-color--light); margin-top: 1.5rem; }
+    @media (max-width: 60em) { .home-grid { grid-template-columns: 1fr; } .home-figure { position: static; order: -1; } }
   </style>
 {% endblock %}

@@ -1,0 +1,238 @@
+"""Build the home page: the contents list with stats for each item, and the picture.
+
+Stats, worked out each time the site builds:
+  authors        distinct people in the file's git history
+  open comments  open `reader-comment` issues naming the page, plus Hypothesis annotations on it
+  words          words in the file
+
+Network lookups (GitHub, Hypothesis) never break the build: if one fails, that number shows as "–".
+"""
+import html
+import json
+import os
+import re
+import subprocess
+import time
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+from suggest_links import RENAMED  # same site-path -> repo-path map as the edit links
+
+PLACEHOLDER = re.compile(r"<!-- HOME_PAGE:.*?-->", re.S)
+CAPTION = (
+    "Ask not what your country can do for you, instead ask what you can do for your country: "
+    "A plan for what our Government can do for our country in 2029."
+)
+SKIP = {"index.md", "how-to-help.md"}          # not part of the document
+WORKING = {"tracker.md", "themes.md"}          # listed last, under "Working documents"
+PHOTO = "assets/capitol-night.jpg"
+CREDIT = (
+    'Photo: the U.S. Capitol at night, January 2006, by '
+    '<a href="https://commons.wikimedia.org/wiki/File:US_Capitol_Building_at_night_Jan_2006.jpg">Diliff</a>, '
+    "public domain, via Wikimedia Commons."
+)
+NETWORK_TTL = 600  # seconds; `mkdocs serve` rebuilds on every save, so don't re-ask each time
+
+_state = {"rows": None, "net": {}, "net_time": 0.0}
+
+
+# ---------- stats ----------
+
+def _words(path):
+    try:
+        text = open(path, encoding="utf-8").read()
+    except OSError:
+        return 0
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
+    text = re.sub(r"\]\([^)]*\)", "]", text)  # drop link targets, keep link text
+    return len(re.findall(r"[A-Za-z0-9][\w'’.-]*", text))
+
+
+def _authors(root, repo_path):
+    try:
+        out = subprocess.run(
+            ["git", "log", "--follow", "--format=%ae", "--", repo_path],
+            cwd=root, capture_output=True, text=True, timeout=20, check=True,
+        ).stdout
+    except (OSError, subprocess.SubprocessError):
+        return None
+    emails = {e.strip().lower() for e in out.splitlines() if e.strip()}
+    return len(emails) or None
+
+
+def _get_json(url, headers=None, timeout=5):
+    req = urllib.request.Request(url, headers={"User-Agent": "project2029-site", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.load(r)
+
+
+def _github_token():
+    tok = os.environ.get("GITHUB_TOKEN")
+    if tok:
+        return tok
+    try:
+        return subprocess.run(["gh", "auth", "token"], capture_output=True, text=True,
+                              timeout=10, check=True).stdout.strip() or None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def _open_issue_counts(repo_url):
+    """{repo path: number of open reader-comment issues}, or None if GitHub can't be reached."""
+    m = re.match(r"https://github\.com/([^/]+/[^/]+)", repo_url.rstrip("/"))
+    if not m:
+        return None
+    headers = {"Accept": "application/vnd.github+json"}
+    tok = _github_token()
+    if tok:
+        headers["Authorization"] = f"Bearer {tok}"
+    counts, page = {}, 1
+    try:
+        while True:
+            items = _get_json(
+                f"https://api.github.com/repos/{m.group(1)}/issues"
+                f"?state=open&labels=reader-comment&per_page=100&page={page}", headers)
+            for it in items:
+                if "pull_request" in it:
+                    continue
+                found = re.search(r"###\s*Page\s+(\S+)", it.get("body") or "")
+                if found:
+                    counts[found.group(1)] = counts.get(found.group(1), 0) + 1
+            if len(items) < 100:
+                return counts
+            page += 1
+    except Exception:
+        return None
+
+
+def _annotation_count(page_url):
+    q = urllib.parse.urlencode({"uri": page_url, "limit": 0})
+    return _get_json(f"https://api.hypothes.is/api/search?{q}").get("total", 0)
+
+
+def _network_stats(config, rows):
+    now = time.time()
+    if _state["net"] and now - _state["net_time"] < NETWORK_TTL:
+        return _state["net"]
+    issues = _open_issue_counts(config["repo_url"])
+    site = (config.get("site_url") or "").rstrip("/") + "/"
+    notes = {}
+    if site != "/":
+        def one(row):
+            try:
+                return row["src"], _annotation_count(site + row["url"])
+            except Exception:
+                return row["src"], None
+        with ThreadPoolExecutor(8) as pool:
+            notes = dict(pool.map(one, rows))
+    _state["net"] = {"issues": issues, "notes": notes}
+    _state["net_time"] = now
+    return _state["net"]
+
+
+# ---------- contents ----------
+
+def _title(path, fallback):
+    try:
+        for line in open(path, encoding="utf-8"):
+            if line.startswith("# "):
+                return line[2:].strip()
+    except OSError:
+        pass
+    return fallback
+
+
+def on_nav(nav, config, files):
+    root = os.path.dirname(config["config_file_path"])
+    groups, rows = [], []
+
+    def add(page, group):
+        src = page.file.src_uri
+        if src in SKIP:
+            return
+        repo_path = RENAMED.get(src, src)
+        row = {
+            "src": src,
+            "repo_path": repo_path,
+            "url": page.url,
+            "title": page.title if src in RENAMED else _title(page.file.abs_src_path, page.title or src),
+            "words": _words(page.file.abs_src_path),
+            "authors": _authors(root, repo_path),
+        }
+        group[1].append(row)
+        rows.append(row)
+
+    loose, working = (None, []), ("Working documents", [])
+    groups.append(loose)
+    for item in nav.items:
+        if item.is_page:
+            add(item, working if item.file.src_uri in WORKING else loose)
+        elif item.is_section:
+            group = (item.title, [])
+            groups.append(group)
+            for child in item.children:
+                if child.is_page:
+                    add(child, group)
+    groups.append(working)
+    _state["rows"] = (groups, rows)
+    return nav
+
+
+def _n(value, word):
+    if value is None:
+        return f"– {word}s"
+    return f"{value:,} {word}{'' if value == 1 else 's'}"
+
+
+def on_page_markdown(markdown, page, config, files):
+    if page.file.src_uri != "index.md" or not PLACEHOLDER.search(markdown):
+        return markdown
+    groups, rows = _state["rows"]
+    net = _network_stats(config, rows)
+    issues, notes = net["issues"], net["notes"]
+
+    def comments(row):
+        i = None if issues is None else issues.get(row["repo_path"], 0)
+        a = notes.get(row["src"])
+        if i is None and a is None:
+            return None
+        return (i or 0) + (a or 0)
+
+    out = ['<div class="home-grid">', '<nav class="home-toc" aria-label="Contents">']
+    total_words = sum(r["words"] for r in rows)
+    all_comments = [comments(r) for r in rows]
+    known = [c for c in all_comments if c is not None]
+    out.append(
+        f'<p class="home-totals">{len(rows)} documents · {total_words:,} words · '
+        f'{_n(sum(known) if known else None, "open comment")}</p>'
+    )
+    for title, items in groups:
+        if not items:
+            continue
+        if title:
+            out.append(f"<h3>{html.escape(title)}</h3>")
+        out.append("<ul>")
+        for r in items:
+            stats = " · ".join([
+                _n(r["authors"], "author"), _n(comments(r), "open comment"), _n(r["words"], "word"),
+            ])
+            out.append(
+                f'<li><a href="{html.escape(r["url"])}">{html.escape(r["title"])}</a>'
+                f'<span class="stats">{stats}</span></li>'
+            )
+        out.append("</ul>")
+    out.append(
+        '<p class="legend">Authors: people whose edits are in the page\'s history. '
+        "Open comments: reader comments not yet resolved, plus margin annotations. "
+        'Numbers update each time the site rebuilds. <a href="how-to-help/">How to help</a></p>'
+    )
+    out.append("</nav>")
+    out.append(
+        f'<figure class="home-figure"><img src="{PHOTO}" '
+        'alt="The United States Capitol at night, lit up, with the American flag flying below the dome">'
+        f"<figcaption><em>{html.escape(CAPTION)}</em>"
+        f'<span class="credit">{CREDIT}</span></figcaption></figure>'
+    )
+    out.append("</div>")
+    return PLACEHOLDER.sub("\n".join(out), markdown)
