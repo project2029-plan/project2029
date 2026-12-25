@@ -24,6 +24,14 @@ theme:
       primary: indigo
       toggle: { icon: material/weather-sunny, name: Light mode }
 
+# Live preview: reload when the real files change (docs/ only links to them).
+watch:
+  - drafts
+  - research
+  - README.md
+  - THEMES.md
+  - hooks
+
 hooks:
   - hooks/suggest_links.py
 
