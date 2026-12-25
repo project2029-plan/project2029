@@ -1,0 +1,44 @@
+"""Point each page's edit and comment links at the real file in the repo.
+
+The site reads drafts through symlinks in docs/, so MkDocs's own edit links would
+point at docs/drafts/..., which GitHub can't edit. This maps them back, and adds a
+"Suggest an edit / Comment" line under each page's title.
+"""
+import re
+from urllib.parse import quote
+
+# Site path -> path in the repo, for files linked into docs/ under another name.
+RENAMED = {"tracker.md": "README.md", "themes.md": "THEMES.md", "index.md": "docs/index.md"}
+
+
+def _repo_path(src_uri: str) -> str:
+    return RENAMED.get(src_uri, src_uri)
+
+
+def on_page_markdown(markdown, page, config, files):
+    repo = config["repo_url"].rstrip("/")
+    path = _repo_path(page.file.src_uri)
+    page.edit_url = f"{repo}/edit/main/{path}"
+
+    if page.file.src_uri == "index.md":
+        return markdown
+
+    title = page.title or path
+    m = re.match(r"(Chapter \d+|Introduction|Appendix)", title)
+    tag = m.group(1) if m else title.split(":")[0][:40]
+    comment_url = (
+        f"{repo}/issues/new?template=comment.yml"
+        f"&title={quote(f'[{tag}] ')}&chapter={quote(path)}"
+    )
+    bar = (
+        f'\n\n<p class="suggest-bar">'
+        f'<a href="{page.edit_url}">✎ Suggest an edit</a> · '
+        f'<a href="{comment_url}">💬 Comment on this page</a> · '
+        f"or highlight any passage to annotate it</p>\n\n"
+    )
+    # Put the bar right after the first H1, or at the top if there is none.
+    lines = markdown.split("\n")
+    for i, line in enumerate(lines):
+        if line.startswith("# "):
+            return "\n".join(lines[: i + 1]) + bar + "\n".join(lines[i + 1 :])
+    return bar + markdown

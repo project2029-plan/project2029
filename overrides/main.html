@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block announce %}
+  <strong>First draft, open for edits.</strong> Every page can be edited, commented on, or annotated.
+  <a href="{{ 'index.html#how-to-suggest-changes' | url }}">How to help</a>
+{% endblock %}
+{% block extrahead %}
+  <style>
+    .suggest-bar { font-size: .8rem; padding: .4rem .7rem; border-left: 3px solid var(--md-primary-fg-color);
+                   background: var(--md-code-bg-color); }
+  </style>
+{% endblock %}

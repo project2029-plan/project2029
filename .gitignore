@@ -1,0 +1,6 @@
+# Heritage's copyrighted book: kept local only, never pushed
+source/
+# Built site and local tooling
+site/
+.venv/
+__pycache__/

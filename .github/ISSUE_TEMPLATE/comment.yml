@@ -1,0 +1,37 @@
+name: Comment on a chapter
+description: Flag an error, send a source, or suggest an idea for one page.
+labels: ["reader-comment"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Page
+      description: Filled in for you when you come from the site.
+      placeholder: drafts/05-homeland-security.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of comment is this?
+      options:
+        - Factual correction
+        - A source for a [VERIFY]
+        - A view on a [DECIDE]
+        - Wording or clarity
+        - Policy idea or objection
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: Quote the passage you mean if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to primary sources (statute, filing, data, original reporting) if you have them.

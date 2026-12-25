@@ -1,0 +1,87 @@
+site_name: Project 2029 — Open Draft
+site_description: A chapter-by-chapter response to Project 2025. First draft, open for suggestions.
+# REPO_OWNER is filled in once the GitHub organization exists.
+repo_url: https://github.com/REPO_OWNER/project2029
+repo_name: project2029
+edit_uri: edit/main/
+
+theme:
+  name: material
+  custom_dir: overrides
+  features:
+    - content.action.edit
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - scheme: slate
+      primary: indigo
+      toggle: { icon: material/weather-sunny, name: Light mode }
+
+hooks:
+  - hooks/suggest_links.py
+
+# Hypothesis: readers highlight any passage and comment in the margin.
+extra_javascript:
+  - https://hypothes.is/embed.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: { permalink: true }
+
+nav:
+  - Home: index.md
+  - Status tracker: tracker.md
+  - Themes: themes.md
+  - Introduction: drafts/00-introduction.md
+  - "Section 1: Taking the Reins of Government":
+      - drafts/01-white-house-office.md
+      - drafts/02-executive-office-of-the-president.md
+      - drafts/03-central-personnel-agencies.md
+  - "Section 2: The Common Defense":
+      - drafts/04-defense.md
+      - drafts/05-homeland-security.md
+      - drafts/06-state.md
+      - drafts/07-intelligence-community.md
+      - drafts/08-media-agencies.md
+      - drafts/09-usaid.md
+  - "Section 3: The General Welfare":
+      - drafts/10-agriculture.md
+      - drafts/11-education.md
+      - drafts/12-energy.md
+      - drafts/13-epa.md
+      - drafts/14-hhs.md
+      - drafts/15-hud.md
+      - drafts/16-interior.md
+      - drafts/17-justice.md
+      - drafts/18-labor.md
+      - drafts/19-transportation.md
+      - drafts/20-veterans-affairs.md
+  - "Section 4: The Economy":
+      - drafts/21-commerce.md
+      - drafts/22-treasury.md
+      - drafts/23-export-import-bank.md
+      - drafts/24-federal-reserve.md
+      - drafts/25-small-business-administration.md
+      - drafts/26-trade.md
+  - "Section 5: Independent Regulatory Agencies":
+      - drafts/27-financial-regulators.md
+      - drafts/28-fcc.md
+      - drafts/29-fec.md
+      - drafts/30-ftc.md
+  - "Section 6: What Project 2025 Ignored":
+      - drafts/31-courts.md
+  - Papers and appendices:
+      - drafts/appendix-power-vs-limits.md
+      - drafts/standalone-power-of-the-purse.md
+      - drafts/standalone-prosecution-branch.md
+      - drafts/standalone-mission-accountability.md
+  - Research:
+      - research/ch05-studies.md
