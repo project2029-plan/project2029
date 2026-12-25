@@ -337,7 +337,7 @@ swings, build time, decommissioning, and waste for the rest.
 2. **Measure everything against solar.** It's the yardstick for every new plant, and the order of
    choice above decides the rest.
 3. **Congress sets the national goals; states and utilities decide how to meet them** (Ch. 11). But
-   every state and utility is measured by the same national tests (item @SC@), and nobody opts out
+   every state and utility is measured by the same national tests (item 24), and nobody opts out
    of being measured.
 4. **No picking winners by politics.** No award canceled because of how a state voted, no plant
    ordered open without a real emergency, no permitted project stopped on a whim (agrees with
@@ -383,16 +383,16 @@ swings, build time, decommissioning, and waste for the rest.
 
 ### B. Repair the damage already done
 
-1. **Bring back the staff,** with a right of return for those pushed out (Ch. 3).
-2. **Families don't pay for unlawful orders.** Customers aren't charged for the costs of emergency
+7. **Bring back the staff,** with a right of return for those pushed out (Ch. 3).
+8. **Families don't pay for unlawful orders.** Customers aren't charged for the costs of emergency
    orders a court finds unlawful; the Treasury covers them. Today the energy regulator lets these
    costs be spread across whole regions, as it did for Campbell and for Pennsylvania's Eddystone
    plant.
    ([Utility Dive](https://utilitydive.com/news/ferc-doe-miso-cost-allocation-campbell-power-plant/802216))
-3. **Accountability, ranked** (Ch. 4): canceling awards by how a state voted broke the Constitution.
+9. **Accountability, ranked** (Ch. 4): canceling awards by how a state voted broke the Constitution.
    Carrying out such an order is bad, giving it is worse, and covering it up is worst, with
    prosecution through the independent prosecution branch (`standalone-prosecution-branch.md`).
-4. **Fill the data gaps.** Re-run the canceled energy reports so the record of these years is kept.
+10. **Fill the data gaps.** Re-run the canceled energy reports so the record of these years is kept.
 
 ### C. Repair the holes (structural fixes)
 
@@ -400,79 +400,79 @@ swings, build time, decommissioning, and waste for the rest.
 a plant to run in a war or sudden emergency. It has been used to keep a plant open for well over a
 year, 90 days at a time.
 
-5. **Emergencies end.** A 202(c) order lasts 90 days and can be renewed once, and only with
-   documented evidence from the grid operator and NERC. Anything longer needs FERC approval on the
-   record, with the cost paid by the Treasury, not by families. This is an amendment to section
-   202(c) of the Federal Power Act.
-6. **Energy emergency declarations expire in 60 days** unless Congress approves. Project 2025 proposed
-   the same rule for education emergencies (Ch. 11, p. 323).
+11. **Emergencies end.** A 202(c) order lasts 90 days and can be renewed once, and only with
+    documented evidence from the grid operator and NERC. Anything longer needs FERC approval on the
+    record, with the cost paid by the Treasury, not by families. This is an amendment to section
+    202(c) of the Federal Power Act.
+12. **Energy emergency declarations expire in 60 days** unless Congress approves. Project 2025 proposed
+    the same rule for education emergencies (Ch. 11, p. 323).
 
 **Hole 2: Awards canceled for politics.**
 
-7. **No canceling an award except for the grantee's own failure,** with notice and a chance to fix
-   it. Equal treatment of every state is written into law, not left to a lawsuit
-   (`standalone-power-of-the-purse.md`).
+13. **No canceling an award except for the grantee's own failure,** with notice and a chance to fix
+    it. Equal treatment of every state is written into law, not left to a lawsuit
+    (`standalone-power-of-the-purse.md`).
 
 **Hole 3: A permit means nothing if it can be pulled mid-construction.** Project 2025 complains that
 delays and litigation make developers cancel pipelines (p. 407). The same uncertainty now hits
 wind farms.
 
-8. **Permit certainty, for every kind of project.** Once permitted, a project can be halted only for
-   a specific safety or legal finding, using the narrowest fix that works. A project halted
-   unlawfully is compensated. This protects pipelines and wind farms alike, and it's the deal both
-   parties can make.
+14. **Permit certainty, for every kind of project.** Once permitted, a project can be halted only for
+    a specific safety or legal finding, using the narrowest fix that works. A project halted
+    unlawfully is compensated. This protects pipelines and wind farms alike, and it's the deal both
+    parties can make.
 
 **Hole 4: Energy and nuclear safety regulators serve at the President's pleasure.** After *Trump
 v. Slaughter*, the commissioners who set wholesale power rates and those who license nuclear
 reactors can be fired for any reason. One NRC commissioner already was.
 
-9. **Protect the regulators by design, since tenure can't** (THEMES.md #12, #15):
-   multi-member commissions of experts chosen by their peers (THEMES.md #15) with staggered terms,
-   decisions made on the public
-   record and reviewable in court, and a plain law that no one is fired to change the mission
-   (THEMES.md #12); if the Court strikes that down, Congress changes the Court (Ch. 31). A
-   nuclear safety regulator that can be fired for a safety ruling isn't a safety regulator.
-   - **Legal questions to plan for.** *Slaughter* overruled *Humphrey's Executor* for agencies that
-     wield executive power, and the same day the Court left the Federal Reserve outside that rule
-     (*Trump v. Cook*). Whether FERC and the NRC fall on the FTC's side or the Fed's hasn't been
-     decided.
-     ([DLA Piper](https://www.dlapiper.com/en-us/insights/publications/2026/07/supreme-court-overrules-humphreys-executor-upholds-federal-reserve-independence))
+15. **Protect the regulators by design, since tenure can't** (THEMES.md #12, #15):
+    multi-member commissions of experts chosen by their peers (THEMES.md #15) with staggered terms,
+    decisions made on the public
+    record and reviewable in court, and a plain law that no one is fired to change the mission
+    (THEMES.md #12); if the Court strikes that down, Congress changes the Court (Ch. 31). A
+    nuclear safety regulator that can be fired for a safety ruling isn't a safety regulator.
+    - **Legal questions to plan for.** *Slaughter* overruled *Humphrey's Executor* for agencies that
+      wield executive power, and the same day the Court left the Federal Reserve outside that rule
+      (*Trump v. Cook*). Whether FERC and the NRC fall on the FTC's side or the Fed's hasn't been
+      decided.
+      ([DLA Piper](https://www.dlapiper.com/en-us/insights/publications/2026/07/supreme-court-overrules-humphreys-executor-upholds-federal-reserve-independence))
 
 **Hole 5: The numbers can be switched off.**
 
-10. **An independent energy statistics agency,** like the education statistics agency (Ch. 11): a
-   head serving a fixed term, a protected budget, and a release schedule in law. It publishes the
-   regular report on every federal energy subsidy that Project 2025 asked for (p. 388): oil, gas,
-   coal, nuclear, wind, and solar alike.
+16. **An independent energy statistics agency,** like the education statistics agency (Ch. 11): a
+    head serving a fixed term, a protected budget, and a release schedule in law. It publishes the
+    regular report on every federal energy subsidy that Project 2025 asked for (p. 388): oil, gas,
+    coal, nuclear, wind, and solar alike.
 
 **Hole 6: Big users shift their costs onto families.**
 
-11. **Large loads pay their own way.** A data center or other giant new user pays the full cost of the
-   generation and grid upgrades it requires, and can't pass them to households. FERC sets the rule
-   for wholesale markets; states set it for retail rates (agrees with p. 403).
+17. **Large loads pay their own way.** A data center or other giant new user pays the full cost of the
+    generation and grid upgrades it requires, and can't pass them to households. FERC sets the rule
+    for wholesale markets; states set it for retail rates (agrees with p. 403).
 
 **Hole 7: Monopoly utilities face no real test.** Most families buy power from a regulated monopoly.
 It typically earns a return on what it builds, which pushes it toward building over cheaper
 fixes, and nobody measures it against a national standard.
 
-12. **Every utility on the ladder.** Every monopoly function follows the Ch. 10 escalation ladder:
-   1. **A public scorecard:** each utility is measured on the national tests (bills, outages,
-      connection speed, the share of solar it connects).
-   2. **Enforce fair rates.**
-   3. **Pay for results, not for building:** earnings tied to the scorecard, not to how much capital
-      it spends. Hawaii moved its utilities to this model in 2020, and Illinois began in 2021.
-      ([Hawaii PUC](https://puc.hawaii.gov/energy/pbr/overview-of-the-pbr-framework/);
-      [NCSL](https://www.ncsl.org/energy/performance-based-regulation-harmonizing-electric-utility-priorities-and-state-policy))
-   4. **Break it up:** separate the wires from the power plants.
-   5. **Public control as a last resort,** authorized by Congress. More than one in four Americans
-      already get power from a public or cooperative utility: about 55 million from public power
-      and 42 million from co-ops. The Tennessee Valley Authority has been federal since 1933.
-      ([APPA](https://www.publicpower.org/public-power);
-      [NRECA](https://www.electric.coop/electric-cooperative-fact-sheet))
+18. **Every utility on the ladder.** Every monopoly function follows the Ch. 10 escalation ladder:
+    1. **A public scorecard:** each utility is measured on the national tests (bills, outages,
+       connection speed, the share of solar it connects).
+    2. **Enforce fair rates.**
+    3. **Pay for results, not for building:** earnings tied to the scorecard, not to how much capital
+       it spends. Hawaii moved its utilities to this model in 2020, and Illinois began in 2021.
+       ([Hawaii PUC](https://puc.hawaii.gov/energy/pbr/overview-of-the-pbr-framework/);
+       [NCSL](https://www.ncsl.org/energy/performance-based-regulation-harmonizing-electric-utility-priorities-and-state-policy))
+    4. **Break it up:** separate the wires from the power plants.
+    5. **Public control as a last resort,** authorized by Congress. More than one in four Americans
+       already get power from a public or cooperative utility: about 55 million from public power
+       and 42 million from co-ops. The Tennessee Valley Authority has been federal since 1933.
+       ([APPA](https://www.publicpower.org/public-power);
+       [NRECA](https://www.electric.coop/electric-cooperative-fact-sheet))
 
-   States keep their say over retail rates. Where the national test says a utility is failing and
-   the state says it's fine, that conflict goes on the record and gets a closer look by Congress
-   and the regulator, not a quiet pass.
+    States keep their say over retail rates. Where the national test says a utility is failing and
+    the state says it's fine, that conflict goes on the record and gets a closer look by Congress
+    and the regulator, not a quiet pass.
 
 ### D. Guard rails (legislation)
 
@@ -496,7 +496,7 @@ fixes, and nobody measures it against a national standard.
 flat roof has panels, and every year the average family's energy bill falls in real terms, the
 grid rides through every heat wave and freeze, and the machines that make the power are built in
 America. Congress sets the target dates; anyone can see the progress by looking up, and the
-Energy Scorecard counts it every year (item @SC@).
+Energy Scorecard counts it every year (item 24).
 
 > **The story: water, coal, and the New England mills.** In 1814 the Boston Manufacturing Company
 > built the first integrated textile mill in America beside the Charles River in Waltham. Within a
@@ -504,8 +504,9 @@ Energy Scorecard counts it every year (item @SC@).
 > into power for dozens of mills. For a generation, New England's rivers *were* American industry.
 > Then the power source changed. Coal-fired steam, and later electricity, freed factories from the
 > riverbank. In 1883, Edison's company wired Brockton, Massachusetts, with the first underground
-> three-wire electric system in the country. Newer mills built around the new power, many in the South, outcompeted the old river mills. Lower
-> wages and owners who stopped reinvesting played a part too. The rivers didn't stop flowing. They
+> three-wire electric system in the country. Newer mills built around the new power, many in the
+> South, outcompeted the old river mills. Lower wages and owners who stopped reinvesting played a
+> part too. The rivers didn't stop flowing. They
 > just stopped being the cheapest power. **The same thing is happening now, and this time the
 > deciding factor is the sun.** The places that build on the cheapest power will get the next
 > generation of industry. The places that cling to the old source will become the next Lowell.
@@ -535,11 +536,11 @@ Sources: [ERCOT](https://www.ercot.com/files/docs/2026/09/07/15-Summer-2026-Oper
 
 #### E1. Solar everywhere
 
-1. **A solar roof over every parking lot, existing and new.** America's parking lots could hold 422 to 800 gigawatts of
-   solar, against a total U.S. grid of about 1,281 GW. Walmart's Supercenter lots alone could hold
-   11 GW. In Connecticut, canopies over parking lots and similar paved areas could make about 36%
-   of the state's electricity. A canopy shades cars, keeps snow and rain off shoppers, and holds the
-   chargers for electric cars.
+1. **A solar roof over every parking lot, existing and new.** America's parking lots could hold
+   422 to 800 gigawatts of solar, against a total U.S. grid of about 1,280 GW. Walmart's
+   Supercenter lots alone could hold 11 GW. In Connecticut, canopies over parking lots and similar
+   paved areas could make about 36% of the state's electricity. A canopy shades cars, keeps snow and
+   rain off shoppers, and holds the chargers for electric cars.
    ([Penn State Extension](https://extension.psu.edu/why-not-have-solar-on-parking-lots);
    [Deshmukh & Pearce, 2021](https://digitalcommons.mtu.edu/michigantech-p/14538);
    [Connecticut PACE study](https://www.mass.gov/doc/ct-pace-2024-solar-canopy-study/download))
@@ -597,124 +598,124 @@ Sources: [ERCOT](https://www.ercot.com/files/docs/2026/09/07/15-Summer-2026-Oper
    2025 itself asks DOE to prioritize the standards that save consumers the most and protect
    repairability (p. 379). This is common ground.
 10. **Weatherize the homes of families who can't afford to.** Insulation and efficient heating pay for
-   themselves in lower bills. DOE's weatherization program does the work; the heating-assistance
-   program (Ch. 14) helps in the meantime.
-@NEW@ **Help with the bill, from the records the government already has** (THEMES.md #14). A family
-   whose income qualifies for heating and cooling help is enrolled from the tax records, and the
-   utility is told, with no line at the office each fall. A family behind on its bill calls, a
-   person answers, and the power stays on in a heat wave or a freeze while help is arranged. The
-   heating-assistance program gets its staff back (Ch. 14).
+    themselves in lower bills. DOE's weatherization program does the work; the heating-assistance
+    program (Ch. 14) helps in the meantime.
+11. **Help with the bill, from the records the government already has** (THEMES.md #14). A family
+    whose income qualifies for heating and cooling help is enrolled from the tax records, and the
+    utility is told, with no line at the office each fall. A family behind on its bill calls, a
+    person answers, and the power stays on in a heat wave or a freeze while help is arranged. The
+    heating-assistance program gets its staff back (Ch. 14).
 
 #### E3. A grid that never fails
 
-11. **Build the lines.** Long-distance lines carry cheap power from where it's made to where it's used,
-   and keep the lights on when one region is hit. Costs go to those who benefit (agrees with
-   p. 406). Permits come with firm deadlines, for lines and pipelines alike.
-12. **Connect in months, not years.** More than 2,000 gigawatts are waiting to connect. Grid operators
-   must study and connect projects by firm deadlines, connecting first and managing congestion
-   after, as Texas does. Texas is the only U.S. grid that connects this way, and it connected at
-   least twice as much new power as PJM in 2021–23.
-   ([Utility Dive](https://www.utilitydive.com/news/connect-and-manage-grid-interconnection-ferc-ercot-transmission-planning/698949/);
-   [Duke Nicholas Institute](https://nicholasinstitute.duke.edu/articles/bringing-ercots-speedy-interconnection-process-rest-us))
-13. **Count reliability honestly.** Every source is credited for what it actually delivers when the
-   grid needs it, and charged for the backup it needs. That includes the gas plant that fails in a
-   freeze and the turbine that can't arrive until 2031. In Winter Storm Elliott (Dec. 2022), 90,500
-   megawatts of power plants failed, and nearly half the units that failed were gas-fired.
-   ([FERC](https://www.ferc.gov/news-events/news/ferc-nerc-release-final-report-lessons-winter-storm-elliott))
-14. **Protect the grid.** No adversary-made components in critical equipment; hardened substations;
-   spare transformers (agrees with p. 402).
+12. **Build the lines.** Long-distance lines carry cheap power from where it's made to where it's used,
+    and keep the lights on when one region is hit. Costs go to those who benefit (agrees with
+    p. 406). Permits come with firm deadlines, for lines and pipelines alike.
+13. **Connect in months, not years.** More than 2,000 gigawatts are waiting to connect. Grid operators
+    must study and connect projects by firm deadlines, connecting first and managing congestion
+    after, as Texas does. Texas is the only U.S. grid that connects this way, and it connected at
+    least twice as much new power as PJM in 2021–23.
+    ([Utility Dive](https://www.utilitydive.com/news/connect-and-manage-grid-interconnection-ferc-ercot-transmission-planning/698949/);
+    [Duke Nicholas Institute](https://nicholasinstitute.duke.edu/articles/bringing-ercots-speedy-interconnection-process-rest-us))
+14. **Count reliability honestly.** Every source is credited for what it actually delivers when the
+    grid needs it, and charged for the backup it needs. That includes the gas plant that fails in a
+    freeze and the turbine that can't arrive until 2031. In Winter Storm Elliott (Dec. 2022), 90,500
+    megawatts of power plants failed, and nearly half the units that failed were gas-fired.
+    ([FERC](https://www.ferc.gov/news-events/news/ferc-nerc-release-final-report-lessons-winter-storm-elliott))
+15. **Protect the grid.** No adversary-made components in critical equipment; hardened substations;
+    spare transformers (agrees with p. 402).
 
 #### E4. Beyond solar: the rest of the order
 
-15. **Wind and hydro next.** Wind is strongest at night and in winter, when solar is weakest, so the
-   two together cover more hours than either alone. Existing dams are kept up and fitted to make
-   more power; new hydro is built where it pencils out.
-16. **Nuclear: the least bad non-renewable, measured against solar.**
-   - **Keep existing reactors running safely for their full lives.** They're already paid for, and
-     a reactor run for a very long time is cheap power. License renewals are decided on safety, on
-     time.
-   - **New reactors only where solar, wind, and hydro can't do the job,** with the full cost counted:
-     construction, decades of operation, decommissioning, and waste. The last new reactors in
-     America took about 15 years and cost $36.8 billion. New nuclear costs $141–220 per
-     megawatt-hour against $38–78 for utility solar (Lazard 2025). Taking a reactor apart can take
-     up to 60 years and cost $500 million to over $1 billion per unit.
-     ([Inside Climate News](https://insideclimatenews.org/news/10052026/plant-vogtle-nuclear-debate-two-years-after-completion/);
-     [NRC](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/decommissioning.html);
-     [Inside Climate News, decommissioning](https://insideclimatenews.org/?p=4299))
-   - **Restarts pass the same test.** A shuttered reactor comes back if it beats the solar
-     alternative on full cost.
-   - **The waste has to go somewhere, and finding the place is the President's job.** Spent fuel now
-     sits at reactor sites across the country, waiting for a permanent home: about 86,000 metric
-     tons at 75 sites in 33 states, growing by about 2,000 tons a year
-     ([GAO-21-603](https://www.gao.gov/products/GAO-21-603)). The executive decides and executes quickly, with the support of the
-     state that will host it. No state is forced to take waste it doesn't want and gets nothing
-     from.
-     - **Why Nevada?** Nevada has never had a nuclear power plant, yet a 1987 amendment to the
-       Nuclear Waste Policy Act named Yucca Mountain as the only site, and Congress overrode
-       Nevada's veto in 2002
-       ([Congress.gov](https://www.congress.gov/bill/107th-congress/house-joint-resolution/87)). If Nevada wants a deal that makes it worth its while,
-       Congress negotiates it. If not, the President finds somewhere else.
-     - **What it takes:** Congress amends the law so sites other than Yucca can be chosen, and funds
-       whatever benefits a willing host negotiates. The President runs the search and builds,
-       without letting it drift for another 40 years. Project 2025 is right that endless "consent"
-       processes have been used to delay (p. 397). Consent from a willing host, won quickly, is the
-       fix.
-     - **The waste money goes to the waste.** The $46 billion ratepayers paid into the Nuclear Waste
-       Fund is used for its purpose, not for other spending (agrees with p. 397).
-   - **Faster reviews, never weaker safety.** Clear deadlines for decisions are good and fast;
-     safety standards are set by science, not by a schedule. And the safety regulator can't be
-     fired for a safety ruling (Hole 4).
-17. **Fusion goes first when it works.** Fund the research at the national labs and the mission
-   universities (Ch. 11) so the first working fusion plants are American. When a fusion plant
-   delivers power to the grid, it goes to the front of the order.
-18. **Gas, diesel, and coal last.** New gas, then diesel, then coal, are built only when everything
-   above them in the order can't meet the need.
-   - **The order applies to the plants we have, not only the ones we build.** When solar, or the next
-     source in the order, can replace an existing plant's power for less, counted honestly, the old
-     plant retires on a published schedule, coal first. Its grid connection goes to the
-     replacement, and its workers are first in line for the new jobs (item @EC@). Existing gas
-     plants keep backing up the grid until the sources above them can do it.
+16. **Wind and hydro next.** Wind is strongest at night and in winter, when solar is weakest, so the
+    two together cover more hours than either alone. Existing dams are kept up and fitted to make
+    more power; new hydro is built where it pencils out.
+17. **Nuclear: the least bad non-renewable, measured against solar.**
+    - **Keep existing reactors running safely for their full lives.** They're already paid for, and
+      a reactor run for a very long time is cheap power. License renewals are decided on safety, on
+      time.
+    - **New reactors only where solar, wind, and hydro can't do the job,** with the full cost counted:
+      construction, decades of operation, decommissioning, and waste. The last new reactors in
+      America took about 15 years and cost $36.8 billion. New nuclear costs $141–220 per
+      megawatt-hour against $38–78 for utility solar (Lazard 2025). Taking a reactor apart can take
+      up to 60 years and cost $500 million to over $1 billion per unit.
+      ([Inside Climate News](https://insideclimatenews.org/news/10052026/plant-vogtle-nuclear-debate-two-years-after-completion/);
+      [NRC](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/decommissioning.html);
+      [Inside Climate News, decommissioning](https://insideclimatenews.org/?p=4299))
+    - **Restarts pass the same test.** A shuttered reactor comes back if it beats the solar
+      alternative on full cost.
+    - **The waste has to go somewhere, and finding the place is the President's job.** Spent fuel now
+      sits at reactor sites across the country, waiting for a permanent home: about 86,000 metric
+      tons at 75 sites in 33 states, growing by about 2,000 tons a year
+      ([GAO-21-603](https://www.gao.gov/products/GAO-21-603)). The executive decides and executes quickly, with the support of the
+      state that will host it. No state is forced to take waste it doesn't want and gets nothing
+      from.
+      - **Why Nevada?** Nevada has never had a nuclear power plant, yet a 1987 amendment to the
+        Nuclear Waste Policy Act named Yucca Mountain as the only site, and Congress overrode
+        Nevada's veto in 2002
+        ([Congress.gov](https://www.congress.gov/bill/107th-congress/house-joint-resolution/87)). If Nevada wants a deal that makes it worth its while,
+        Congress negotiates it. If not, the President finds somewhere else.
+      - **What it takes:** Congress amends the law so sites other than Yucca can be chosen, and funds
+        whatever benefits a willing host negotiates. The President runs the search and builds,
+        without letting it drift for another 40 years. Project 2025 is right that endless "consent"
+        processes have been used to delay (p. 397). Consent from a willing host, won quickly, is the
+        fix.
+      - **The waste money goes to the waste.** The $46 billion ratepayers paid into the Nuclear Waste
+        Fund is used for its purpose, not for other spending (agrees with p. 397).
+    - **Faster reviews, never weaker safety.** Clear deadlines for decisions are good and fast;
+      safety standards are set by science, not by a schedule. And the safety regulator can't be
+      fired for a safety ruling (Hole 4).
+18. **Fusion goes first when it works.** Fund the research at the national labs and the mission
+    universities (Ch. 11) so the first working fusion plants are American. When a fusion plant
+    delivers power to the grid, it goes to the front of the order.
+19. **Gas, diesel, and coal last.** New gas, then diesel, then coal, are built only when everything
+    above them in the order can't meet the need.
+    - **The order applies to the plants we have, not only the ones we build.** When solar, or the next
+      source in the order, can replace an existing plant's power for less, counted honestly, the old
+      plant retires on a published schedule, coal first. Its grid connection goes to the
+      replacement, and its workers are first in line for the new jobs (item 22). Existing gas
+      plants keep backing up the grid until the sources above them can do it.
 
 #### E5. Build the machines here
 
-19. **Make the panels, batteries, steel canopies, turbines, and grid equipment in America.**
-   Production credits and Buy American for the factories that make them, so the jobs come home and
-   China doesn't control our power supply. The 2025 budget law kept the manufacturing credit for
-   solar and battery parts, ended it for wind parts after 2027, and barred companies tied to China.
-   Restore it for wind, and keep the China bar.
-   ([Kirkland & Ellis](https://www.kirkland.com/publications/kirkland-alert/2025/08/one-big-beautiful-bill-act-brings-big-changes-to-green-energy-tax-credits))
-20. **Process critical minerals at home,** including from coal waste (agrees with pp. 376–377).
-   Coal country gets part of the next industry.
-21. **Energy communities first.** Retiring plants already have grid connections. New solar,
-   batteries, and factories go there first, and the workers who kept the lights on for a century
-   are first in line for the jobs.
-22. **Keep the research that made it cheap.** Project 2025 itself credits federal research with the
-   collapse in wind, solar, and battery costs (p. 379). Keep the national labs and ARPA-E working
-   on the next breakthroughs. Profits from taxpayer-funded inventions flow back to taxpayers
-   (agrees with p. 394).
+20. **Make the panels, batteries, steel canopies, turbines, and grid equipment in America.**
+    Production credits and Buy American for the factories that make them, so the jobs come home and
+    China doesn't control our power supply. The 2025 budget law kept the manufacturing credit for
+    solar and battery parts, ended it for wind parts after 2027, and barred companies tied to China.
+    Restore it for wind, and keep the China bar.
+    ([Kirkland & Ellis](https://www.kirkland.com/publications/kirkland-alert/2025/08/one-big-beautiful-bill-act-brings-big-changes-to-green-energy-tax-credits))
+21. **Process critical minerals at home,** including from coal waste (agrees with pp. 376–377).
+    Coal country gets part of the next industry.
+22. **Energy communities first.** Retiring plants already have grid connections. New solar,
+    batteries, and factories go there first, and the workers who kept the lights on for a century
+    are first in line for the jobs.
+23. **Keep the research that made it cheap.** Project 2025 itself credits federal research with the
+    collapse in wind, solar, and battery costs (p. 379). Keep the national labs and ARPA-E working
+    on the next breakthroughs. Profits from taxpayer-funded inventions flow back to taxpayers
+    (agrees with p. 394).
 
 #### E6. Gas exports, climate, and the measure
 
-23. **An Energy Scorecard, published every year** by the independent statistics agency, for the
-   country, every state, and every utility:
-   - the average household energy bill, in real dollars;
-   - outage minutes per customer;
-   - how fast new power gets connected;
-   - solar installed, including the share of parking lots and flat roofs covered;
-   - the share of energy machines made in America.
+24. **An Energy Scorecard, published every year** by the independent statistics agency, for the
+    country, every state, and every utility:
+    - the average household energy bill, in real dollars;
+    - outage minutes per customer;
+    - how fast new power gets connected;
+    - solar installed, including the share of parking lots and flat roofs covered;
+    - the share of energy machines made in America.
 
-   Congress sets the targets; the Department, the states, and the utilities are judged on them
-   (THEMES.md #5).
-24. **Export natural gas while we wean ourselves off it.** Gas is still a business America is in, and
-   allies who buy ours aren't buying Russia's. At home, we use less gas over time as solar and the
-   rest of the order take over. Some places and industries will find gas hard to replace for a
-   long while, so we keep selling it to the world (common ground with p. 369).
-25. **And it avoids catastrophe.** Climate damage is a cost families already pay, in insurance
-   premiums, disaster spending, and crop losses (Ch. 10). Home insurance premiums rose 8.7% faster
-   than inflation from 2018 to 2022, and families in the riskiest fifth of ZIP codes paid 82% more
-   than those in the safest, Treasury found. Cheap clean power cuts that cost too.
-   ([Treasury](https://home.treasury.gov/news/press-releases/jy2791)) It comes after the economic
-   case, not instead of it (THEMES.md #3).
+    Congress sets the targets; the Department, the states, and the utilities are judged on them
+    (THEMES.md #5).
+25. **Export natural gas while we wean ourselves off it.** Gas is still a business America is in, and
+    allies who buy ours aren't buying Russia's. At home, we use less gas over time as solar and the
+    rest of the order take over. Some places and industries will find gas hard to replace for a
+    long while, so we keep selling it to the world (common ground with p. 369).
+26. **And it avoids catastrophe.** Climate damage is a cost families already pay, in insurance
+    premiums, disaster spending, and crop losses (Ch. 10). Home insurance premiums rose 8.7% faster
+    than inflation from 2018 to 2022, and families in the riskiest fifth of ZIP codes paid 82% more
+    than those in the safest, Treasury found. Cheap clean power cuts that cost too.
+    ([Treasury](https://home.treasury.gov/news/press-releases/jy2791)) It comes after the economic
+    case, not instead of it (THEMES.md #3).
 
 ---
 
@@ -732,7 +733,7 @@ Sources: [ERCOT](https://www.ercot.com/files/docs/2026/09/07/15-Summer-2026-Oper
   when a national test and a state disagree, the conflict gets a closer look.
 - **Decided: nuclear waste.** It has to go somewhere, and finding the place is the President's job,
   done quickly with the support of a willing host state. No state is forced. If Nevada wants a deal,
-  Congress negotiates it; otherwise the President finds another site (E4, item @NU@).
+  Congress negotiates it; otherwise the President finds another site (E4, item 17).
 - **Decided: no rules for "new things only."** Plans create change. The parking-lot goal covers every
   large lot, existing and new. The order of choice applies to the plants we have: old plants retire
   on a schedule when cheaper power in the order can replace them.
@@ -742,4 +743,4 @@ Sources: [ERCOT](https://www.ercot.com/files/docs/2026/09/07/15-Summer-2026-Oper
   wave or a freeze while help is arranged.
 - **Decided: the kitchen-table test** (THEMES.md #0). Nothing was dropped in the Dec. 2026 pass;
   every item touches the power bill, the gas pump, the lights staying on, or the jobs that build
-  the machines. Added: help with the bill from the records (item 11).
+  the machines. Added: help with the bill from the records (E2, item 11).

@@ -1,8 +1,9 @@
 site_name: Project 2029 — Open Draft
 site_description: A chapter-by-chapter response to Project 2025. First draft, open for suggestions.
-# REPO_OWNER is filled in once the GitHub organization exists.
-repo_url: https://github.com/REPO_OWNER/project2029
+# Repo lives under the project2029-plan organization.
+repo_url: https://github.com/project2029-plan/project2029
 repo_name: project2029
+copyright: Text licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Quote it, share it, build on it, with credit.
 edit_uri: edit/main/
 
 theme:

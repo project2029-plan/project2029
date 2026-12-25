@@ -31,3 +31,9 @@ Every suggestion is tracked in public, and you can see what happened to yours.
   something for an everyday family? Reforms that mostly settle fights between elites get cut.
 - **A vehicle:** say whether it's a statute, an appropriations rider, an executive order, or a
   regulation, and point to an existing bill if there is one.
+
+## Use it freely
+
+This text is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): quote it, share
+it, adapt it, and build bills on it, with credit to Project 2029. Edits and comments you contribute
+are shared under the same license.

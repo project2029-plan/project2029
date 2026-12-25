@@ -18,3 +18,8 @@ page (`docs/index.md`) for the details and for what makes a suggestion land.
 
     python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
     .venv/bin/mkdocs serve      # then open http://127.0.0.1:8000
+
+## License
+
+Project 2029 is licensed [CC BY 4.0](LICENSE). By suggesting an edit or contributing text, you
+agree that your contribution is shared under the same license.

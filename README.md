@@ -50,9 +50,9 @@ Audience: Members of Congress, committee staff, governors, candidates, and advoc
 | **Section 3** | **The General Welfare** | 283 | |
 | 10 | Agriculture | 289–318 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]; 1 [DECIDE] open) |
 | 11 | Education | 319–362 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
-| 12 | Energy & related commissions | 363–416 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 13 | EPA | 417–448 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 14 | Health and Human Services | 449–502 | **reviewed, decisions in; [VERIFY] pass pending** |
+| 12 | Energy & related commissions | 363–416 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 13 | EPA | 417–448 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 14 | Health and Human Services | 449–502 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
 | 15 | HUD | 503–516 | **reviewed, decisions in; [VERIFY] pass pending** |
 | 16 | Interior | 517–544 | **reviewed, decisions in; [VERIFY] pass pending** |
 | 17 | Justice | 545–580 | **reviewed, decisions in; [VERIFY] pass pending** |
@@ -91,7 +91,7 @@ Order: (1) the kitchen-table pass, Ch. 7–31; (2) the rest; (3) assembly last.
 1. **Kitchen-table pass, Ch. 7–31, one pass per chapter** (THEMES #0): kitchen-table test, current
    format ("What is it for?", story box, "What works" table, pattern paragraph), "Decisions" header
    with the "Dropped" line, the #14 check, and [VERIFY] sourcing (replace Wikipedia/Substack
-   sources). **Done: Ch. 7–11.** Next: Ch. 12. (Ch. 10's [DECIDE] on the bonus size stays open for
+   sources). **Done: Ch. 7–14.** Next: Ch. 15. (Ch. 10's [DECIDE] on the bonus size stays open for
    the read-through.)
 2. Ch. 1–6: #14 check and [VERIFY] sourcing still owed.
 3. Six section openers: Sections 1–5, answering Project 2025's, plus Section 6 (THEMES #21).
