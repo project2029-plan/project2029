@@ -24,7 +24,7 @@ CAPTION = (
     "Ask not what your country can do for you — ask what you can do for your country: "
     "A plan for what our Government can do for our country in 2029."
 )
-SKIP = {"index.md", "how-to-help.md"}          # not part of the document
+SKIP = {"index.md", "how-to-contribute.md"}          # not part of the document
 WORKING = {"tracker.md", "themes.md"}          # listed last, under "Working documents"
 PHOTO = "assets/capitol-night.jpg"
 CREDIT = (
@@ -225,7 +225,7 @@ def on_page_markdown(markdown, page, config, files):
     out.append(
         '<p class="legend">Authors: people whose edits are in the page\'s history. '
         "Open comments: reader comments not yet resolved, plus margin annotations. "
-        'Numbers update each time the site rebuilds. <a href="how-to-help/">How to help</a></p>'
+        'Numbers update each time the site rebuilds. <a href="how-to-contribute/">How to contribute</a></p>'
     )
     out.append("</nav>")
     out.append(

@@ -2,7 +2,7 @@
 
 This is an open draft. Suggestions are welcome from anyone. The easiest way in is the reading
 site: every page has **Suggest an edit**, **Comment**, and inline annotation. See the site's home
-page (`docs/index.md`) for the details and for what makes a suggestion land.
+"How to contribute" page (`docs/how-to-contribute.md`) for the details and for what makes a suggestion land.
 
 ## For editors
 
