@@ -21,7 +21,7 @@ from suggest_links import RENAMED  # same site-path -> repo-path map as the edit
 
 PLACEHOLDER = re.compile(r"<!-- HOME_PAGE:.*?-->", re.S)
 CAPTION = (
-    "Ask not what your country can do for you, instead ask what you can do for your country: "
+    "Ask not what your country can do for you — ask what you can do for your country: "
     "A plan for what our Government can do for our country in 2029."
 )
 SKIP = {"index.md", "how-to-help.md"}          # not part of the document
