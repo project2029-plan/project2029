@@ -26,14 +26,12 @@ credit to how hard the other team will work to stop you. Get in here and put you
 
 ## Who can do it
 
-**Anyone. Everyone.** You don't need a title, a think tank, or a donor list. You need an idea and
-the nerve to put your name on it. So put your name on your edits, and let's keep editing.
+**Anyone. Everyone.** Put your name on your edits, and let's keep editing.
 
 ## Why now
 
-There are two years before the next Democratic president is elected. Two years to plan, to decide,
-and to argue about whether these goals and principles are the right ones. Project 2025 had its room,
-and you weren't invited. This is ours, and the door is open.
+There are two years before the next Democratic president is elected. That's two years to plan,
+decide, and debate whether these goals and principles are the right ones.
 
 ## What success looks like
 
@@ -41,21 +39,21 @@ A public plan that has been vetted, batted around, agonized over, and finally ag
 
 ## Aim high
 
-This is a plan for going big. As you edit, you'll feel the instinct to temporize, to meet halfway,
-to take the sure thing. Hold on to it. You'll need it on the field of play in 2029. Not now. Right
-now we're drawing up the game plan, and we're doing it in public, because in this game secrets
-don't win elections, and secrets don't get results.
+This is a plan for going big. As you edit, watch for every instinct to temporize, to meet halfway.
+Save it: that's for the field of play in 2029. In the meantime, we make our game plan, and we make
+it in public, because in this game secrets don't win elections, and secrets don't get results.
 
 ## Who reviews changes
 
-For now, every addition and every subtraction comes across my desk, and I'll vet each one myself
-until someone takes that job off my hands.
+For now, I personally will vet every addition to and subtraction from this plan, until someone
+takes that responsibility off my hands.
 
-Here's the honest part. This plan is what I did with my holiday vacation, built on years of work in
-both the public and private sectors. But my day job is coming back, I've still got four kids to
-raise, and there's no way I'll keep up with every edit and every discussion on my own.
+This work is the culmination of my holiday vacation, and it draws on my years of experience in
+both the public and private sectors. But my private-sector work is about to resume, I still have
+four kids to raise, and it's very likely I won't have the capacity to handle every edit and
+discussion myself.
 
-So come help. I'd be happy, excited even, to welcome new authors, maintainers, and champions.
+I'd be happy and excited to welcome new authors, maintainers, and champions going forward.
 **[Volunteer to help maintain the plan](https://github.com/project2029-plan/project2029/issues/new?template=volunteer.yml)**
 (free GitHub account needed). If you want to host this and take it over completely, let's work that out.
 
@@ -63,16 +61,16 @@ So come help. I'd be happy, excited even, to welcome new authors, maintainers, a
 
 ## How to suggest a change
 
-Every page gives you three ways in:
+Every page has three ways in:
 
 | If you want to… | Do this | You need |
 |---|---|---|
-| **Fix or rewrite a passage** | Click **✎ Suggest an edit** at the top of the page. Make your change and save it; it comes to me as a proposed edit I can review line by line. | A free GitHub account |
+| **Fix or rewrite a passage** | Click **✎ Suggest an edit** at the top of the page. Make your change and save it; it comes to us as a proposed edit we can review line by line. | A free GitHub account |
 | **Raise a point, flag an error, or send a source** | Click **💬 Comment on this page** and fill in the short form. | A free GitHub account |
 | **Comment on one sentence** | Highlight it and choose *Annotate* in the margin. Annotations are public and stay pinned to that passage. | A free [Hypothesis](https://web.hypothes.is/) account |
 
-Your name goes on every suggestion through your account, so use the name you want credited.
-Everything is tracked in public, so you can always see what happened to yours.
+Your name goes on every suggestion through your account, so use the name you want credited. Every
+suggestion is tracked in public, and you can see what happened to yours.
 
 **What makes a suggestion land with me:**
 
@@ -84,11 +82,11 @@ Everything is tracked in public, so you can always see what happened to yours.
 - **A vehicle.** Say whether it's a statute, an appropriations rider, an executive order, or a
   regulation, and point to an existing bill if there is one.
 
-Not sure where to start? Read the [Introduction](drafts/00-introduction.md), see where each chapter stands in the
+Start with the [Introduction](drafts/00-introduction.md), see where each chapter stands in the
 [status tracker](tracker.md), or read the [themes](themes.md) that run through every chapter.
 
 ## Use it freely
 
-Take it. This plan is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): quote
-it, share it, adapt it, build bills on it. Just give Project 2029 the credit. Anything you
-contribute is shared the same way.
+This plan is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): quote it, share
+it, adapt it, and build bills on it, with credit to Project 2029. What you contribute is shared
+under the same license.
