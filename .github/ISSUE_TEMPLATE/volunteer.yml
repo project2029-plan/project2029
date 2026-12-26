@@ -1,0 +1,46 @@
+name: Volunteer to help maintain
+description: Offer to help write, review, or champion the plan.
+title: "Volunteer: "
+labels: ["volunteer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. This form is public, so please don't include a phone number or home address.
+        We'll reply here, and GitHub will notify you.
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      description: As you'd like to be credited.
+    validations:
+      required: true
+  - type: checkboxes
+    id: roles
+    attributes:
+      label: How would you like to help?
+      options:
+        - label: "Author: write or rewrite chapters and sections"
+        - label: "Maintainer: review suggested edits and reader comments, and merge them"
+        - label: "Champion: bring the plan to members of Congress, candidates, and the press"
+        - label: "Fact-checker: find primary sources for [VERIFY] items"
+  - type: input
+    id: areas
+    attributes:
+      label: Chapters or subjects you'd most like to work on
+      placeholder: e.g. Ch. 14 HHS, Ch. 22 Treasury, Social Security
+  - type: textarea
+    id: background
+    attributes:
+      label: Your background
+      description: The experience you'd bring (public service, policy, law, organizing, a field you know from the inside).
+    validations:
+      required: true
+  - type: dropdown
+    id: time
+    attributes:
+      label: Time you can give
+      options:
+        - A few hours a month
+        - A few hours a week
+        - A day a week or more

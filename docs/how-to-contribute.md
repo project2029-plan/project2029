@@ -51,6 +51,8 @@ four kids to raise, and it's very likely I won't have the capacity to handle eve
 discussion myself.
 
 I'd be happy and excited to welcome new authors, maintainers, and champions going forward.
+**[Volunteer to help maintain the plan](https://github.com/project2029-plan/project2029/issues/new?template=volunteer.yml)**
+(free GitHub account needed).
 
 ---
 
