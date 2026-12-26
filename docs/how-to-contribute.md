@@ -40,6 +40,18 @@ This is a plan for going big. As you edit, watch for every instinct to temporize
 Save it: that's for the field of play in 2029. In the meantime, we make our game plan, and we make
 it in public, because in this game secrets don't win elections, and secrets don't get results.
 
+## Who reviews changes
+
+For now, I personally will vet every addition to and subtraction from this plan, until someone
+takes that responsibility off my hands.
+
+This work is the culmination of my holiday vacation, and it draws on my years of experience in
+both the public and private sectors. But my private-sector work is about to resume, I still have
+four kids to raise, and it's very likely I won't have the capacity to handle every edit and
+discussion myself.
+
+I'd be happy and excited to welcome new authors, maintainers, and champions going forward.
+
 ---
 
 ## How to suggest a change
