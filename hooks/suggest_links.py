@@ -7,6 +7,10 @@ point at docs/drafts/..., which GitHub can't edit. This maps them back, and adds
 import re
 from urllib.parse import quote
 
+from mkdocs.utils import get_relative_url
+
+import contents  # hooks/contents.py: where each chapter's Project 2025 analysis lives
+
 # Site path -> path in the repo, for files linked into docs/ under another name.
 RENAMED = {"tracker.md": "README.md", "themes.md": "THEMES.md", "index.md": "docs/index.md", "how-to-contribute.md": "docs/how-to-contribute.md"}
 
@@ -30,8 +34,17 @@ def on_page_markdown(markdown, page, config, files):
         f"{repo}/issues/new?template=comment.yml"
         f"&title={quote(f'[{tag}] ')}&chapter={quote(path)}"
     )
+    # Link a chapter to its Project 2025 analysis, and an analysis back to its chapter.
+    src = page.file.src_uri
+    related = ""
+    partner = contents.companion(src) or contents.chapter_for(src)
+    pf = files.get_file_from_path(partner) if partner else None
+    if pf is not None:
+        href = get_relative_url(pf.url, page.file.url)
+        label = "📎 Project 2025 analysis" if contents.companion(src) else "← Back to the chapter"
+        related = f'<a href="{href}">{label}</a> · '
     bar = (
-        f'\n\n<p class="suggest-bar">'
+        f'\n\n<p class="suggest-bar">{related}'
         f'<a href="{page.edit_url}">✎ Suggest an edit</a> · '
         f'<a href="{comment_url}">💬 Comment on this page</a> · '
         f"or highlight any passage to annotate it</p>\n\n"

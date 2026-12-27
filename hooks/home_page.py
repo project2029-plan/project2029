@@ -17,6 +17,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import contents  # hooks/contents.py: the table of contents in contents.yml
 from suggest_links import RENAMED  # same site-path -> repo-path map as the edit links
 
 PLACEHOLDER = re.compile(r"<!-- HOME_PAGE:.*?-->", re.S)
@@ -24,8 +25,6 @@ CAPTION = (
     "Ask not what your country can do for you — ask what you can do for your country: "
     "A plan for what our Government can do for our country in 2029."
 )
-SKIP = {"index.md", "how-to-contribute.md"}          # not part of the document
-WORKING = {"tracker.md", "themes.md"}          # listed last, under "Working documents"
 PHOTO = "assets/capitol-night.jpg"
 CREDIT = (
     'Photo: the U.S. Capitol at night, January 2006, by '
@@ -143,38 +142,48 @@ def _title(path, fallback):
     return fallback
 
 
+def _row(root, f, title=None):
+    src = f.src_uri
+    repo_path = RENAMED.get(src, src)
+    return {
+        "src": src,
+        "repo_path": repo_path,
+        "url": f.url,
+        "title": title or _title(f.abs_src_path, src),
+        "words": _words(f.abs_src_path),
+        "authors": _authors(root, repo_path),
+    }
+
+
 def on_nav(nav, config, files):
+    """Lay out the home page contents from contents.yml; written parts get stats."""
     root = os.path.dirname(config["config_file_path"])
     groups, rows = [], []
-
-    def add(page, group):
-        src = page.file.src_uri
-        if src in SKIP:
-            return
-        repo_path = RENAMED.get(src, src)
-        row = {
-            "src": src,
-            "repo_path": repo_path,
-            "url": page.url,
-            "title": page.title if src in RENAMED else _title(page.file.abs_src_path, page.title or src),
-            "words": _words(page.file.abs_src_path),
-            "authors": _authors(root, repo_path),
-        }
-        group[1].append(row)
-        rows.append(row)
-
-    loose, working = (None, []), ("Working documents", [])
-    groups.append(loose)
-    for item in nav.items:
-        if item.is_page:
-            add(item, working if item.file.src_uri in WORKING else loose)
-        elif item.is_section:
-            group = (item.title, [])
-            groups.append(group)
-            for child in item.children:
-                if child.is_page:
-                    add(child, group)
-    groups.append(working)
+    for section, items in contents.load(root):
+        entries = []
+        for it in items:
+            f = files.get_file_from_path(it["file"])
+            if f is None:
+                entries.append({"planned": True,
+                                "title": it["title"] or os.path.basename(it["file"])})
+                continue
+            row = _row(root, f)
+            rows.append(row)
+            extra = contents.companion(it["file"])
+            cf = files.get_file_from_path(extra) if extra else None
+            if cf is not None:
+                row["analysis"] = _row(root, cf, "Project 2025 analysis")
+                rows.append(row["analysis"])
+            entries.append(row)
+        groups.append((section, entries))
+    working = []
+    for src, label in (("tracker.md", "Status tracker"), ("themes.md", "Themes")):
+        f = files.get_file_from_path(src)
+        if f is not None:
+            row = _row(root, f, label)
+            rows.append(row)
+            working.append(row)
+    groups.append(("Working documents", working))
     _state["rows"] = (groups, rows)
     return nav
 
@@ -200,13 +209,19 @@ def on_page_markdown(markdown, page, config, files):
         return (i or 0) + (a or 0)
 
     out = ['<div class="home-grid">', '<nav class="home-toc" aria-label="Contents">']
-    total_words = sum(r["words"] for r in rows)
-    all_comments = [comments(r) for r in rows]
-    known = [c for c in all_comments if c is not None]
+    chapters = [r for r in rows if r["title"] != "Project 2025 analysis"]
+    total_words = sum(r["words"] for r in chapters)
+    known = [c for c in (comments(r) for r in rows) if c is not None]
     out.append(
-        f'<p class="home-totals">{len(rows)} documents · {total_words:,} words · '
+        f'<p class="home-totals">{len(chapters)} documents · {total_words:,} words · '
         f'{_n(sum(known) if known else None, "open comment")}</p>'
     )
+
+    def stats(r):
+        return " · ".join([
+            _n(r["authors"], "author"), _n(comments(r), "open comment"), _n(r["words"], "word"),
+        ])
+
     for title, items in groups:
         if not items:
             continue
@@ -214,13 +229,17 @@ def on_page_markdown(markdown, page, config, files):
             out.append(f"<h3>{html.escape(title)}</h3>")
         out.append("<ul>")
         for r in items:
-            stats = " · ".join([
-                _n(r["authors"], "author"), _n(comments(r), "open comment"), _n(r["words"], "word"),
-            ])
-            out.append(
-                f'<li><a href="{html.escape(r["url"])}">{html.escape(r["title"])}</a>'
-                f'<span class="stats">{stats}</span></li>'
-            )
+            if r.get("planned"):
+                out.append(f'<li class="planned"><span class="title">{html.escape(r["title"])}</span>'
+                           '<span class="stats">Coming</span></li>')
+                continue
+            line = (f'<li><a href="{html.escape(r["url"])}">{html.escape(r["title"])}</a>'
+                    f'<span class="stats">{stats(r)}</span>')
+            a = r.get("analysis")
+            if a:
+                line += (f'<span class="analysis"><a href="{html.escape(a["url"])}">Project 2025 analysis</a>'
+                         f' · {stats(a)}</span>')
+            out.append(line + "</li>")
         out.append("</ul>")
     out.append(
         '<p class="legend">Authors: people whose edits are in the page\'s history. '

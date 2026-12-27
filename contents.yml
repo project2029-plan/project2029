@@ -1,0 +1,83 @@
+# The document's table of contents. It drives the site menu and the home page.
+#
+# - List every part of the document here, in reading order, including parts not written yet.
+#   A file that doesn't exist yet shows on the home page as "coming" (with the title given
+#   here) and stays out of the menu until it's written.
+# - A written page's title comes from its first "# " heading.
+# - Each chapter's Project 2025 analysis lives at drafts/p2025/<same file name> and is linked
+#   automatically once it exists. Don't list those files here.
+
+- file: drafts/00-introduction.md
+  title: "Introduction — Power to the Many"
+
+- section: "Section 1: Taking the Reins of Government"
+  items:
+    - { file: drafts/s1-opener.md, title: "Section 1 opener" }
+    - drafts/01-white-house-office.md
+    - drafts/02-executive-office-of-the-president.md
+    - drafts/03-central-personnel-agencies.md
+
+- section: "Section 2: The Common Defense"
+  items:
+    - { file: drafts/s2-opener.md, title: "Section 2 opener" }
+    - drafts/04-defense.md
+    - drafts/05-homeland-security.md
+    - drafts/06-state.md
+    - drafts/07-intelligence-community.md
+    - drafts/08-media-agencies.md
+    - drafts/09-usaid.md
+
+- section: "Section 3: The General Welfare"
+  items:
+    - { file: drafts/s3-opener.md, title: "Section 3 opener" }
+    - drafts/10-agriculture.md
+    - drafts/11-education.md
+    - drafts/12-energy.md
+    - drafts/13-epa.md
+    - drafts/14-hhs.md
+    - drafts/15-hud.md
+    - drafts/16-interior.md
+    - drafts/17-justice.md
+    - drafts/18-labor.md
+    - drafts/19-transportation.md
+    - drafts/20-veterans-affairs.md
+
+- section: "Section 4: The Economy"
+  items:
+    - { file: drafts/s4-opener.md, title: "Section 4 opener" }
+    - drafts/21-commerce.md
+    - drafts/22-treasury.md
+    - drafts/23-export-import-bank.md
+    - drafts/24-federal-reserve.md
+    - drafts/25-small-business-administration.md
+    - drafts/26-trade.md
+
+- section: "Section 5: Independent Regulatory Agencies"
+  items:
+    - { file: drafts/s5-opener.md, title: "Section 5 opener" }
+    - drafts/27-financial-regulators.md
+    - drafts/28-fcc.md
+    - drafts/29-fec.md
+    - drafts/30-ftc.md
+
+- section: "Section 6: What Project 2025 Ignored"
+  items:
+    - { file: drafts/s6-opener.md, title: "Section 6 opener" }
+    - drafts/31-courts.md
+    - { file: drafts/32-social-security.md, title: "Chapter 32 — Social Security (new)" }
+    - { file: drafts/33-postal-service.md, title: "Chapter 33 — The Postal Service (new)" }
+    - { file: drafts/34-artificial-intelligence.md, title: "Chapter 34 — Artificial Intelligence (new)" }
+
+- file: drafts/99-onward.md
+  title: "Onward!"
+
+- section: "Papers and appendices"
+  items:
+    - drafts/appendix-power-vs-limits.md
+    - drafts/standalone-power-of-the-purse.md
+    - drafts/standalone-prosecution-branch.md
+    - drafts/standalone-mission-accountability.md
+
+- section: "Research"
+  items:
+    - research/ch05-studies.md

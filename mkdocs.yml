@@ -27,6 +27,7 @@ theme:
 
 # Live preview: reload when the real files change (docs/ only links to them).
 watch:
+  - contents.yml
   - drafts
   - research
   - README.md
@@ -34,6 +35,7 @@ watch:
   - hooks
 
 hooks:
+  - hooks/contents.py
   - hooks/suggest_links.py
   - hooks/home_page.py
 
@@ -47,53 +49,13 @@ markdown_extensions:
   - tables
   - toc: { permalink: true }
 
+# The menu starts with these; the document itself is added from contents.yml (hooks/contents.py).
 nav:
   - Home: index.md
   - How to contribute: how-to-contribute.md
   - Status tracker: tracker.md
   - Themes: themes.md
-  - Introduction: drafts/00-introduction.md
-  - "Section 1: Taking the Reins of Government":
-      - drafts/01-white-house-office.md
-      - drafts/02-executive-office-of-the-president.md
-      - drafts/03-central-personnel-agencies.md
-  - "Section 2: The Common Defense":
-      - drafts/04-defense.md
-      - drafts/05-homeland-security.md
-      - drafts/06-state.md
-      - drafts/07-intelligence-community.md
-      - drafts/08-media-agencies.md
-      - drafts/09-usaid.md
-  - "Section 3: The General Welfare":
-      - drafts/10-agriculture.md
-      - drafts/11-education.md
-      - drafts/12-energy.md
-      - drafts/13-epa.md
-      - drafts/14-hhs.md
-      - drafts/15-hud.md
-      - drafts/16-interior.md
-      - drafts/17-justice.md
-      - drafts/18-labor.md
-      - drafts/19-transportation.md
-      - drafts/20-veterans-affairs.md
-  - "Section 4: The Economy":
-      - drafts/21-commerce.md
-      - drafts/22-treasury.md
-      - drafts/23-export-import-bank.md
-      - drafts/24-federal-reserve.md
-      - drafts/25-small-business-administration.md
-      - drafts/26-trade.md
-  - "Section 5: Independent Regulatory Agencies":
-      - drafts/27-financial-regulators.md
-      - drafts/28-fcc.md
-      - drafts/29-fec.md
-      - drafts/30-ftc.md
-  - "Section 6: What Project 2025 Ignored":
-      - drafts/31-courts.md
-  - Papers and appendices:
-      - drafts/appendix-power-vs-limits.md
-      - drafts/standalone-power-of-the-purse.md
-      - drafts/standalone-prosecution-branch.md
-      - drafts/standalone-mission-accountability.md
-  - Research:
-      - research/ch05-studies.md
+
+# Project 2025 analyses are extras: linked from each chapter and the home page, not in the menu.
+not_in_nav: |
+  drafts/p2025/
