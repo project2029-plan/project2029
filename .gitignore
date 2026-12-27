@@ -4,3 +4,6 @@ source/
 site/
 .venv/
 __pycache__/
+
+# Working style guide: kept local, not published
+STYLE.md
