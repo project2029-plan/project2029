@@ -3,6 +3,7 @@
 Stats, worked out each time the site builds:
   authors        distinct people in the file's git history
   open comments  open `reader-comment` issues naming the page, plus Hypothesis annotations on it
+  votes          👍 / 👎 on the page's giscus discussion (GitHub Discussions, Announcements category)
   words          words in the file
 
 Network lookups (GitHub, Hypothesis) never break the build: if one fails, that number shows as "–".
@@ -17,6 +18,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import badges    # hooks/badges.py: review, readiness and AI-like writing badges
 import contents  # hooks/contents.py: the table of contents in contents.yml
 from suggest_links import RENAMED  # same site-path -> repo-path map as the edit links
 
@@ -105,6 +107,60 @@ def _open_issue_counts(repo_url):
         return None
 
 
+VOTES_QUERY = """
+query($owner: String!, $name: String!, $cursor: String) {
+  repository(owner: $owner, name: $name) {
+    discussions(first: 100, after: $cursor) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        title
+        category { name }
+        reactionGroups { content reactors { totalCount } }
+      }
+    }
+  }
+}"""
+
+
+def _votes(repo_url):
+    """{page path without slashes: (up, down)} from the giscus discussions, or None if unreachable."""
+    m = re.match(r"https://github\.com/([^/]+)/([^/]+)", repo_url.rstrip("/"))
+    tok = _github_token()
+    if not m or not tok:
+        return None
+    votes, cursor = {}, None
+    try:
+        while True:
+            body = json.dumps({"query": VOTES_QUERY,
+                               "variables": {"owner": m.group(1), "name": m.group(2), "cursor": cursor}})
+            req = urllib.request.Request(
+                "https://api.github.com/graphql", data=body.encode(),
+                headers={"Authorization": f"Bearer {tok}", "User-Agent": "project2029-site"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                data = json.load(r)["data"]["repository"]["discussions"]
+            for d in data["nodes"]:
+                if d["category"]["name"] != "Announcements":
+                    continue
+                count = {g["content"]: g["reactors"]["totalCount"] for g in d["reactionGroups"]}
+                votes[d["title"].strip("/")] = (count.get("THUMBS_UP", 0), count.get("THUMBS_DOWN", 0))
+            if not data["pageInfo"]["hasNextPage"]:
+                return votes
+            cursor = data["pageInfo"]["endCursor"]
+    except Exception:
+        return None
+
+
+def _votes_for(votes, page_url):
+    """Match a page to its discussion: giscus titles discussions by the page's URL path."""
+    if not votes:
+        return None
+    want = page_url.strip("/")
+    for title, v in votes.items():
+        if title == want or title.endswith("/" + want):
+            return v
+    return None
+
+
 def _annotation_count(page_url):
     q = urllib.parse.urlencode({"uri": page_url, "limit": 0})
     return _get_json(f"https://api.hypothes.is/api/search?{q}").get("total", 0)
@@ -125,7 +181,7 @@ def _network_stats(config, rows):
                 return row["src"], None
         with ThreadPoolExecutor(8) as pool:
             notes = dict(pool.map(one, rows))
-    _state["net"] = {"issues": issues, "notes": notes}
+    _state["net"] = {"issues": issues, "notes": notes, "votes": _votes(config["repo_url"])}
     _state["net_time"] = now
     return _state["net"]
 
@@ -168,6 +224,7 @@ def on_nav(nav, config, files):
                                 "title": it["title"] or os.path.basename(it["file"])})
                 continue
             row = _row(root, f)
+            row["status"] = it["status"]
             rows.append(row)
             extra = contents.companion(it["file"])
             cf = files.get_file_from_path(extra) if extra else None
@@ -198,6 +255,7 @@ def on_page_markdown(markdown, page, config, files):
     if page.file.src_uri != "index.md" or not PLACEHOLDER.search(markdown):
         return markdown
     groups, rows = _state["rows"]
+    root = os.path.dirname(config["config_file_path"])
     net = _network_stats(config, rows)
     issues, notes = net["issues"], net["notes"]
 
@@ -216,11 +274,31 @@ def on_page_markdown(markdown, page, config, files):
         f'<p class="home-totals">{len(chapters)} documents · {total_words:,} words · '
         f'{_n(sum(known) if known else None, "open comment")}</p>'
     )
+    tally = {}
+    for r in chapters:
+        if r.get("status"):
+            tally[r["status"]] = tally.get(r["status"], 0) + 1
+    ready = {}
+    for r in chapters:
+        if r.get("status"):
+            k, _ = badges.readiness(root, r["repo_path"], r["status"])
+            ready[k] = ready.get(k, 0) + 1
+    out.append(
+        '<p class="home-status">'
+        + " ".join(f'<span class="badge status-{k}">{html.escape(contents.STATUSES[k][0])}: {n}</span>'
+                   for k, n in sorted(tally.items(), key=lambda kv: list(contents.STATUSES).index(kv[0])))
+        + "<br>"
+        + " ".join(f'<span class="badge ready-{k}">{html.escape(badges.READINESS[k][0])}: {n}</span>'
+                   for k, n in sorted(ready.items(), key=lambda kv: list(badges.READINESS).index(kv[0])))
+        + "</p>"
+    )
 
     def stats(r):
-        return " · ".join([
-            _n(r["authors"], "author"), _n(comments(r), "open comment"), _n(r["words"], "word"),
-        ])
+        parts = [_n(r["authors"], "author"), _n(comments(r), "open comment"), _n(r["words"], "word")]
+        v = _votes_for(net.get("votes"), r["url"]) if r["url"] else None
+        if v:
+            parts.append(f"👍 {v[0]} · 👎 {v[1]}")
+        return " · ".join(parts)
 
     for title, items in groups:
         if not items:
@@ -233,7 +311,8 @@ def on_page_markdown(markdown, page, config, files):
                 out.append(f'<li class="planned"><span class="title">{html.escape(r["title"])}</span>'
                            '<span class="stats">Coming</span></li>')
                 continue
-            line = (f'<li><a href="{html.escape(r["url"])}">{html.escape(r["title"])}</a>'
+            badge = " " + badges.render(root, r["src"]) if r.get("status") else ""
+            line = (f'<li><a href="{html.escape(r["url"])}">{html.escape(r["title"])}</a>{badge}'
                     f'<span class="stats">{stats(r)}</span>')
             a = r.get("analysis")
             if a:
@@ -242,8 +321,26 @@ def on_page_markdown(markdown, page, config, files):
             out.append(line + "</li>")
         out.append("</ul>")
     out.append(
+        '<p class="legend"><strong>Has the author read it through?</strong> '
+        + " ".join(f'<span class="badge status-{k}">{html.escape(label)}</span> {html.escape(text)}'
+                   for k, (label, text) in contents.STATUSES.items())
+        + "</p>"
+    )
+    out.append(
+        '<p class="legend"><strong>Is it ready for action?</strong> '
+        + " ".join(f'<span class="badge ready-{k}">{html.escape(label)}</span> {html.escape(text)}'
+                   for k, (label, text) in badges.READINESS.items())
+        + "</p>"
+    )
+    out.append(
+        '<p class="legend"><strong>How AI-like does it read?</strong> '
+        f'<span class="badge ai-low">AI-like writing: 0–33</span> <span class="badge ai-mid">34–66</span> '
+        f'<span class="badge ai-high">67–100</span> {html.escape(badges.AI_NOTE)}</p>'
+    )
+    out.append(
         '<p class="legend">Authors: people whose edits are in the page\'s history. '
         "Open comments: reader comments not yet resolved, plus margin annotations. "
+        "👍 / 👎: votes from GitHub accounts at the bottom of each page. "
         'Numbers update each time the site rebuilds. <a href="how-to-contribute/">How to contribute</a></p>'
     )
     out.append("</nav>")

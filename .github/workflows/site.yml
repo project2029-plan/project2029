@@ -3,15 +3,20 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Refresh the home page's comment counts when reader comments open or close,
-  # and every 6 hours for margin annotations.
+  # Refresh the home page's comment and vote counts when reader comments or page
+  # discussions change, and every 6 hours for margin annotations and votes.
   issues:
     types: [opened, closed, reopened, edited, labeled, unlabeled]
+  discussion:
+    types: [created, edited, deleted]
+  discussion_comment:
+    types: [created, edited, deleted]
   schedule:
     - cron: "17 */6 * * *"
 permissions:
   contents: read
   issues: read
+  discussions: read
   pages: write
   id-token: write
 concurrency:

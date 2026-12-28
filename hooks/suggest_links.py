@@ -4,11 +4,14 @@ The site reads drafts through symlinks in docs/, so MkDocs's own edit links woul
 point at docs/drafts/..., which GitHub can't edit. This maps them back, and adds a
 "Suggest an edit / Comment" line under each page's title.
 """
+import html
+import os
 import re
 from urllib.parse import quote
 
 from mkdocs.utils import get_relative_url
 
+import badges    # hooks/badges.py: review, readiness and AI-like writing badges
 import contents  # hooks/contents.py: where each chapter's Project 2025 analysis lives
 
 # Site path -> path in the repo, for files linked into docs/ under another name.
@@ -43,6 +46,18 @@ def on_page_markdown(markdown, page, config, files):
         href = get_relative_url(pf.url, page.file.url)
         label = "📎 Project 2025 analysis" if contents.companion(src) else "← Back to the chapter"
         related = f'<a href="{href}">{label}</a> · '
+    # Say how finished the page is, and ask for the kind of help it needs.
+    banner = ""
+    root = os.path.dirname(config["config_file_path"])
+    status = contents.status_for(root, src)
+    if status:
+        label, text = contents.STATUSES[status]
+        banner = (
+            f'\n\n<p class="page-badges">{badges.render(root, src)}</p>\n'
+            f'\n<div class="admonition page-status status-{status}">'
+            f'<p class="admonition-title">{html.escape(label)}</p>'
+            f"<p>{html.escape(text)}</p></div>\n"
+        )
     bar = (
         f'\n\n<p class="suggest-bar">{related}'
         f'<a href="{page.edit_url}">✎ Suggest an edit</a> · '
@@ -53,5 +68,5 @@ def on_page_markdown(markdown, page, config, files):
     lines = markdown.split("\n")
     for i, line in enumerate(lines):
         if line.startswith("# "):
-            return "\n".join(lines[: i + 1]) + bar + "\n".join(lines[i + 1 :])
-    return bar + markdown
+            return "\n".join(lines[: i + 1]) + banner + bar + "\n".join(lines[i + 1 :])
+    return banner + bar + markdown

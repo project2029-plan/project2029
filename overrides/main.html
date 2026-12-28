@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block announce %}
-  <strong>First draft, open for edits.</strong> Anyone can suggest changes.
+  <strong>First draft, open for edits.</strong> Each page says how finished it is. Anyone can suggest changes.
   <a href="{{ 'how-to-contribute/' | url }}">How to contribute</a>
 {% endblock %}
 {% block extrahead %}
@@ -23,6 +23,33 @@
                           margin: .15rem 0 0 1rem; }
     .home-toc .analysis a { font-weight: 400; }
     .home-toc .legend { font-size: .7rem; color: var(--md-default-fg-color--light); margin-top: 1.5rem; }
+    .badge { display: inline-block; font-size: .62rem; font-weight: 600; line-height: 1.5; padding: 0 .45em;
+             border-radius: 3px; vertical-align: middle; white-space: nowrap; }
+    .badge.status-reviewed   { background: #e3f1e5; color: #1e5b2b; }
+    .badge.status-incomplete { background: #fff2d6; color: #6b4a00; }
+    .badge.status-rethinking { background: #fbe1e1; color: #8a1c1c; }
+    .badge.ready-ready   { background: #e3f1e5; color: #1e5b2b; }
+    .badge.ready-discuss { background: #e1ecfb; color: #1a4480; }
+    .badge.ready-check   { background: #fff2d6; color: #6b4a00; }
+    .badge.ready-hold    { background: #fbe1e1; color: #8a1c1c; }
+    .badge.ai-low  { background: #eeeeee; color: #333; }
+    .badge.ai-mid  { background: #e9e1f5; color: #4a2a7a; }
+    .badge.ai-high { background: #d9c8f0; color: #3b1670; }
+    .badge[title] { cursor: help; }
+    .badges .badge { margin: 0 .15em .15em 0; }
+    .md-typeset .page-badges { margin: -.4rem 0 .2rem; }
+    .md-typeset .page-badges .badge { font-size: .7rem; }
+    .home-status { margin: -.6rem 0 1rem; line-height: 1.9; }
+    .home-toc .legend .badge { margin-left: .4em; }
+    .md-typeset .admonition.page-status { font-size: .78rem; margin: .6rem 0; }
+    .md-typeset .page-status.status-reviewed   { border-color: #2e7d32; }
+    .md-typeset .page-status.status-reviewed > .admonition-title   { background: #2e7d321a; }
+    .md-typeset .page-status.status-incomplete { border-color: #e0a100; }
+    .md-typeset .page-status.status-incomplete > .admonition-title { background: #e0a1001a; }
+    .md-typeset .page-status.status-rethinking { border-color: #c62828; }
+    .md-typeset .page-status.status-rethinking > .admonition-title { background: #c628281a; }
+    .md-typeset .page-status > .admonition-title::before { display: none; }
+    .md-typeset .page-status > .admonition-title { padding-left: .8rem; }
     @media (max-width: 60em) { .home-grid { grid-template-columns: 1fr; } .home-figure { position: static; order: -1; } }
   </style>
 {% endblock %}

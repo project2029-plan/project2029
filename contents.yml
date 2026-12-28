@@ -6,6 +6,11 @@
 # - A written page's title comes from its first "# " heading.
 # - Each chapter's Project 2025 analysis lives at drafts/p2025/<same file name> and is linked
 #   automatically once it exists. Don't list those files here.
+# - status: how finished a part is. It shows as a banner on the page and a badge on the home page.
+#     reviewed    the author has read it through and stands behind it
+#     incomplete  first draft, not yet read through; ideas may be missing (the default)
+#     rethinking  the core idea may be unsound; may be rebuilt or dropped
+#   Example: - { file: drafts/12-energy.md, status: reviewed }
 
 - file: drafts/00-introduction.md
   title: "Introduction — Power to the Many"
@@ -60,13 +65,14 @@
     - drafts/29-fec.md
     - drafts/30-ftc.md
 
-- section: "Section 6: What Project 2025 Ignored"
+- section: "Section 6: Existential Challenges: What Project 2025 Ignored"
   items:
     - { file: drafts/s6-opener.md, title: "Section 6 opener" }
     - drafts/31-courts.md
     - { file: drafts/32-social-security.md, title: "Chapter 32 — Social Security (new)" }
-    - { file: drafts/33-postal-service.md, title: "Chapter 33 — The Postal Service (new)" }
+    - { file: drafts/33-postal-service.md, title: "Chapter 33 — The Postal Service (new)", status: rethinking }
     - { file: drafts/34-artificial-intelligence.md, title: "Chapter 34 — Artificial Intelligence (new)" }
+    - { file: drafts/35-national-debt.md, title: "Chapter 35 — The National Debt (new)" }
 
 - file: drafts/99-onward.md
   title: "Onward!"
