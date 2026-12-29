@@ -1,6 +1,7 @@
 # Chapter 24 — Federal Reserve
 
-*Responds to: Mandate for Leadership 2025, Chapter 24, "Federal Reserve" (Paul Winfree), pp. 731–744.*
+*Responds to: Mandate for Leadership 2025, Chapter 24, "Federal Reserve," by Paul Winfree, a former
+deputy director of the White House Domestic Policy Council, pp. 731–744.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

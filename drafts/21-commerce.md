@@ -1,7 +1,7 @@
 # Chapter 21 — Department of Commerce
 
-*Responds to: Mandate for Leadership 2025, Chapter 21, "Department of Commerce" (Thomas F. Gilman),
-pp. 663–690.*
+*Responds to: Mandate for Leadership 2025, Chapter 21, "Department of Commerce," by Thomas F.
+Gilman, a former Commerce Department chief financial officer, pp. 663–690.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

@@ -102,3 +102,4 @@ This section covers how I'd suggest we do that.
 | 1. The White House Office | The President executes; Congress decides. Emergency power for real emergencies only, wars only by Congress's choice, and a President under the same law as everyone else |
 | 2. The Executive Office of the President | Every dollar Congress votes reaches the people it was voted for, on time, and every government service is good and fast |
 | 3. The central personnel agencies | The best public servants in the world, hired in weeks, paid to stay, judged on how well they serve, and answering anyone who calls |
+| A fourth branch | Justice no President can subvert: federal prosecution led by an elected, nonpartisan Attorney General, with no one immune |

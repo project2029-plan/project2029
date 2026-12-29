@@ -158,7 +158,7 @@ people who get student loans to students. They come from every walk of life and 
 country, and they want one thing: to serve this country in a job they're fit for. If you want your
 government to do something, it won't be done by someone you voted for. It will be done by someone
 whose job it is to carry out the law you asked your member of Congress to pass. The "deep state"
-that resisted in 2025 was following the law and keeping the government on the rails (Ch. 3).
+that resisted in 2017 was following the law and keeping the government on the rails (Ch. 3).
 
 Hollow it out and there will be more mistakes, more people unreached, more lapses, and more
 disappointment. We don't make government effective by running it like a business and cutting every
@@ -176,8 +176,7 @@ them to change a mission** Congress set (#12).
 
 The deepest problem Project 2025 exploited is older than 2025. **When money is speech, only the rich are
 heard** (THEMES.md #8). *Citizens United* is among the worst decisions the Supreme Court has ever made,
-alongside *Dred Scott*, and Congress will never fix it, because its members are the ones cashing the
-checks. So we go around them, the way the Constitution allows: a constitutional amendment, started
+alongside *Dred Scott*, and it needs a Constitutional fix the way the Constitution allows: a constitutional amendment, started
 by the states, saying plainly that money is not speech (Ch. 29).
 
 The same principle runs through the economy. **No kings in the marketplace:** break up the giants that

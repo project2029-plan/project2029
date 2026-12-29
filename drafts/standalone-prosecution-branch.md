@@ -84,10 +84,10 @@ be designed in from the start:
 | Check | Held by | How |
 |---|---|---|
 | **Removal** | Congress | Impeachment and removal, as for any federal officer. |
-| **Elections** | The people | 5-year terms; two terms at most. |
+| **Elections** | The people | 5-year terms; two terms at most; a nonpartisan ballot; candidates must have served as prosecutors or judges. |
 | **Charging** | Grand juries and courts | Indictment by grand jury. Judges dismiss abusive or selective prosecutions. |
 | **Funding** | Congress | Congress controls the budget, just as it does for everything else in government. No floor is written into the Constitution. Starving the branch to stop a case would be in plain view, and voters and the courts judge it. Fits the power-of-the-purse brief. *(Decided, Dec. 2026.)* |
-| **Prosecuting the prosecutor** | A conflicts counsel | When the AG or senior staff are themselves accused, a counsel chosen by a set method takes the case, so the AG never judges their own case. **[DECIDE: the selection method]** |
+| **Prosecuting the prosecutor** | A conflicts counsel | When the AG or senior staff are themselves accused, a counsel chosen by a method Congress sets by law takes the case, so the AG never judges their own case. *(Decided, Dec. 2026: Congress decides.)* |
 | **Inspector General and transparency** | Independent IG, public reports | Publishes charging policies, annual case statistics, and a written explanation whenever a case involving a public official is declined. |
 | **Pardons** | President | **The pardon stays with the President, by design.** The power to prosecute and the power to absolve must never sit in the same branch, because a prosecutor who can also forgive can trade charges for favors. The President's pardon is the check on an overzealous prosecution branch, just as the prosecution branch checks the President. There are no limits on whom the President may pardon. The price of *accepting* one is full disclosure (Section 5). |
 
@@ -115,8 +115,8 @@ rule only decides what the public learns in return.
 
 1. **The statement.** Within 60 days of a pardon, and before it takes effect, the recipient
    files a sworn statement with the pardon. It describes each offense covered, what the recipient
-   did, and every person who directed, joined, or knew of it. It is published in full. **[DECIDE:
-   the deadline]**
+   did, and every person who directed, joined, or knew of it. It is published in full. *(Decided, Dec. 2026:
+   60 days.)*
 2. **The pardon covers only what's disclosed.** A blanket pardon ("any offenses from 2025 to
    2029") protects only the crimes actually described in the statement. Anything left out was
    never pardoned. This ends the open-ended, preemptive pardon without forbidding it.
@@ -162,7 +162,7 @@ Even without the amendment, much of this is already available:
 - **A reform President can attach full disclosure as a condition** to every pardon they grant,
   modeling the amendment before it passes.
 
-## 6. Design questions to work through **[DECIDE]**
+## 6. Design questions to work through
 
 1. **What moves to the new branch?** *Decided (Ch. 17):* everything that investigates or enforces
    the law, because investigating is part of the core job. That means the 93 U.S. Attorneys and the
@@ -173,16 +173,23 @@ Even without the amendment, much of this is already available:
    independent court (Ch. 17, Hole 8).
 2. **Civil enforcement.** *Decided (Ch. 17):* civil enforcement of the law (civil rights, antitrust,
    environmental, fraud) moves too. The branch makes sure the law is followed, by whoever breaks it.
-3. **Military justice.** The President stays commander in chief. Recommended: ordinary
-   discipline stays in the chain of command, while serious crimes and law-of-war violations go
-   to the prosecution branch. It would use the existing Offices of Special Trial Counsel to try
-   military members by court-martial (Ch. 4, Hole 3).
-4. **Partisan or nonpartisan ballot.** State experience shows elected AGs often become partisan
-   figures. Options include a nonpartisan ballot, a qualifications requirement (e.g., years as a
-   prosecutor or judge), or a bar on the AG running for other office for some years after
-   leaving.
-5. **Vacancies.** If the AG dies or resigns, who serves? Recommended: a deputy chosen by the
-   AG and confirmed by the Senate in advance, serving until the next scheduled election.
+3. **Military justice.** *Decided (Dec. 2026):* military justice stays with the military and doesn't
+   cross the boundary. The President stays commander in chief. Service members are tried by
+   court-martial, by independent military prosecutors outside the chain of command (the Offices of
+   Special Trial Counsel). Civilian officials, who aren't under the military code, answer to the
+   prosecution branch. When a chain of orders reaches a civilian, the military prosecutors hand over
+   what they've found (Ch. 4, item 12).
+4. **A nonpartisan office.** *Decided (Dec. 2026):* a nonpartisan ballot, and qualifications to run
+   (years as a prosecutor or judge). State experience shows elected AGs often become partisan
+   figures. We as a nation need to prevent this office from becoming partisan: it's a crew of
+   referees, umpires, and linesmen who impartially and completely track the laws and find those who
+   break them. There is no bar on running for other office afterward. If an AG becomes a partisan
+   figure anyway, that's for the voters to correct.
+5. **Vacancies.** *Decided (Dec. 2026):* if the AG dies or resigns, the Chief Justice of the United
+   States steps in until a special election can be held.
+   - **Legal questions to plan for.** The Chief Justice would be leading the office that brings
+     cases to the courts the Chief Justice leads. While serving, the Chief Justice steps aside from
+     every case the branch brings. Congress sets how soon the special election must be held.
 6. **Security clearances and national security cases.** Espionage and terrorism prosecutions
    depend on classified information that the executive controls. The amendment needs a duty for
    the executive to share it with the branch.
@@ -199,7 +206,7 @@ hardest thing in American politics, and Project 2029 says so plainly. But the ar
 doesn't belong to one party:
 
 - **Every American who has ever believed a prosecution was political** has a reason to support
-  it. That includes Republicans who believed the cases against President Trump were political,
+  it. That includes Republicans who believed the cases against the President were political,
   and Democrats who believe the 2025–26 cases were. An independent, elected prosecutor answers
   both.
 - **It takes a weapon off the table for both sides.** No future President, of either party, can

@@ -68,14 +68,9 @@ measured. The scorecard is unique to each agency, because the FBI's job isn't So
 ### 2. Independent measurement
 
 A nonpartisan office measures and publishes the scorecards every year, or every quarter where
-possible. The options:
-
-- A new **Office of Mission Accountability** inside GAO, Congress's watchdog.
-- An expanded Inspector General role.
-- A statistical agency with BLS-style independence.
-
-**[DESIGN: which body, and how to protect it after *Trump v. Slaughter*. GAO is a legislative
-branch agency, which may make it the most durable choice.]**
+possible: a new **Office of Mission Accountability** inside GAO, Congress's watchdog. GAO is a
+legislative branch agency, so after *Trump v. Slaughter*, when a President can fire executive
+officials at will, it's the most durable home. *(Decided, Dec. 2026.)*
 
 ### 3. The public's voice: two channels
 
@@ -91,16 +86,16 @@ branch agency, which may make it the most durable choice.]**
   - Issue public findings that Congress must respond to in the next appropriations cycle.
 
   Selection by lot (sortition) is how juries already work, and it keeps the panels from being
-  captured by parties or interest groups. **[DESIGN: panel size and term; whether findings can
-  trigger mandatory hearings or a leadership review]**
+  captured by parties or interest groups. Each panel has 24 members serving one-year terms, and its
+  findings force a public hearing by the committee of jurisdiction. *(Decided, Dec. 2026.)*
 
 ### 4. Consequences: leadership
 
 - Agency heads and senior executives sign **performance agreements tied to the scorecard.**
 - For mission-critical agencies like the FBI: a fixed term for the head, renewable on performance,
   with removal for cause *including sustained failure on the statutory scorecard.* That makes
-  "failure to do the job" a lawful, public, nonpolitical reason for removal. **[DESIGN: legal
-  research on removal standards post-*Slaughter*]**
+  "failure to do the job" a lawful, public, nonpolitical reason for removal. (Decided, Dec. 2026. Still
+  to do: legal research on removal standards after *Slaughter*.)
 - When a field office or unit misses its mission measures for two consecutive years, its
   leadership is reviewed. The review covers its resources too, because sometimes the problem is
   that Congress didn't fund the job (*good and fast, not cheap*).
@@ -117,7 +112,8 @@ branch agency, which may make it the most durable choice.]**
   fair appeals process** (see Ch. 3, item 10).
 - **Turnover set agency by agency.** Each agency's expected turnover reflects its performance
   rather than a fixed quota. A high-performing agency should see little forced turnover, and a
-  failing unit should see more. **[DESIGN: formula; who certifies it]**
+  failing unit should see more. The committee of jurisdiction sets the formula, and GAO certifies
+  it. *(Decided, Dec. 2026.)*
 
 ### 6. The union's role
 
@@ -149,7 +145,7 @@ only Congress can act on: **should this agency be shaped differently?**
 - **The trigger.** If any mission of a multi-mission agency misses its scorecard targets for two
   consecutive years, the committee of jurisdiction must hold a public structural-review hearing.
   Within 180 days, it reports whether to keep the agency together, split it, or move a mission
-  elsewhere, with its reasons. **[DECIDE: the trigger period]**
+  elsewhere, with its reasons. Two years is enough time to change course. *(Decided, Dec. 2026.)*
 - **The data.** Congress decides on the raw data, not on agency press releases or summaries.
   That means case-level records, staffing and time allocation, budget execution, and the
   independent measuring office's findings, which the agency must provide (see "Agencies must
@@ -194,8 +190,8 @@ in 2029.
   it is itself a scored failure.
 
 **Accountability for the deadlines:** the measuring office publishes a running public tracker of
-which committees have issued their scorecards on time. **[DESIGN: enactment vehicle, whether one
-omnibus Mission Accountability Act sets the deadlines and each committee fills in its agencies]**
+which committees have issued their scorecards on time. How it's enacted, whether in one Mission
+Accountability Act or committee by committee, is for Congress to decide.
 
 ---
 

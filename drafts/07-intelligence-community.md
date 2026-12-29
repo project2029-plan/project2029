@@ -1,7 +1,7 @@
 # Chapter 7 — Intelligence Community
 
-*Responds to: Mandate for Leadership 2025, Chapter 7, "Intelligence Community" (Dustin J. Carmack),
-pp. 201–234. Carmack was chief of staff to the Director of National Intelligence in 2020–21.*
+*Responds to: Mandate for Leadership 2025, Chapter 7, "Intelligence Community," by Dustin J.
+Carmack, a former chief of staff to the Director of National Intelligence (2020–21), pp. 201–234.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags.
@@ -100,7 +100,8 @@ More than anywhere else in the Mandate:
   ([NPR](https://www.npr.org/2025/04/04/nx-s1-5352419/far-right-activist-appears-to-take-credit-for-general-in-charge-of-nsa);
   [CBS](https://www.cbsnews.com/news/gen-timothy-haugh-head-of-nsa-and-cyber-command-is-fired))
 - **Clearances revoked.** On day one, an executive order pulled the clearances of about 50 former
-  officials who signed the 2020 Hunter Biden laptop letter, as Project 2025 urged (p. 213)
+  officials who signed a 2020 letter about a laptop belonging to a candidate's son, as Project 2025
+  urged (p. 213)
   ([PBS](https://www.pbs.org/newshour/politics/trump-moves-to-revoke-clearances-of-ex-intel-officials-who-signed-letter-on-hunter-biden-laptop)).
   On Aug. 19, 2025, the DNI revoked 37 more, current and former officials, many of whom had
   worked on Russia. The memo gave no evidence of wrongdoing.
@@ -114,13 +115,13 @@ More than anywhere else in the Mandate:
   elections and which Congress created in law (50 U.S.C. § 3059), calling it "redundant."
   ([ODNI fact sheet](https://www.odni.gov/files/ODNI/documents/ODNI-20-Fact-Sheet.pdf);
   [Just Security](https://www.justsecurity.org/119653/wjh-dismantling-foreign-malign-influence-center/))
-- **Former officials referred for prosecution (July–Aug. 2025).** The DNI referred Obama-era
-  officials to the Justice Department over the 2016 Russia assessment, calling it a "treasonous
-  conspiracy." The Attorney General opened a grand jury investigation; reporting found the claims
-  misrepresented what the assessment concluded. It grew into a "grand conspiracy" probe with grand
-  juries in Florida and Washington. A career prosecutor left the case in Apr. 2026 after doubting it
-  could be prosecuted, and a former CIA director was subpoenaed in Sept. 2026. No charges had been
-  reported by December.
+- **Former officials referred for prosecution (July–Aug. 2025).** The DNI referred the
+  officials who served in 2016 to the Justice Department over the 2016 Russia assessment, calling it
+  a "treasonous conspiracy." The Attorney General opened a grand jury investigation; reporting found
+  the claims misrepresented what the assessment concluded. It grew into a "grand conspiracy" probe
+  with grand juries in Florida and Washington. A career prosecutor left the case in Apr. 2026 after
+  doubting it could be prosecuted, and a former CIA director was subpoenaed in Sept. 2026. No
+  charges had been reported by December.
   ([CNN](https://edition.cnn.com/2025/08/04/politics/justice-department-russia-grand-jury);
   [PBS](https://www.pbs.org/newshour/politics/ap-sources-witnesses-subpoenaed-to-testify-before-d-c-grand-jury-in-john-brennan-investigation);
   [NPR](https://www.npr.org/2026/09/15/nx-s1-5969390/ex-cia-director-subpoenaed))
@@ -423,9 +424,9 @@ the hospital, water plant, or county clerk being attacked.
 ## 4. Decisions
 
 - **Decided: Section 702 is out.** It's a long-running fight that predates this Administration,
-  and it doesn't pass the kitchen-table test: it fixes nothing Trump broke and puts nothing on any
-  family's table. Same for prepublication review of former officials' books. The draft takes no
-  position on either.
+  and it doesn't pass the kitchen-table test: it fixes nothing this Administration broke and puts
+  nothing on any family's table. Same for prepublication review of former officials' books. The
+  draft takes no position on either.
 - **Decided: the FBI's intelligence role moves with the FBI.** The FBI looks inward: it gathers
   intelligence inside the country on threats that reach in from outside. That work belongs with
   the FBI, separate from the agencies that gather intelligence abroad. If the FBI moves to the

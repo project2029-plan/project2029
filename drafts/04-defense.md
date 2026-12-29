@@ -1,7 +1,7 @@
 # Chapter 4 — Department of Defense
 
-*Responds to: Mandate for Leadership 2025, Chapter 4, "Department of Defense" (Christopher
-Miller), pp. 91–132. Miller was Acting Secretary of Defense in late 2020 and early 2021.*
+*Responds to: Mandate for Leadership 2025, Chapter 4, "Department of Defense," by Christopher
+Miller, a former Acting Secretary of Defense (late 2020 to early 2021), pp. 91–132.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026).** Items marked **[VERIFY]**
 > need a primary source before anything goes out.
@@ -116,9 +116,9 @@ The chapter makes several points worth endorsing outright:
   signed in June, but both sides violated the ceasefire. As of Dec. 2026, the U.S. is blockading
   Iran, ships are hitting mines in the Strait of Hormuz, and new sanctions keep coming.
   - **Congress has voted to stop it four times.** On Dec. 10, 2026, the House passed its fourth
-    war powers resolution of the year, 213–208, with four Republicans joining. The Senate rejected the previous one in November. The resolution
-    is concurrent, so it doesn't bind the President, and the Administration calls the War Powers
-    Resolution unconstitutional.
+    war powers resolution of the year, 213–208, with four Republicans joining. The Senate rejected
+    the previous one in November. The resolution is concurrent, so it doesn't bind the President,
+    and the Administration calls the War Powers Resolution unconstitutional.
   - **The American people oppose it:** 59% against, 29% in favor (Silver Bulletin).
   - **The cost:** at least 21 service members killed and 865 wounded by October, and nearly $40 billion
     in direct costs by one CBO estimate
@@ -127,8 +127,7 @@ The chapter makes several points worth endorsing outright:
     **[VERIFY: current figures]**.
   ([CFR Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran);
   [Stars and Stripes](https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html);
-  [Al Jazeera live, Dec. 8](https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh);
-  [Wikipedia overview, to be replaced with primary sources](https://en.wikipedia.org/wiki/2026_Iran_war))
+  [Al Jazeera live, Dec. 8](https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh))
   **[VERIFY: U.S. casualties, cost, the June memorandum's status, the poll, the roll call]**
 - **Boat strikes (from Sept. 2025).** Lethal strikes on alleged drug-smuggling boats in the
   Caribbean and Eastern Pacific have killed at least 259 people in about 78 strikes as of Dec. 23,
@@ -175,10 +174,10 @@ The chapter makes several points worth endorsing outright:
 | **Military at the border** (p. 92): done, and troops sent into American cities | **No military family on food stamps** (p. 104): military families lost food benefits in the shutdown **[VERIFY]** |
 | **Budget growth** (pp. 108–127): about $1 trillion | **Faster acquisition by fixing "chronic understaffing"** (p. 101): civilian workforce cut instead **[VERIFY]** |
 
-**The pattern again: took the power, dropped the limits.** The administration took the power to start wars,
-send troops into American cities, and fire the officers and lawyers who objected, while dropping the
-limits that make a military trustworthy: a vote of Congress before war, the law of war in combat, and a
-nonpartisan officer corps.
+**The pattern again: took the power, dropped the limits.** The administration took the power to
+start wars, send troops into American cities, and fire the officers and lawyers who objected, while
+dropping the limits that make a military trustworthy: a vote of Congress before war, the law of war
+in combat, and a nonpartisan officer corps.
 
 ---
 
@@ -192,8 +191,8 @@ trusts is a military the whole country stands behind.
 It's a dangerous world, and our adversaries increasingly see no barrier to the open use of force to get
 what they want. The war in Ukraine shows we need to be vigilant and ready to adapt to a changing
 battlefield. To say warfare has changed completely in the past few years is an understatement: there are
-killing machines in the air and on the ground. We need to revamp, retool, and retrain our military to use
-our strengths, achieve our legitimate military objectives, and protect our people in harm's way.
+killing machines in the air and on the ground. We need to revamp, retool, and retrain our military
+to use our strengths, achieve our legitimate military objectives, and protect our people in harm's way.
 
 **Principle: mission first.** The armed forces exist to keep America safe. Every other question
 is measured against that one, and four things follow from it:
@@ -261,15 +260,16 @@ remained less willing to speak up.
    rule applies to everyone.
 8. **Review the 2025 removals.** An independent board of experts recommended by their peers
    (THEMES.md #15), not chosen by party, reviews senior officer removals and promotion actions
-   since Jan. 2025. Where removal was political rather than performance-based, the board recommends remedies.
+   since Jan. 2025. Where removal was political rather than performance-based, the board recommends
+   remedies.
 
 ### C. Repair the holes (structural fixes)
 
 **Hole 1: The military has been turned inward.** Using troops against American cities, over
 governors' objections, breaks a principle as old as the Republic. It also spends the trust the
 military needs at home: Americans can't see troops as their protectors while troops are policing
-their streets. Restating the existing law won't fix it. The law itself is the hole: the Insurrection Act is centuries old, vague, and gives a
-President nearly unreviewable discretion.
+their streets. Restating the existing law won't fix it. The law itself is the hole: the Insurrection
+Act is centuries old, vague, and gives a President nearly unreviewable discretion.
 
 9. **Insurrection Act reform.**
    - Define narrowly what counts as an insurrection or obstruction of law.
@@ -324,8 +324,8 @@ the documented neglect makes the case on its own.]**
     - Every authorization must state its objective, the conditions that count as success, and
       when it expires. The Secretary reports progress against them to Congress every 90 days.
     - Arms sales need affirmative approval, and emergency powers sunset.
-    - Model: National Security Powers Act (Murphy–Lee–Sanders, 117th Cong.), notably bipartisan.
-      **[VERIFY]**
+    - Model: National Security Powers Act (117th Cong.), notably bipartisan: its Senate sponsors
+      came from both parties. **[VERIFY]**
     - **What the mission test would have required before Feb. 28, 2026.** Before the first strike
       on Iran, the President would have come to Congress with answers to four questions: *What is
       the objective? What counts as winning? When does the authorization end? Who is behind us?*
@@ -352,16 +352,17 @@ the policy did not. Those prosecutions started at the bottom, which is right, bu
 stopped there. **Project 2029 starts at the bottom and works up, and the case isn't closed until
 it reaches whoever gave the order.**
 
-12. **An independent prosecutor for law-of-war violations.** Under the prosecution-branch
-    amendment (`standalone-prosecution-branch.md`), this is a division of the new branch. Until
-    then, it's the most independent office a statute can create, with authority to investigate and prosecute
-    law-of-war and unlawful-killing offenses by service members and civilian officials alike.
-    - **Military members** are prosecuted by court-martial. Model: the Offices of Special Trial
-      Counsel created by the FY2022 NDAA, which already took serious crimes out of commanders'
-      hands. Extend their jurisdiction to law-of-war violations. Retirees remain subject to the
-      UCMJ. **[VERIFY]**
+12. **Independent prosecutors for law-of-war violations, on each side of the line.** Military justice
+    stays with the military and doesn't cross the boundary (author, Dec. 29, 2026).
+    - **Military members** are prosecuted by court-martial, by independent military prosecutors
+      outside the chain of command. Model: the Offices of Special Trial Counsel created by the FY2022
+      NDAA, which already took serious crimes out of commanders' hands. Extend their jurisdiction to
+      law-of-war violations. Retirees remain subject to the UCMJ. **[VERIFY]**
     - **Civilian officials**, who aren't under the UCMJ, are prosecuted in federal court under the
-      War Crimes Act and federal homicide law.
+      War Crimes Act and federal homicide law, by the prosecution branch
+      (`standalone-prosecution-branch.md`), or until it exists, by the most independent office a
+      statute can create. When a chain of orders reaches a civilian, the military prosecutors hand
+      over what they've found.
     - **The investigation starts at the bottom and works up.** It begins with the people who
       carried out the strikes and what they were told, then follows each order up the chain: who
       gave it, on what legal advice, and who knew. This is how prosecutors build any case against
@@ -395,8 +396,8 @@ it reaches whoever gave the order.**
   against the top of it. The pardon protects the person who was ordered. It exposes the person
   who gave the order.
 
-**Hole 4: The lawyers who say no can be fired.** The top uniformed lawyers of the Army and Air Force were
-removed in Feb. 2025 for giving professional advice the leadership didn't want.
+**Hole 4: The lawyers who say no can be fired.** The top uniformed lawyers of the Army and Air Force
+were removed in Feb. 2025 for giving professional advice the leadership didn't want.
 
 14. **Independent military lawyers.** Protect the Judge Advocates General by statute: fixed
     terms, removal only for cause, and a duty to give independent legal advice to the Secretary
@@ -415,16 +416,16 @@ removed in Feb. 2025 for giving professional advice the leadership didn't want.
 
 ### E. Move forward: a military the whole country stands behind
 
-**The goal: the best-run, best-cared-for military in the world, ready for the battlefield of today, sent to
-war only when the country decides, and able to account for every dollar.** The Mission Scorecard measures
-it every year (item 7).
+**The goal: the best-run, best-cared-for military in the world, ready for the battlefield of today,
+sent to war only when the country decides, and able to account for every dollar.** The Mission
+Scorecard measures it every year (item 7).
 
-> **The story: the general who waited for Congress.** In 1954, French forces were surrounded at Dien Bien
-> Phu, and some advisers urged a U.S. air strike. President Eisenhower, who had commanded the largest
-> invasion in history, said no unless Congress approved and allies joined. Congressional leaders of both
-> parties wanted to know who else would fight and how it would end. Without those answers, the strike
-> never came **[VERIFY: Apr. 1954 congressional leadership meeting]**. The general who knew war best
-> knew it needed the country behind it.
+> **The story: the general who waited for Congress.** In 1954, French forces were surrounded at Dien
+> Bien Phu, and some advisers urged a U.S. air strike. President Eisenhower, who had commanded the
+> largest invasion in history, said no unless Congress approved and allies joined. Congressional
+> leaders of both parties wanted to know who else would fight and how it would end. Without those
+> answers, the strike never came **[VERIFY: Apr. 1954 congressional leadership meeting]**. The
+> general who knew war best knew it needed the country behind it.
 
 **What works:**
 
@@ -436,11 +437,11 @@ it every year (item 7).
 
 #### E1. Revamp, retool, retrain
 
-1. **Ready for the new battlefield.** Ukraine has rewritten the rules of war in three years: cheap drones
-   in the air, on the ground, and at sea destroy tanks, ships, and aircraft worth thousands of times more;
-   jamming decides who can see and who can strike; and designs change every few weeks as each side
-   adapts **[VERIFY]**. Our bases in the Iran war have faced the same threats **[VERIFY]**. Within the
-   money Congress provides (§4):
+1. **Ready for the new battlefield.** Ukraine has rewritten the rules of war in three years: cheap
+   drones in the air, on the ground, and at sea destroy tanks, ships, and aircraft worth thousands
+   of times more; jamming decides who can see and who can strike; and designs change every few weeks
+   as each side adapts **[VERIFY]**. Our bases in the Iran war have faced the same threats
+   **[VERIFY]**. Within the money Congress provides (§4):
    - **Retool.** Buy the cheap and many alongside the exquisite and few. Build drones, counter-drone
      weapons, and the batteries that power them at home and with allies (item 5), fast enough to keep
      pace with the battlefield (item 2).
@@ -463,8 +464,8 @@ it every year (item 7).
    not cheap: a contracting officer who clears a $1 billion program six months sooner pays for
    herself many times over. **[VERIFY PPBE Commission report date and recommendations]**
 3. **Pass the audit.** Make a clean audit a statutory element of DoD's Mission Scorecard
-   (`drafts/standalone-mission-accountability.md`; item 7). Taxpayers fund roughly half of all discretionary spending through this
-   department, and they deserve to know where it goes.
+   (`drafts/standalone-mission-accountability.md`; item 7). Taxpayers fund roughly half of all
+   discretionary spending through this department, and they deserve to know where it goes.
 #### E3. Take care of the people
 
 4. **Take care of the force.** Adopt Project 2025's own commitments as law:
@@ -517,8 +518,8 @@ it every year (item 7).
 - **Decided: Who runs the prosecutor.** A revamped Justice Department, made a **fourth branch**
   by constitutional amendment, independent of the President, Congress, and the courts, under an
   elected Attorney General serving 5-year terms (two at most), so the AG's election rarely falls
-  in a presidential year. See `standalone-prosecution-branch.md`. Until it's ratified, these cases go to the strongest
-  independent counsel a statute can create (Ch. 1, item 13).
+  in a presidential year. See `standalone-prosecution-branch.md`. Until it's ratified, these cases
+  go to the strongest independent counsel a statute can create (Ch. 1, item 13).
 - **Decided: the kitchen-table test** (THEMES.md #0). Dropped in the Dec. 2026 pass: restoring academy
   libraries, curricula, and admissions policies; Pentagon press access (press freedom is in Ch. 8 and
   Ch. 28); codifying informal "tiered review" of arms sales (replaced by affirmative approval, item 11).

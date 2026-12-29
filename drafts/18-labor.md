@@ -1,7 +1,7 @@
 # Chapter 18 — Department of Labor and Related Agencies
 
-*Responds to: Mandate for Leadership 2025, Chapter 18, "Department of Labor and Related Agencies"
-(Jonathan Berry), pp. 581–618.*
+*Responds to: Mandate for Leadership 2025, Chapter 18, "Department of Labor and Related Agencies,"
+by Jonathan Berry, a former acting Assistant Secretary of Labor for Policy, pp. 581–618.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

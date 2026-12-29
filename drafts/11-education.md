@@ -1,7 +1,7 @@
 # Chapter 11 — Department of Education
 
-*Responds to: Mandate for Leadership 2025, Chapter 11, "Department of Education" (Lindsey M. Burke),
-pp. 319–362.*
+*Responds to: Mandate for Leadership 2025, Chapter 11, "Department of Education," by Lindsey M.
+Burke, Heritage's director of education policy, pp. 319–362.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such.

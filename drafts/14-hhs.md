@@ -1,7 +1,7 @@
 # Chapter 14 — Department of Health and Human Services
 
-*Responds to: Mandate for Leadership 2025, Chapter 14, "Department of Health and Human Services"
-(Roger Severino), pp. 449–497.*
+*Responds to: Mandate for Leadership 2025, Chapter 14, "Department of Health and Human Services," by
+Roger Severino, a former director of HHS's Office for Civil Rights, pp. 449–497.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -281,8 +281,10 @@ wealthy country.
 2. **Nobody pays for the right to be healthy.** People should be healthy and able to contribute, no
    matter their age. Care doesn't depend on your state, your job, your age, or this year's politics,
    and no state can block it. Ten states still refuse the ACA's Medicaid expansion
-   more than a decade later, leaving about 2.6 million adults uninsured (Ch. 11). We don't repeat
-   that.
+   more than a decade later, leaving about 2.6 million uninsured adults without the coverage they'd
+   qualify for if their state expanded
+   ([KFF](https://www.kff.org/medicaid/what-the-recent-elections-and-an-evolving-federal-policy-landscape-could-mean-for-medicaid-expansion-efforts-in-2027/)).
+   We don't repeat that.
 3. **Science in the open; the facts aren't for sale** (THEMES.md #9, #10). Independent scientists
    decide what the evidence says, in public, and industry money stays out.
 4. **Your body, your decisions.** Medical decisions belong to the patient, with their doctor, and

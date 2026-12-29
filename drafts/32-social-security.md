@@ -161,7 +161,7 @@ show up as investment income that pays nothing into Social Security (Ch. 34).
    rents and business profits pay the same 12.4% that wages do, dedicated to the trust funds. A
    worker's first dollar of pay is taxed; so is an owner's first dollar of profit. The leading bills
    in Congress start at $250,000 or $400,000; we start where wages start, at zero
-   ([Sanders fact sheet](https://www.sanders.senate.gov/wp-content/uploads/Social-Security-Expansion-Act-one-pager-2025.pdf);
+   ([Senate sponsor fact sheet](https://www.sanders.senate.gov/wp-content/uploads/Social-Security-Expansion-Act-one-pager-2025.pdf);
    [HousingWire](https://www.housingwire.com/articles/social-security-2100-act-seeks-higher-benefits-long-term-program-solvency/)).
    As the economy's income shifts from work to ownership, Social Security shifts with it.
    - **Questions to settle in the bill.** How it treats retirement accounts, the sale of a family's

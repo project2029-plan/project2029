@@ -104,4 +104,16 @@ Order: (1) the kitchen-table pass, Ch. 7–31; (2) the rest; (3) assembly last.
 6. Onward! (our closing).
 7. **Last:** assembly (title page, contents, a single day-one list, a single list of bills).
 
+**Review (started Dec. 29, 2026).** Order: (1) mechanical sweep, (2) Ch. 1–6 [VERIFY] + #14, (3) the
+tally pass, (4) the author's read-through of open decisions, (5) assembly. **(1) done Dec. 29:** Project
+2025 authors described by role in every chapter header (and in the Ch. 23/26/27 debates); recent people
+described by role in prose (deceased people may be named); four Wikipedia sources replaced; intro
+[VERIFY]s closed except the tally. Decided: keep the name "Project 2029"; the ODNI's "midterm 'fraud'
+report" stays (it's a report's name). Revised same day: Project 2025's authors are named again, with their roles; dates replace
+"first-term"; direct quotes are never changed. **Decisions in (Dec. 29):** Ch. 10 bonus size is
+Congress's; Ch. 33 stays "rethinking" (needs its own deep dive; set-your-own-price added as a thought
+experiment); PEPFAR 26M (program's count); Ch. 14's 2.6M sourced to KFF; the prosecution-branch
+amendment moves into Section 1 after Ch. 3 (13 chapters rely on it); its open choices and the
+mission-accountability paper's are decided (see each file). **(2) Ch. 1 done Dec. 29:** 19 [VERIFY]s sourced, #14 checked, Washington story and two-term line fixed.
+
 Decided: the filibuster is not a concern for this document; don't consider it (THEMES #20).

@@ -1,8 +1,7 @@
 # Chapter 5 — Department of Homeland Security
 
-*Responds to: Mandate for Leadership 2025, Chapter 5, "Department of Homeland Security" (Ken
-Cuccinelli), pp. 133–170. Cuccinelli was Senior Official Performing the Duties of the Deputy
-Secretary of DHS (2019–2021).*
+*Responds to: Mandate for Leadership 2025, Chapter 5, "Department of Homeland Security," by Ken
+Cuccinelli, a former acting Deputy Secretary of Homeland Security (2019–2021), pp. 133–170.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026).** Items marked **[VERIFY]**
 > need a primary source before anything goes out.
@@ -58,7 +57,7 @@ department to it: DHS "**enforces U.S. immigration laws impartially**" (p. 134).
 |---|---|---|
 | 5.20 | **Shift disaster costs to the states.** Federal share of 25% for small disasters, up to 75% at most. Raise the threshold for federal aid. Terminate DHS preparedness grants. Wind down federal flood insurance in favor of private insurance. | 153–154 |
 | 5.21 | **CISA:** end all mis- and disinformation work. On elections, help states with "cyber hygiene… but nothing more," and stay out "closer to an election." Dismiss the Cybersecurity Advisory Committee. | 155 |
-| 5.22 | **Coast Guard:** reinstate members discharged over the COVID vaccine. Re-vet Biden-era promotions. | 156–157 |
+| 5.22 | **Coast Guard:** reinstate members discharged over the COVID vaccine. Re-vet promotions made under the last administration. | 156–157 |
 
 ### What's notably absent
 

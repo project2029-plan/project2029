@@ -1,7 +1,7 @@
 # Chapter 10 — Department of Agriculture
 
-*Responds to: Mandate for Leadership 2025, Chapter 10, "Department of Agriculture" (Daren Bakst),
-pp. 289–318.*
+*Responds to: Mandate for Leadership 2025, Chapter 10, "Department of Agriculture," by Daren Bakst,
+a senior fellow at the Competitive Enterprise Institute, pp. 289–318.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such.
@@ -23,7 +23,7 @@ both criticize.
 |---|---|---|
 | 10.1 | **A narrow mission:** research and information, food safety threats, removing trade barriers, and removing "government barriers that undermine access to safe and affordable food." | 290–291 |
 | 10.2 | **"Defend American agriculture":** drop climate and equity goals, leave UN food-system efforts, and remove "transforming the food system" from USDA materials. | 291–294 |
-| 10.3 | **Stop using the CCC as a "slush fund."** The Secretary's discretionary power to spend Commodity Credit Corporation money (including $28 billion in Trump-era trade aid) is "a separation of powers problem." Don't use it; ask Congress to repeal it, or require prior approval by law. | 294–295 |
+| 10.3 | **Stop using the CCC as a "slush fund."** The Secretary's discretionary power to spend Commodity Credit Corporation money (including $28 billion in 2018–19 trade aid) is "a separation of powers problem." Don't use it; ask Congress to repeal it, or require prior approval by law. | 294–295 |
 
 ### Farm subsidies
 
@@ -248,7 +248,7 @@ The news is about tariffs and cuts. Underneath it is a slower problem that start
 
 | Carried out | Ignored, or the opposite was done |
 |---|---|
-| **SNAP work requirements** (p. 299): expanded far beyond the Trump-era rule, to adults up to 64 and parents of teens | **Don't use the CCC as a slush fund** (p. 294): $20 billion in CCC payments, $12 billion for the trade war and $8 billion for diesel, the same kind of aid the chapter criticized |
+| **SNAP work requirements** (p. 299): expanded far beyond the 2019 rule, to adults up to 64 and parents of teens | **Don't use the CCC as a slush fund** (p. 294): $20 billion in CCC payments, $12 billion for the trade war and $8 billion for diesel, the same kind of aid the chapter criticized |
 | **Climate and equity programs ended** (p. 293) | **Research is USDA's core** (p. 290): research and economics staff cut and relocated |
 | **SNAP costs cut** (p. 299–301) | **Job-training slots for anyone who asks** (p. 300): work requirements expanded with no duty on states to offer one |
 | | **Active forest management and fuel reduction** (p. 308): fuel work fell by more than a third and the budget was cut 24% |
@@ -541,7 +541,7 @@ again runs the most productive, most modern farms in the world.
 > land. Demonstration farms spread across the South. In 1914 Congress made the idea national in
 > the Smith-Lever Act, which put an extension agent within reach of every farm in America, working
 > with the land-grant colleges. Congress voted for it, so it has lasted more than a century
-> ([Wikipedia: Porter Farm](https://en.wikipedia.org/wiki/Porter_Farm);
+> ([Texas Historical Commission](https://atlas.thc.texas.gov/Details/5257008542);
 > [University of Arkansas Extension](https://www.uaex.uada.edu/extension-policies/history/default.aspx)).
 
 #### E1. The most modern farms in the world
@@ -613,7 +613,7 @@ Sources: [Wageningen](https://research.wur.nl/en/publications/water-use-efficien
     - **Each farmer chooses when to switch.** Any year, a farmer can take a payment as cash or as
       credit toward the things that make a farm more productive: the best seed and fertilizer, soil
       testing, precision equipment, drip irrigation, storage, repairs, and training. Credit is worth
-      more than the cash it replaces, so switching early pays **[DECIDE: size of the bonus]**.
+      more than the cash it replaces, so switching early pays. Congress sets the size of the bonus.
     - **Bank it for the big purchase.** A new tractor isn't bought every year, but when it is, it
       should be the best. Credits carry over so a farmer can save toward the big things.
     - **Everyone has switched by year 20.** No cash payments after that; the farm supports that remain

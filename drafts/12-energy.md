@@ -1,7 +1,8 @@
 # Chapter 12 — Department of Energy and Related Commissions
 
 *Responds to: Mandate for Leadership 2025, Chapter 12, "Department of Energy and Related
-Commissions" (Bernard L. McNamee), pp. 363–409.*
+Commissions," by Bernard L. McNamee, a former member of the Federal Energy Regulatory Commission,
+pp. 363–409.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such.

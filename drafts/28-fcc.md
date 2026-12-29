@@ -1,7 +1,8 @@
 # Chapter 28 — Federal Communications Commission
 
-*Responds to: Mandate for Leadership 2025, Chapter 28, "Federal Communications Commission," by Brendan
-Carr, pp. 845–860.*
+*Responds to: Mandate for Leadership 2025, Chapter 28, "Federal Communications Commission," by
+Brendan Carr, the FCC's senior Republican commissioner, who became its chair in Jan. 2025, pp.
+845–860.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

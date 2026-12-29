@@ -1,7 +1,7 @@
 # Chapter 30 — Federal Trade Commission
 
 *Responds to: Mandate for Leadership 2025, Chapter 30, "Federal Trade Commission," by Adam Candeub,
-pp. 869–882.*
+a former acting Assistant Secretary of Commerce, pp. 869–882.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

@@ -1,7 +1,8 @@
 # Chapter 19 — Department of Transportation
 
-*Responds to: Mandate for Leadership 2025, Chapter 19, "Department of Transportation"
-(Diana Furchtgott-Roth), pp. 619–640.*
+*Responds to: Mandate for Leadership 2025, Chapter 19, "Department of Transportation," by Diana
+Furchtgott-Roth, a former Deputy Assistant Secretary of Transportation for Research and Technology,
+pp. 619–640.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

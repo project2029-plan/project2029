@@ -1,7 +1,7 @@
 # Chapter 16 — Department of the Interior
 
-*Responds to: Mandate for Leadership 2025, Chapter 16, "Department of the Interior" (William Perry
-Pendley), pp. 517–538.*
+*Responds to: Mandate for Leadership 2025, Chapter 16, "Department of the Interior," by William
+Perry Pendley, a former head of the Bureau of Land Management, pp. 517–538.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -479,7 +479,7 @@ recovery; the parks fully staffed and repaired; the Colorado River in balance; a
 tribes kept. The Public Lands Scorecard measures it every year (E7, item 13).
 
 > **The story: the most popular thing Congress did that year.** In 2020, a divided Congress passed the
-> Great American Outdoors Act 73–25 in the Senate and 310–107 in the House, and President Trump
+> Great American Outdoors Act 73–25 in the Senate and 310–107 in the House, and the President
 > signed it. It funds the Land and Water Conservation Fund at $900 million a year, permanently, and
 > put up to $9.5 billion over five years into repairing the parks. In Dec. 2026 Congress renewed the
 > repair money, again with both parties. Public lands have never belonged to one party. They belong

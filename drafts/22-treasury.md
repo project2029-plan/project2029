@@ -1,7 +1,8 @@
 # Chapter 22 — Department of the Treasury
 
-*Responds to: Mandate for Leadership 2025, Chapter 22, "Department of the Treasury" (William L.
-Walton, Stephen Moore, and David R. Burton), pp. 691–716.*
+*Responds to: Mandate for Leadership 2025, Chapter 22, "Department of the Treasury," by William L.
+Walton, a leader of the 2016 presidential transition's economic team; Stephen Moore, a Heritage
+Foundation economist; and David R. Burton, a Heritage senior fellow, pp. 691–716.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

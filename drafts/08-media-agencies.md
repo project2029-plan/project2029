@@ -1,8 +1,8 @@
 # Chapter 8 — Media Agencies
 
 *Responds to: Mandate for Leadership 2025, Chapter 8, "Media Agencies": U.S. Agency for Global
-Media (Mora Namdar, pp. 235–245) and Corporation for Public Broadcasting (Mike Gonzalez,
-pp. 246–248).*
+Media, by Mora Namdar, a former State Department senior advisor (pp. 235–245), and Corporation for
+Public Broadcasting, by Mike Gonzalez, a Heritage Foundation fellow (pp. 246–248).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such.
@@ -221,10 +221,11 @@ correlation.
 **What viewers know, and how they vote**
 - **Selective facts change minds.** Researchers paid regular Fox viewers to watch CNN instead for
   a month in 2020. Their views shifted on several issues, and they became more likely to say Fox
-  wouldn't report a Trump mistake. The study's name for it is "partisan coverage filtering": not
-  outright lies, but choosing which facts the viewer ever hears. The authors note it happens on
-  both sides. The effect faded after viewers went back. (Broockman & Kalla, "The manifold effects of
-  partisan media on viewers' beliefs and attitudes," working paper, 2022, not yet peer-reviewed;
+  wouldn't report the President's mistakes. The study's name for it is "partisan coverage
+  filtering": not outright lies, but choosing which facts the viewer ever hears. The authors note it
+  happens on both sides. The effect faded after viewers went back. (Broockman & Kalla, "The manifold
+  effects of partisan media on viewers' beliefs and attitudes," working paper, 2022, not yet
+  peer-reviewed;
   [Berkeley News](https://news.berkeley.edu/2022/04/07/when-fox-news-viewers-flip-to-cnn-their-opinions-shift-too-study-finds))
 - **Fox moves votes and drives polarization.** Watching Fox News raised Republican vote share, and
   the effect feeds on itself: slanted coverage moves viewers, who then want more slant. (Martin &

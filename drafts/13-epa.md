@@ -1,7 +1,7 @@
 # Chapter 13 — Environmental Protection Agency
 
-*Responds to: Mandate for Leadership 2025, Chapter 13, "Environmental Protection Agency" (Mandy M.
-Gunasekara), pp. 417–445.*
+*Responds to: Mandate for Leadership 2025, Chapter 13, "Environmental Protection Agency," by Mandy
+M. Gunasekara, a former EPA chief of staff, pp. 417–445.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such.
@@ -659,7 +659,7 @@ market does most of the work, and energy policy (Ch. 12) does the rest.
     ([Congress.gov](https://www.congress.gov/bill/119th-congress/house-joint-resolution/35);
     [National Law Review](https://natlawreview.com/article/epa-extends-certain-compliance-deadlines-oil-and-natural-gas-clean-air-act))
 12. **Keep the bipartisan refrigerant phasedown.** The 2020 law phasing down HFCs passed with both
-    parties and was signed by President Trump in Dec. 2020, and American companies make the
+    parties and was signed by the President in Dec. 2020, and American companies make the
     replacements ([EPA](https://www.epa.gov/climate-hfcs-reduction/aim-act)). Keep the schedule (rejects p. 425).
 13. **Keep the greenhouse gas reporting.** You can't charge for what you don't measure.
 14. **Standards as the backstop.** Where the per-ton charge can't reach a source, emission standards

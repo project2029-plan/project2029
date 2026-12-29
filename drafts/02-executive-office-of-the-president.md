@@ -1,7 +1,8 @@
 # Chapter 2 — Executive Office of the President (OMB and the Policy Councils)
 
 *Responds to: Mandate for Leadership 2025, Chapter 2, "Executive Office of the President of the
-United States" (Russ Vought), pp. 43–68. The author became OMB Director in Feb. 2025.*
+United States," by Russ Vought, a former OMB Director, who returned to the job in Feb. 2025, pp.
+43–68.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026).** Items marked **[VERIFY]** need a
 > primary source before anything goes out.

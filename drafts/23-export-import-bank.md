@@ -1,8 +1,9 @@
 # Chapter 23 — Export–Import Bank
 
-*Responds to: Mandate for Leadership 2025, Chapter 23, "Export–Import Bank," pp. 717–730. The chapter
-is a debate: Veronique de Rugy argues the Bank should be abolished (pp. 717–724), and Jennifer
-Hazelton argues for keeping it (pp. 724–727).*
+*Responds to: Mandate for Leadership 2025, Chapter 23, "Export–Import Bank," pp. 717–730. The
+chapter is a debate: Veronique de Rugy, a Mercatus Center economist, argues the Bank should be
+abolished (pp. 717–724), and Jennifer Hazelton, a former Export–Import Bank official, argues for
+keeping it (pp. 724–727).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -52,8 +53,8 @@ made it an independent agency in 1945. Project 2025 couldn't agree on it, so it 
 
 ### Where we agree
 
-- **With de Rugy:** public money shouldn't flow mostly to a handful of giants that could borrow
-  anywhere (pp. 718, 722); small businesses deserve better (p. 722); the books must be reliable
+- **With de Rugy:** public money shouldn't flow mostly to a handful of giants that could
+  borrow anywhere (pp. 718, 722); small businesses deserve better (p. 722); the books must be reliable
   (p. 722); and if the Bank competes with China, it should lend where China lends (p. 723).
 - **With Hazelton:** China's debt-trap lending is a real threat (pp. 724–725); allies have lured
   American factories away (p. 726); the Bank should lend only where private banks won't (p. 726);
@@ -142,9 +143,10 @@ born in 1934 to put Americans back to work by financing sales that private banks
 few years it was winning allies too (see the story in E). A fair loan for something another country
 needs builds a friend, a customer, and a job here, all at once.
 
-**Both sides of Project 2025's debate have a point.** De Rugy is right that the Bank has been a bank for
-giants. Hazelton is right that walking away hands the field to China. The answer is not to abolish it
-or to keep it as it is. It's to point it at a public purpose and watch it closely.
+**Both sides of Project 2025's debate have a point.** De Rugy is right that the Bank has
+been a bank for giants. Hazelton is right that walking away hands the field to China. The
+answer is not to abolish it or to keep it as it is. It's to point it at a public purpose and watch
+it closely.
 
 **Principle: soft power abroad that makes opportunities at home: fair deals that win friends, jobs
 here, and the things we need, in the open, with a watchdog.**

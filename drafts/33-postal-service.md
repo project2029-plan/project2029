@@ -179,6 +179,10 @@ from 7 billion to 19 billion a year since 2021
     message, so junk costs the sender instead of costing you. And you can match it: pay what the
     sender paid, and that junk is turned away. With universal service paid for (item 6), the Postal
     Service doesn't depend on junk mail to pay its bills.
+    - **A thought experiment: set your own price.** What if junk had to pay *you* to reach you, at a
+      price you set? Set it at $1,000,000 and no one will ever pay it, so you're effectively off every
+      list. Set it at $1 and the junk still comes, but your attention earns you something. We'll
+      revisit it.
 
 **Hole 6: Moving means proving yourself over and over.** Every move means updating the IRS, Social
 Security, the VA, the DMV, the bank, and proving where you live to each of them.
@@ -307,8 +311,9 @@ Sources: [USPS Annual Report FY2026](https://about.usps.com/what/financials/annu
 - **#14.** A person at the counter helps (principle 8, E2); a change of address reaches every agency
   (item 11).
 - **Kitchen-table test.** Every item touches the mailbox, the phone, a package or a ballot.
-- **"Match the pay."** Read as: you pay what the junk sender paid, and that junk is turned away. The
-  free national "do not mail" list was dropped in its place. If you meant something else (the sender
-  pays you, or you set your own price), the item changes.
+- **"Match the pay."** Meant as written: you match what the junk sender paid and skip the hassle of
+  the letter. The free national "do not mail" list was dropped in its place. The idea of setting your
+  own price for junk to reach you is in item 10 as a thought experiment, to revisit (author,
+  Dec. 29, 2026).
 - **Overlap.** Ch. 28 covers verified caller ID; Ch. 29 covers ballots; Ch. 30 covers privacy for
   everyone else; Ch. 26 covers tariffs. Is that split right?

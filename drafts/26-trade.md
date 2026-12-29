@@ -1,8 +1,9 @@
 # Chapter 26 — Trade
 
-*Responds to: Mandate for Leadership 2025, Chapter 26, "Trade," pp. 765–824. The chapter is a debate:
-Peter Navarro makes "The Case for Fair Trade" (pp. 765–795), and Kent Lassman makes "The Case for Free
-Trade" (pp. 796–817).*
+*Responds to: Mandate for Leadership 2025, Chapter 26, "Trade," pp. 765–824. The chapter is a
+debate: Peter Navarro, the White House trade adviser in 2017–2021, makes "The Case for Fair Trade"
+(pp. 765–795), and Kent Lassman, the head of the Competitive Enterprise Institute, makes "The Case
+for Free Trade" (pp. 796–817).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -52,31 +53,33 @@ back by Congress. What happened in 2025–26 followed the first author.
 
 ### What's notably absent
 
-- **Who pays.** Navarro never mentions that tariffs are paid by Americans. Lassman does: about $1,200
-  per household a year from the first-term tariffs (p. 801).
-- **Workers and towns.** Navarro offers tariffs, not help. Lassman says adjustment is "spontaneous"
-  (p. 805). Neither has a plan for the towns hollowed out when the factory left.
+- **Who pays.** Navarro never mentions that tariffs are paid by Americans. Lassman does: about
+  $1,200 per household a year from the first-term tariffs (p. 801).
+- **Workers and towns.** Navarro offers tariffs, not help. Lassman says
+  adjustment is "spontaneous" (p. 805). Neither has a plan for the towns hollowed out when the
+  factory left.
 - **The clean energy race.** Neither mentions that China dominates solar panels, batteries, and
   electric vehicles, or that the world is buying them.
-- **Abuse as a cost advantage.** Navarro names the "sweatshops and pollution havens" (p. 792) but offers
-  only tariffs. Lassman would keep labor and environmental rules out of trade deals entirely (p. 797).
+- **Abuse as a cost advantage.** Navarro names the "sweatshops and pollution havens" (p.
+  792) but offers only tariffs. Lassman would keep labor and environmental rules out of
+  trade deals entirely (p. 797).
 
 ### Where we agree
 
-- **Tariffs are taxes, and the Constitution gives taxing power to Congress** (Lassman, p. 802). The
-  delegations to the President were "constitutionally dubious and ripe for abuse" (p. 802), and that's
-  what happened. And: "a cardinal rule in public policy is not to give yourself powers you wouldn't want
-  your opponents to have" (p. 797).
-- **Companies moved production abroad to chase cheap labor and lax pollution rules** (Navarro, p. 792),
-  and "Main Street manufacturers and workers bear the brunt."
+- **Tariffs are taxes, and the Constitution gives taxing power to Congress** (Lassman, p.
+  802). The delegations to the President were "constitutionally dubious and ripe for abuse" (p.
+  802), and that's what happened. And: "a cardinal rule in public policy is not to give yourself
+  powers you wouldn't want your opponents to have" (p. 797).
+- **Companies moved production abroad to chase cheap labor and lax pollution rules** (Navarro, p.
+  792), and "Main Street manufacturers and workers bear the brunt."
 - **Depending on China for medicines, chips, and rare earths is dangerous** (Navarro, p. 790).
-- **Blanket tariffs fail; target the cheaters** (Lassman, p. 815). Tariffs invited retaliation that cost
-  farmers $27 billion and cost about 75,000 manufacturing jobs (pp. 803–804).
-- **Trade strengthens alliances** (Lassman, p. 797), and the WTO's dispute system, which the United
-  States won 85% of the time, should work again (p. 812).
+- **Blanket tariffs fail; target the cheaters** (Lassman, p. 815). Tariffs invited
+  retaliation that cost farmers $27 billion and cost about 75,000 manufacturing jobs (pp. 803–804).
+- **Trade strengthens alliances** (Lassman, p. 797), and the WTO's dispute system, which the
+  United States won 85% of the time, should work again (p. 812).
 - **End China's "developing nation" status** (p. 815), and crack down on counterfeits (p. 790).
-- **Workers who lose their jobs should get the same help whatever the reason** (Lassman, p. 806). We'd
-  make that help strong.
+- **Workers who lose their jobs should get the same help whatever the reason** (Lassman, p.
+  806). We'd make that help strong.
 
 ---
 
@@ -189,9 +192,10 @@ research, and competition (Ch. 11; Ch. 18; Ch. 21; Ch. 22; Ch. 25), not walls.
 **Tariffs are taxes, and only Congress taxes** (Ch. 22). If a tariff or a ban on foreign goods is ever
 needed, Congress votes for it, with a purpose and an end date.
 
-**Project 2025's debate.** Lassman is mostly right: tariffs hurt us more than anyone, and the power to
-tax belongs to Congress. Navarro is right that companies left for sweatshops and pollution havens, and
-that we can't depend on a rival for what keeps us alive. His answer, walls, is wrong.
+**Project 2025's debate.** Lassman is mostly right: tariffs hurt us more than anyone,
+and the power to tax belongs to Congress. Navarro is right that companies left for
+sweatshops and pollution havens, and that we can't depend on a rival for what keeps us alive. His
+answer, walls, is wrong.
 
 **Principle: trade is soft power. Open markets where Made in America competes and wins; no tariff or
 ban without a vote of Congress; allies as partners; the same rules for every product sold here, so goods

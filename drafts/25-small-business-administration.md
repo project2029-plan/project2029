@@ -1,7 +1,7 @@
 # Chapter 25 — Small Business Administration
 
 *Responds to: Mandate for Leadership 2025, Chapter 25, "Small Business Administration," by Karen
-Kerrigan, pp. 745–764.*
+Kerrigan, the head of the Small Business & Entrepreneurship Council, pp. 745–764.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

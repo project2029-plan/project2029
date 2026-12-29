@@ -1,7 +1,7 @@
 # Chapter 29 — Federal Election Commission
 
 *Responds to: Mandate for Leadership 2025, Chapter 29, "Federal Election Commission," by Hans A. von
-Spakovsky, pp. 861–868.*
+Spakovsky, a former FEC commissioner, pp. 861–868.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -128,7 +128,7 @@ and willful violations as crimes (p. 861). Project 2025 argues that the FEC's pr
   appeal goes on
   ([ABC News](https://abcnews.com/Politics/judge-permanently-blocks-trump-eo-requiring-proof-citizenship/story?id=134175354);
   [Inquirer](https://www.inquirer.com/politics/nation/trump-elections-judge-proof-of-citizenship-20260624.html);
-  [Wikipedia: EO 14399](https://en.wikipedia.org/wiki/Executive_Order_14399);
+  [White House: EO 14399](https://www.whitehouse.gov/presidential-actions/2026/03/ensuring-citizenship-verification-and-integrity-in-federal-elections/);
   [Brennan Center](https://www.brennancenter.org/our-work/court-cases/league-women-voters-massachusetts-v-trump-march-2026-mail-voting-executive)).
 - **Voter rolls demanded.** The Justice Department sued 30 states and D.C. for their unredacted voter
   rolls. All 26 judges who have ruled, appointed by Presidents of both parties, threw the suits out; a
@@ -229,8 +229,7 @@ voters.**
 
 **Hole 1: Money talks over voters.** Since *Citizens United*, there is no limit on what the rich and
 corporations may spend to elect a candidate, so long as they don't coordinate with the campaign. About
-500 donors now supply nearly three-quarters of all super PAC money (§2). And Congress won't fix it: its
-members are elected with those checks.
+500 donors now supply nearly three-quarters of all super PAC money (§2). It needs a constitutional fix.
 
 7. **A constitutional amendment: money is not speech** (THEMES.md #13). This is one of the big things a
    constitutional amendment is for. The text can be short:
@@ -305,8 +304,9 @@ calls the four-vote rule a safeguard (p. 866). In practice it's a lock.
 ([House History](https://history.house.gov/Institution/Origins-Development/Proportional-Representation/)).
 In 1790 a representative served about 34,000 people. In 1910, about 212,000. Today, about 761,000, more
 than lived in Virginia, the largest state, in 1790 (747,610), when its two senators represented the
-whole state ([1790 census](https://en.wikipedia.org/wiki/1790_United_States_census)). A representative that far from voters answers to the people who can reach them: donors and
-lobbyists.
+whole state
+([Census Bureau](https://www.census.gov/library/publications/1793/dec/number-of-persons.html)). A
+representative that far from voters answers to the people who can reach them: donors and lobbyists.
 
 13. **Grow the House.** Every election, each state's number of House seats doubles, and each district
     splits in two, until each representative serves no more than **50,000 people**: about four

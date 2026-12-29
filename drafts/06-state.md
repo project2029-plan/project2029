@@ -1,7 +1,7 @@
 # Chapter 6 — Department of State
 
-*Responds to: Mandate for Leadership 2025, Chapter 6, "Department of State" (Kiron K. Skinner),
-pp. 171–200. Skinner directed the State Department's Policy Planning Staff in 2018–2019.*
+*Responds to: Mandate for Leadership 2025, Chapter 6, "Department of State," by Kiron K. Skinner, a
+former director of the State Department's Policy Planning Staff (2018–2019), pp. 171–200.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026).** Items marked **[VERIFY]** need a
 > primary source before anything goes out.
@@ -35,7 +35,7 @@ recommendations are about control of the department.
 | # | Recommendation | Page |
 |---|---|---|
 | 6.7 | Stop enforcing unratified treaties. Identify executive "agreements" that are really treaties and **suspend compliance until they're sent to the Senate.** Withdraw from treaties pending in the Senate for 20+ years. | 175 |
-| 6.8 | A cost-benefit review of every international organization. Praises the first Trump term's withdrawals from the WHO, UNESCO, the U.N. Human Rights Council, and UNRWA funding. | 191 |
+| 6.8 | A cost-benefit review of every international organization. Praises the 2017–2021 withdrawals from the WHO, UNESCO, the U.N. Human Rights Council, and UNRWA funding. | 191 |
 | 6.9 | Align all foreign policy with the **Geneva Consensus Declaration** (anti-abortion) and the **Commission on Unalienable Rights**. Treat human rights treaties strictly by text, not as "living instruments." | 191–192 |
 
 ### Visas and refugees
@@ -516,7 +516,7 @@ convince the people back home that the price was right, or go back and undo the 
 recently, Presidents of both parties mostly worked that way. The exceptions prove the rule:
 - President Carter ended the defense treaty with Taiwan in 1979 without a vote, and the courts
   declined to decide whether he could (*Goldwater v. Carter*).
-- President Obama joined the Paris Agreement and the Iran deal as executive agreements, not
+- The Paris Agreement and the Iran deal were joined in 2015–16 as executive agreements, not
   treaties.
 
 Because those agreements never had Congress behind them, the next President could undo them
@@ -542,7 +542,7 @@ State Mission Scorecard measures it every year (item 12).
 |---|---|---|
 | **The Marshall Plan** (1948) | Rebuilt Europe, enemies included, by a vote of Congress | Seventy years of alliance and trade **[VERIFY]** |
 | **The U.S.–Japan alliance** (1951, 1960) | Bound a former enemy to us by treaty | The anchor of peace in Asia (Hole 1) **[VERIFY]** |
-| **PEPFAR** (2003) | Fought AIDS abroad, passed with both parties | Millions of lives saved, and lasting goodwill **[VERIFY: lives-saved estimate]** (Ch. 9) |
+| **PEPFAR** (2003) | Fought AIDS abroad, passed with both parties | An estimated 26 million lives saved, by the program's own count, and lasting goodwill ([KFF](https://www.kff.org/global-health-policy/fact-sheet/the-u-s-presidents-emergency-plan-for-aids-relief-pepfar/); Ch. 9) |
 
 #### E1. Compete with China, and win the energy century
 

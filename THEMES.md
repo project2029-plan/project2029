@@ -270,8 +270,8 @@ states, so the project spends that only on big-ticket items. (User, 2026-12-23.)
   1. The fourth branch for justice, with no immunity for anyone, including the President
      (`standalone-prosecution-branch.md`; Ch. 1, Ch. 17).
   2. **Money is not speech,** closing *Citizens United* (Ch. 29, item 7). *Citizens United* is among the
-     worst decisions the Court has made, alongside *Dred Scott*. Congress won't propose it because its
-     members benefit from the big checks, so it is pursued **through the states** (Article V: 34
+     worst decisions the Court has made, alongside *Dred Scott*. It needs a constitutional fix,
+     pursued **through the states** (Article V: 34
      applications call a convention; 38 ratify). After it passes, let the laws on the books work. (User,
      2026-12-24.)
 - **Everything else is done by law.** When the Court blocks a law that keeps the branches equal,
@@ -357,7 +357,7 @@ item 9).
 
 The civil service *is* the government: the "deep state" we were told to fear is the letter carrier, the
 IRS employee who designs the tax form, the scientist who decides which research gets funded, the people
-who get student loans to students. They carry out the laws Congress passes; in 2025 the "deep state" that
+who get student loans to students. They carry out the laws Congress passes; in 2017 the "deep state" that
 resisted was following the law and keeping the government on the rails. Civil service exams prove fitness
 for the job. Hollowing it out means more mistakes, more people unreached, more lapses. **Government should
 be big. It should be deep. It should be effective.** Not by "running it like a business" and cutting every

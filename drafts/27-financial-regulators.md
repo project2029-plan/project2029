@@ -1,8 +1,8 @@
 # Chapter 27 — Financial Regulators (SEC, CFTC, CFPB)
 
 *Responds to: Mandate for Leadership 2025, Chapter 27, "Financial Regulatory Agencies," pp. 829–844:
-"Securities and Exchange Commission and Related Agencies" by David R. Burton (pp. 829–837) and
-"Consumer Financial Protection Bureau" by Robert Bowes (pp. 837–839).*
+"Securities and Exchange Commission and Related Agencies," by David R. Burton, a Heritage senior
+fellow (pp. 829–837), and "Consumer Financial Protection Bureau," by Robert Bowes (pp. 837–839).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

@@ -14,6 +14,7 @@
 
 - file: drafts/00-introduction.md
   title: "Introduction — Power to the Many"
+  status: reviewed
 
 - section: "Section 1: Taking the Reins of Government"
   items:
@@ -21,6 +22,7 @@
     - drafts/01-white-house-office.md
     - drafts/02-executive-office-of-the-president.md
     - drafts/03-central-personnel-agencies.md
+    - drafts/standalone-prosecution-branch.md
 
 - section: "Section 2: The Common Defense"
   items:
@@ -81,7 +83,6 @@
   items:
     - drafts/appendix-power-vs-limits.md
     - drafts/standalone-power-of-the-purse.md
-    - drafts/standalone-prosecution-branch.md
     - drafts/standalone-mission-accountability.md
 
 - section: "Research"

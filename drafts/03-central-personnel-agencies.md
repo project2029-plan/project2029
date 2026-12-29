@@ -1,8 +1,8 @@
 # Chapter 3 — The Civil Service (OPM, MSPB, FLRA, OSC)
 
 *Responds to: Mandate for Leadership 2025, Chapter 3, "Central Personnel Agencies: Managing the
-Bureaucracy" (Donald Devine, Dennis Dean Kirk, Paul Dans), pp. 69–86. One author was Project 2025's
-director.*
+Bureaucracy," by Donald Devine, a former OPM Director; Dennis Dean Kirk, a Heritage personnel-policy
+director; and Paul Dans, Project 2025's director, pp. 69–86.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026).** Items marked **[VERIFY]**
 > need a primary source before anything goes out.
@@ -133,7 +133,7 @@ come from every walk of life and every part of the country, and they want one th
 in a job they're fit for. A civil service exam is just that, proof that someone is fit for the job they
 want. If you want your government to do something, it won't be done by someone you voted for. It will be
 done by someone whose job it is to carry out the law you asked your member of Congress to pass. The "deep
-state" that resisted in 2025 was following the law and keeping the government on the rails.
+state" that resisted in 2017 was following the law and keeping the government on the rails.
 
 Hollow it out and there will be more mistakes, more people unreached, more lapses, and more
 disappointment in how things are. **Government should be big. It should be deep. It should be effective**

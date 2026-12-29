@@ -1,7 +1,7 @@
 # Chapter 17 — Department of Justice
 
-*Responds to: Mandate for Leadership 2025, Chapter 17, "Department of Justice" (Gene Hamilton),
-pp. 545–580.*
+*Responds to: Mandate for Leadership 2025, Chapter 17, "Department of Justice," by Gene Hamilton, a
+former counselor to the Attorney General, pp. 545–580.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -63,7 +63,7 @@ for foes" (p. 547).
 | # | Recommendation | Page |
 |---|---|---|
 | 17.26 | **Prosecute immigration offenses in every district;** help DHS find immigrants in "sanctuary" jurisdictions. | 567 |
-| 17.27 | **Reverse the last administration's immigration rulings;** reissue the first Trump rules; end the *Flores* settlement. | 567–568 |
+| 17.27 | **Reverse the last administration's immigration rulings;** reissue the 2017–2021 rules; end the *Flores* settlement. | 567–568 |
 | 17.28 | **An anti-fraud program in the immigration courts;** appointees throughout. | 568 |
 | 17.29 | **A "vast expansion" of political appointees** in every office, especially Civil Rights, the FBI, and the immigration courts. | 569 |
 | 17.30 | **Recall every detailee,** including those working for Congress. | 569 |

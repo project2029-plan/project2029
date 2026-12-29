@@ -1,7 +1,7 @@
 # Chapter 9 — Agency for International Development
 
-*Responds to: Mandate for Leadership 2025, Chapter 9, "Agency for International Development" (Max
-Primorac), pp. 253–282.*
+*Responds to: Mandate for Leadership 2025, Chapter 9, "Agency for International Development," by Max
+Primorac, a former acting chief operating officer of USAID, pp. 253–282.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags.

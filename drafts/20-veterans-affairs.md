@@ -1,7 +1,7 @@
 # Chapter 20 — Department of Veterans Affairs
 
-*Responds to: Mandate for Leadership 2025, Chapter 20, "Department of Veterans Affairs"
-(Brooks D. Tucker), pp. 641–656.*
+*Responds to: Mandate for Leadership 2025, Chapter 20, "Department of Veterans Affairs," by Brooks
+D. Tucker, a former VA assistant secretary and acting chief of staff, pp. 641–656.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency

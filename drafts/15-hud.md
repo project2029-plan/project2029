@@ -1,7 +1,7 @@
 # Chapter 15 — Department of Housing and Urban Development
 
-*Responds to: Mandate for Leadership 2025, Chapter 15, "Department of Housing and Urban Development"
-(Benjamin S. Carson, Sr.), pp. 503–512.*
+*Responds to: Mandate for Leadership 2025, Chapter 15, "Department of Housing and Urban
+Development," by Benjamin S. Carson, Sr., a former HUD Secretary, pp. 503–512.*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
