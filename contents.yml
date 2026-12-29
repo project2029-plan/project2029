@@ -72,7 +72,7 @@
     - { file: drafts/32-social-security.md, title: "Chapter 32 — Social Security (new)" }
     - { file: drafts/33-postal-service.md, title: "Chapter 33 — The Postal Service (new)", status: rethinking }
     - { file: drafts/34-artificial-intelligence.md, title: "Chapter 34 — Artificial Intelligence (new)" }
-    - { file: drafts/35-national-debt.md, title: "Chapter 35 — The National Debt (new)" }
+    - { file: drafts/35-national-debt.md, title: "Chapter 35 — The National Debt (new)", status: reviewed }
 
 - file: drafts/99-onward.md
   title: "Onward!"
