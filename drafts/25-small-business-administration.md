@@ -3,8 +3,9 @@
 *Responds to: Mandate for Leadership 2025, Chapter 25, "Small Business Administration," by Karen
 Kerrigan, pp. 745–764.*
 
-> **Status: REVIEWED, decisions in.** Items marked **[VERIFY]** need a primary source before
-> anything goes out. Agency structure and toplines are left to Congress.
+> **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
+> source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
+> structure and toplines are left to Congress.
 
 ---
 
@@ -54,8 +55,9 @@ keep it, but point it at cutting rules and away from direct help.
   close, get sold to a roll-up, or pass to the people who work there.
 - **Getting paid.** Nothing on big customers that make small suppliers wait 90 days or more for their
   money.
-- **Workers.** Nearly half of private-sector workers work for small businesses **[VERIFY: SBA Office
-  of Advocacy]**. They don't appear.
+- **Workers.** Nearly half of private-sector workers, 45.9%, work for small businesses
+  ([SBA Office of Advocacy](https://advocacy.sba.gov/wp-content/uploads/2025/06/United_States_2025-State-Profile.pdf)).
+  They don't appear.
 
 ### Where we agree
 
@@ -74,78 +76,77 @@ keep it, but point it at cutting rules and away from direct help.
 
 ## 2. What happened (2025–26)
 
-> Searched Dec. 2026. Each line needs a primary citation **[VERIFY]** before circulation. Officials
-> are described by role, not name.
+> Searched and sourced Dec. 2026. Officials are described by role, not name.
 
 - **Staff cut by about 43%.** In March 2025 the SBA announced a reorganization eliminating about 2,700
   of roughly 6,500 positions, mostly through resignations and expiring terms. A second reorganization
   followed in June 2026
   ([SBA](https://sba.gov/article/2025/03/21/small-business-administration-announces-agency-wide-reorganization);
   [CBS News](https://www.cbsnews.com/news/small-business-administration-40-percent-staff-cuts);
-  [SBA](https://www.sba.gov/article/2026/06/05/sba-announces-agency-wide-reorganization-modernize-drive-operational-efficiency-enhance))
-  **[VERIFY: final numbers]**.
+  [SBA](https://www.sba.gov/article/2026/06/05/sba-announces-agency-wide-reorganization-modernize-drive-operational-efficiency-enhance)).
 - **Student loans, then not.** The same month, the President said the SBA would take over the $1.7
-  trillion federal student loan portfolio. A court blocked the move, and in 2026 the loans began moving
-  to the Treasury instead
+  trillion federal student loan portfolio. It drew lawsuits and never happened; in March 2026 the
+  Education Department announced the loans would move to the Treasury instead
   ([NPR](https://www.npr.org/2025/03/21/nx-s1-5336330/trump-education-department-student-loans-special-education-fsa);
-  [OPB](https://www.opb.org/article/2026/03/20/federal-student-loans-will-move-to-treasury-education-dept-says/))
-  **[VERIFY: court order]**.
+  [OPB](https://www.opb.org/article/2026/03/20/federal-student-loans-will-move-to-treasury-education-dept-says/)).
 - **Green card holders shut out.** Since March 1, 2026, the main loan programs require every owner to be
   a U.S. citizen or national. A business with even a small stake held by a lawful permanent resident no
-  longer qualifies. Microloans followed in April. The change came by SBA policy notice, not by law
-  ([Venturize](https://venturize.org/blog/changes-sba-loan-eligibility-and-citizenship-requirements-what-you-need-know);
-  [Halford Capital](https://www.halfordcapital.com/resources/sba-loan-changes-2026))
-  **[VERIFY: SBA notice and SOP text]**.
+  longer qualifies; a December 2025 notice had allowed up to 5% held by non-citizens, and this one
+  replaced it. Microloans followed on April 1. The change came by SBA policy notice, not by law
+  ([SBA](https://www.sba.gov/sba-newsroom/2026/03/09/sba-bans-foreign-nationals-accessing-sba-backed-loans/);
+  [NAGGL](https://www.naggl.org/procedural-notice-revising-sop-50-10-8-for-new-citizenship-and-residency-requirements/);
+  [SBA](https://www.sba.gov/document/policy-notice-5000-877232-update-sop-52-00-b-microloan-program-citizenship-requirements)).
 - **A quarter of the contracting program suspended.** The SBA ordered all of the roughly 4,300 firms in
   its 8(a) program for small disadvantaged businesses to turn over three years of financial records in
   about six weeks. In January 2026 it suspended 1,091 firms, about a quarter of the program, that missed
   the deadline, and in March moved to terminate more than 620. It also opened a review of 15 years of
   contracts. In August 2026 a final rule ended the presumption that members of certain groups are
-  socially disadvantaged, following a 2023 court ruling
+  socially disadvantaged, following a 2023 court ruling. Some suspended firms were reinstated within
+  days once they showed they had complied; others appealed, and in June the SBA's own appeals office
+  rebuked it for changing its reasons mid-appeal
   ([SBA](https://www.sba.gov/article/2025/12/05/sba-orders-all-8a-participants-provide-financial-records);
   [SBA](https://www.sba.gov/sba-newsroom/2026/01/28/sba-suspends-over-1000-8a-firms-program-following-december-document-request/);
   [SBA](https://www.sba.gov/article/2026/03/04/sba-moves-terminate-over-620-firms-8a-federal-contracting-program-refused-turn-over-financial-data);
-  [Federal Register](https://www.federalregister.gov/documents/2026/08/11/2026-16370/reforms-to-13-cfr-124103-to-remove-sbas-8a-programs-rebuttable-presumption-of-social-disadvantage))
-  **[VERIFY: reinstatements on appeal]**.
+  [Federal Register](https://www.federalregister.gov/documents/2026/08/11/2026-16370/reforms-to-13-cfr-124103-to-remove-sbas-8a-programs-rebuttable-presumption-of-social-disadvantage);
+  [Crowell](https://www.crowell.com/en/insights/client-alerts/8a-participants-and-the-8a-program-under-the-microscope-or-on-the-chopping-block);
+  [National Law Review](https://natlawreview.com/article/oha-rebukes-sba-post-hoc-justification-8a-suspension-appeal)).
 - **Lending stopped in the shutdown.** The 43-day shutdown in fall 2025 halted SBA loan guarantees for
   nearly two months; the agency said $5 billion in loans was blocked
-  ([SBA](https://www.sba.gov/article/2025/11/13/shutdown-blocks-sba-delivering-5-billion-small-businesses-amid-trump-economic-comeback))
-  **[VERIFY]**.
+  ([SBA](https://www.sba.gov/article/2025/11/13/shutdown-blocks-sba-delivering-5-billion-small-businesses-amid-trump-economic-comeback)).
 - **The research programs lapsed for six months.** SBIR and STTR expired on September 30, 2025; no new
   awards could be made until Congress renewed them through 2031 in April 2026. Agencies restarted
   slowly
   ([CRS](https://www.everycrsreport.com/reports/IN12705.html);
-  [AIP](https://www.aip.org/fyi/congress-passes-small-business-research-reauthorization))
-  **[VERIFY: NIH restart]**.
+  [AIP](https://www.aip.org/fyi/congress-passes-small-business-research-reauthorization)).
 - **Bigger loans.** The combined limit on the main loan programs doubled to $10 million in July 2026.
-  Lending in FY 2026 was about $39.5 billion, the third-highest ever despite the shutdown
+  Lending in FY 2026 was about $39.5 billion, the third-highest ever despite the shutdown, though down
+  from the year before
   ([SBA](https://www.sba.gov/article/2026/05/18/sba-doubles-cumulative-7a-504-loan-limit-10-million);
-  [SBA](https://www.sba.gov/sba-newsroom/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26))
-  **[VERIFY]**.
+  [SBA](https://www.sba.gov/sba-newsroom/2026/11/02/sba-fuels-main-street-growth-100-billion-delivered-fy26);
+  [American Banker](https://www.americanbanker.com/news/sba-starts-new-fiscal-year-with-even-tighter-credit-box)).
 - **Advocacy turned to deregulation.** The Senate confirmed a Chief Counsel for Advocacy in August
   2025, the first in more than eight years. The office reports helping cut $110 billion in regulatory
-  costs for small business
+  costs for small business, by its own count
   ([SBA](https://www.sba.gov/article/2025/08/05/dr-casey-mulligan-sworn-chief-counsel-advocacy-us-small-business-administration);
-  [Advocacy](https://advocacy.sba.gov/2026/01/20/advocacy-releases-first-year-report-for-trump-47-deregulatory-efforts/))
-  **[VERIFY: method behind the $110 billion; current Chief Counsel]**.
+  [Advocacy](https://advocacy.sba.gov/2026/01/20/advocacy-releases-first-year-report-for-trump-47-deregulatory-efforts/)).
 - **COVID fraud: collections, few cases.** The SBA's inspector general estimates more than $200 billion
   in potentially fraudulent pandemic loans and grants. In April 2026 the SBA sent 562,000 suspected
   fraudulent loans to Treasury for collection; fewer than 1,000 of those borrowers had been
   investigated. A summer 2026 push charged about 80 new defendants
   ([SBA OIG testimony](https://www.sbc.senate.gov/public/_cache/files/5/9/59263780-33b1-48c0-98e0-5e5a27ecea45/DDC61737016C53C8748314323F2BF94773047A1D5E2C2E39ED08002675E4EFE4.kirk-testimony.pdf);
-  [SBA](https://www.sba.gov/article/2026/04/24/sba-sends-562000-suspected-fraudulent-loans-treasury-collections-totaling-22-billion))
-  **[VERIFY: dollar total sent to collections]**.
+  [SBA](https://www.sba.gov/article/2026/04/24/sba-sends-562000-suspected-fraudulent-loans-treasury-collections-totaling-22-billion)).
 - **Tariffs hit Main Street.** The Supreme Court struck down the emergency tariffs on February 20,
   2026, in a case brought in part by a small family business. Refunds began in April through a new
   Customs system; about 300,000 businesses may qualify. New tariffs were imposed under another law
   ([NPR](https://www.npr.org/2026/02/24/nx-s1-5723862/trump-tariffs-refunds-small-business);
-  [U.S. Chamber](https://www.uschamber.com/economy/tariff-refunds-faq-what-small-businesses-need-to-know-after-supreme-courts-ruling))
-  **[VERIFY: refunds paid to small firms]**. Small business bankruptcy filings were up 43% through
+  [U.S. Chamber](https://www.uschamber.com/economy/tariff-refunds-faq-what-small-businesses-need-to-know-after-supreme-courts-ruling)).
+  Only the importer of record can claim; by November about $147 billion had gone back to importers,
+  and the SBA hasn't reported how much reached small firms (Ch. 22). Small business bankruptcy
+  filings were up 43% through
   October 2026, with tariffs, the war with Iran, and inflation cited; a Federal Reserve survey found 42%
   of small firms facing higher costs from tariffs
   ([Spectrum News](https://spectrumlocalnews.com/snplus/news/2026/11/27/small-business-bankruptcy-rise-);
-  [Fortune](https://fortune.com/2026/03/05/small-businesses-raising-prices-because-of-tariffs-federal-reserve-gut-punch-no-money-to-hire/))
-  **[VERIFY]**.
+  [Fortune](https://fortune.com/2026/03/05/small-businesses-raising-prices-because-of-tariffs-federal-reserve-gut-punch-no-money-to-hire/)).
 
 ### Scorecard: carried out vs. ignored
 
@@ -232,9 +233,11 @@ math, and a path to follow their dream, then the money to do it.**
 
 3. **Staff to do the work.** Rebuild the counseling, loan oversight, disaster, fraud, and district
    office staff to the level the work needs; Congress funds it (THEMES.md #5).
-4. **Tariff refunds reach small firms.** The SBA helps small importers claim the refunds they're
-   owed, with interest, and warns them off refund scams. Congress studies relief for small firms that
-   paid the tariffs through their suppliers, who get no refund **[VERIFY: who can claim]**.
+4. **Tariff refunds reach small firms.** The SBA uses Customs' own import records to tell every small
+   importer what it's owed, helps it claim the refund with interest, and warns it off refund scams.
+   Only the importer of record can claim
+   ([Orrick](https://www.orrick.com/en/Insights/2026/03/Court-of-International-Trade-Orders-Refunds-for-IEEPA-Tariffs)),
+   so Congress studies relief for small firms that paid the tariffs through their suppliers.
 5. **Finish the fraud cases.** The inspector general and prosecutors go after the organized rings and
    the lenders who waved them through first, inside the 10-year limit Congress set in 2022. Collection
    letters alone aren't justice.
@@ -242,11 +245,12 @@ math, and a path to follow their dream, then the money to do it.**
 ### C. Repair the holes (structural fixes)
 
 **Hole 1: Our towns are owned from somewhere else.** No one even counts how many of a town's
-businesses are owned by people who live there. The studies that exist are local and scattered: in one
-Maine city, independents held about half of restaurant and grocery sales, 41% of pharmacy sales, and
-6% of banking; among the 20 largest cities, the independent share of stores ranged from about 43% to
-69% ([ILSR](https://ilsr.org/articles/key-studies-why-local-matters/);
-[Vivid Maps](https://vividmaps.com/independent-stores-in-america/)) **[VERIFY: sources and years]**.
+businesses are owned by people who live there. The studies that exist are local and scattered: in
+Grand Rapids, Michigan, in 2008, independents held about half of restaurant and grocery sales, 41% of
+pharmacy sales, and 6% of banking; in 2023, independents ran most stores in 18 of the 20 largest
+cities, up to 69% in Los Angeles
+([ILSR, citing Civic Economics](https://ilsr.org/articles/key-studies-why-local-matters/);
+[Vivid Maps, citing Merchant Machine](https://vividmaps.com/independent-stores-in-america/)).
 
 6. **Half of every town's businesses owned by people who live there.** That's the SBA's goal, for
    every city and town. This document sets the goal; Congress defines what counts, or directs the SBA
@@ -263,15 +267,18 @@ Maine city, independents held about half of restaurant and grocery sales, 41% of
      by taxing or banning chains. A town that wants a chain can have one.
    - **Legal questions to plan for.** A federal goal backed by help raises no problem. A state or city
      law that favors its own residents over outsiders can run into the Commerce Clause and the
-     Privileges and Immunities Clause **[VERIFY]**. Federal help to every resident who wants to build
+     Privileges and Immunities Clause (*United Building & Construction Trades Council v. Camden*,
+     1984), though a city spending its own money as a buyer has more room (*White v. Massachusetts
+     Council of Construction Employers*, 1983)
+     ([Justia](https://supreme.justia.com/cases/federal/us/465/208/);
+     [Justia](https://supreme.justia.com/cases/federal/us/460/204/)). Federal help to every resident who wants to build
      in their own town is the safe path.
 
 **Hole 2: The path is a mystery.** People have the skills and the ideas, but not the numbers. Many
 failed founders report that they "had no idea things would be this expensive"
-([UCLA Luskin](https://luskin.ucla.edu/news/why-small-businesses-fail-key-findings-from-the-wall-street-journal/))
-**[VERIFY]**. Only about half of new businesses last five years
-([SoFi, citing SBA](https://www.sofi.com/learn/content/6-reasons-small-businesses-fail/))
-**[VERIFY: SBA Office of Advocacy]**.
+([UCLA Luskin](https://luskin.ucla.edu/news/why-small-businesses-fail-key-findings-from-the-wall-street-journal/)).
+Only about half of new businesses last five years: 47% of those opened in the year to March 2021
+were still open in 2026 ([BLS](https://www.bls.gov/bdm/us_age_naics_00_table7.txt)).
 
 7. **The business math, public and free.** For every kind of business in every region, the SBA
    publishes the numbers: what similar businesses charge and pay, how many workers a business of that
@@ -319,14 +326,20 @@ paid. A giant can undercut a local shop until it closes, or a private equity fun
 veterinary practice or plumbing company in a region.
 
 12. **Paid in 30 days.** Large companies pay their small suppliers within 30 days, with interest after
-    that, as the federal government already must under the Prompt Payment Act (1982). Federal contractors
-    pay their small subcontractors on the same clock **[VERIFY: current FAR rules]**.
+    that, as the federal government already must under the Prompt Payment Act (1982). Federal
+    construction contractors already must pay subcontractors within 7 days of being paid
+    ([31 U.S.C. § 3905](https://www.law.cornell.edu/uscode/text/31/3905)); every federal contractor
+    pays its small subcontractors on the same clock.
 13. **Main Street's voice in competition cases.** The Office of Advocacy speaks for small business in
     merger reviews and monopoly cases, and reports each year on how concentration in each industry
     affects local ownership. Breakups are Ch. 30.
 
 **Hole 5: When owners retire, businesses close or get sold to roll-ups.** Millions of owners are
-baby boomers near retirement **[VERIFY: number of boomer-owned businesses with employees]**. Too many
+baby boomers near retirement: owners 55 and older hold an estimated 2.3 to 2.9 million businesses
+with employees
+([FAS](https://fas.org/publication/business-ownership-through-employee-ownership/);
+[Chicago Fed](https://www.chicagofed.org/publications/profitwise-news-and-views/2020/rethinking-options-for-retiring-entrepreneurs)).
+Too many
 businesses close for lack of a buyer, or are sold to a fund that cuts staff and raises prices, and
 another town loses a business it owned.
 
@@ -351,10 +364,10 @@ a corner store doesn't.
 **Hole 7: Help disappears when you need it most.** A shutdown stopped lending for two months; the
 research programs lapsed for six; disaster loans ran out of money after Hurricane Helene in 2024.
 
-17. **Help that doesn't lapse.** When a program's authorization runs out, counseling, loan guarantees, and
-    research awards continue on current terms until Congress renews or ends them. In a shutdown, disaster
-    loans keep running as life and safety; everything else stops with the rest of the government, because
-    shutdowns stay the pressure that makes Congress do its job (Ch. 2, item 9).
+17. **Help that doesn't lapse.** When a program's authorization runs out, counseling, loan guarantees,
+    and research awards continue on current terms until Congress renews or ends them. In a shutdown,
+    disaster loans keep running as life and safety; everything else stops with the rest of the
+    government, because shutdowns stay the pressure that makes Congress do its job (Ch. 2, item 9).
 18. **Disaster help, fast, through one front door.** The SBA makes disaster loans to businesses and
     nonprofits; FEMA handles homeowners and renters, since more than 90% of SBA disaster loans today go
     to individuals (p. 754): grants to replace what was lost, and loans to build back better (Ch. 5,
@@ -365,8 +378,8 @@ research programs lapsed for six; disaster loans ran out of money after Hurrican
 one deadline suspended a quarter of a program.
 
 19. **Who qualifies is set by Congress.** Eligibility for SBA programs is written in law; changes go
-    through public notice and comment. No one loses a loan, a contract, or program status without notice,
-    a chance to fix the problem, and a hearing.
+    through public notice and comment. No one loses a loan, a contract, or program status without
+    notice, a chance to fix the problem, and a hearing.
 
 **Hole 9: Pandemic money went out with no checks.** The inspector general estimates more than
 $200 billion in potentially fraudulent pandemic loans and grants.
@@ -387,42 +400,49 @@ $200 billion in potentially fraudulent pandemic loans and grants.
 
 | Proposal | What it does | Model / precedent |
 |---|---|---|
-| **Half of every town locally owned** | The SBA's goal; local ownership counted and published for every place; town plans; help, not penalties. | Main Street America (1980) **[VERIFY]** |
+| **Half of every town locally owned** | The SBA's goal; local ownership counted and published for every place; town plans; help, not penalties. | Main Street America (1980) |
 | **The business math, public** | Regional numbers for every kind of business, and a free planning tool, from public statistics only. | Census County Business Patterns; IRS published statistics |
 | **A counselor and a path for everyone** | Free counseling; pathways laid out; shared back office; one front door for permits. | Small Business Development Centers (1980); SCORE |
-| **Earn the match** | Matching loans released as milestones are hit; repaid once earning; lenders in every county. | SBA microloans (1991); CDFI Fund (1994) **[VERIFY]** |
+| **Earn the match** | Matching loans released as milestones are hit; repaid once earning; lenders in every county. | SBA microloans (1991); CDFI Fund (1994) |
 | **Investors in, then out** | A capped-return, buy-out investment form through registered portals; Congress sets the cap. | Regulation Crowdfunding (JOBS Act, 2012) |
 | **Contracts where the need is, kept local** | Contracting help for businesses based in, owned from, and hiring in places of need; no wealth or income paperwork. | HUBZone program (1997) |
-| **Paid in 30 days** | Large companies pay small suppliers within 30 days, with interest. | Prompt Payment Act (1982); EU Late Payment Directive (2011) **[VERIFY]** |
-| **Sell to the workers and the neighbors** | SBA loans for employee, cooperative, and resident buyouts on equal terms; SBA advice to every selling owner; measured. | Main Street Employee Ownership Act (2018) **[VERIFY]** |
+| **Paid in 30 days** | Large companies pay small suppliers within 30 days, with interest. | Prompt Payment Act (1982); EU Late Payment Directive (2011) |
+| **Sell to the workers and the neighbors** | SBA loans for employee, cooperative, and resident buyouts on equal terms; SBA advice to every selling owner; measured. | Main Street Employee Ownership Act (2018) |
 | **Help first, not a pass** | Free compliance help; size-fitted deadlines; no default exemption from safety rules. | OSHA On-Site Consultation; THEMES.md #11 |
 | **File once** | One filing serves every agency. | One Stop Shop for Small Business Compliance Act (2022) |
 | **Help that doesn't lapse** | Programs continue on current terms between authorizations; disaster help continues in a shutdown. | Ch. 2, item 9 |
-| **One front door for disasters** | SBA lends to businesses, FEMA to households; one application; standing funds. | FEMA Disaster Relief Fund **[VERIFY]** |
+| **One front door for disasters** | SBA lends to businesses, FEMA to households; one application; standing funds. | FEMA Disaster Relief Fund |
 | **Eligibility by law, answer anyone, due process** | Who qualifies set in statute; notice, cure, and hearing before loss. | Administrative Procedure Act (1946) |
-| **Check before paying** | Identity and eligibility checks before money moves; lenders pay for fraud they wave through. | Treasury Do Not Pay **[VERIFY]** |
+| **Check before paying** | Identity and eligibility checks before money moves; lenders pay for fraud they wave through. | Treasury Do Not Pay |
 | **Invent here, build here** | Research programs grow; production abroad means paying back; manufacturing loans. | SBIR (1982); p. 755 |
 
 ### E. Move forward: every town builds its own
 
-**The goal: every city and town owns at least half of its own businesses, and everyone with skills
+**The goal:** every city and town owns at least half of its own businesses, and everyone with skills
 and an idea gets a first chance to build something of their own. The SBA is judged on how often it was
-there for people.** The SBA's Scorecard measures it every year (item 10).
+there for people. The SBA's Scorecard measures it every year (E7, item 10).
 
 > **The story: the GI Bill's other loans.** When World War II ended, the GI Bill didn't just send
-> veterans to college and help them buy homes. It also guaranteed loans so they could buy farms and
-> start businesses, without the family money most banks demanded **[VERIFY: GI Bill business loan
-> numbers]**. A generation of repair shops, diners, and contractors came out of it, owned by the people
-> who ran them, in the towns where they lived. A public guarantee and a sound plan were enough.
+> veterans to college and help them buy homes. It also guaranteed loans, up to $2,000 for a business,
+> so they could buy farms and start businesses without the family money most banks demanded. Veterans
+> used them to open shops and farms of their own, in the towns where they lived. A public guarantee
+> and a sound plan were enough.
+>
+> Sources: [VA](https://news.va.gov/132480/80-years-g-i-bill-american-dream-for-veterans/);
+> [American Historical Association](https://www.historians.org/resource/what-does-the-government-offer-you/).
 
 **What works:**
 
 | What | What it did | Result |
 |---|---|---|
-| **Main Street America** (1980) | Helped towns bring their downtowns back, building by building, with local owners | Tens of thousands of new businesses in participating towns **[VERIFY: totals]** |
-| **Small Business Development Centers** (1980) | Free counseling through local colleges | Clients start and survive at higher rates **[VERIFY]** |
-| **The research programs (SBIR, 1982)** | A small share of federal research money set aside for small firms | Early backing for companies including Qualcomm **[VERIFY]**; more invested in the heartland than venture capital (p. 755) |
-| **Employee ownership** | Workers buy the company they work for | Employee-owned firms kept more jobs in downturns **[VERIFY: study]** |
+| **Main Street America** (1980) | Helped towns bring their downtowns back, building by building, with local owners | More than 168,000 net new businesses in participating towns by 2016, by the program's count |
+| **Small Business Development Centers** (1980) | Free counseling through local colleges | In Maine, 72% of client start-ups were open after three years, against 61% nationally |
+| **The research programs (SBIR, 1982)** | A small share of federal research money set aside for small firms | More invested in the heartland than venture capital (p. 755) |
+| **Employee ownership** | Workers buy the company they work for | In the Great Recession, employee-owned firms laid off 2.6% of workers, against 12.1% elsewhere |
+
+Sources: [Main Street America](https://www.mainstreet.org/mainsite/mainstreetimpact/mainstreetimpact2016);
+[Maine SBDC](https://www.mainesbdc.org/maine-sbdc-clients-sustainability/);
+[NCEO](https://www.nceo.org/assets/pdf/articles/EO_Costs_of_Unemployment.pdf).
 
 #### E1. Every town its own
 
@@ -469,7 +489,7 @@ there for people.** The SBA's Scorecard measures it every year (item 10).
 
 ---
 
-## 4. Open questions for you
+## 4. Decisions
 
 - **Decided: the SBA rebuilds our communities.** Its goal is that at least half of every city's and
   town's businesses are owned and run by people who live there, reached by helping residents, not by
@@ -481,8 +501,12 @@ there for people.** The SBA's Scorecard measures it every year (item 10).
   stakes (item 9).
 - **Decided: investors in, then out.** A capped return (for example, 3x), then the business stays with
   its founders; Congress sets the cap (item 10).
-- **Decided (THEMES.md #14): answer anyone who calls.** No wealth or income paperwork as a gate.
-  Contracts go where the need is and stay local, based on place, not on proving need (item 11).
+- **Decided: what the SBA is for.** Rebuilding our communities from the ground up: advice and
+  pathways first, money later, so every town owns its own businesses.
+- **Decided (THEMES.md #14): answer anyone who calls** (principle 9). No wealth or income paperwork as
+  a gate. Contracts go where the need is and stay local, based on place, not on proving need
+  (item 11). The SBA uses Customs' records to tell small importers what tariff refunds they're owed
+  (item 4).
 - **Decided: disaster loans split by who's helped.** The SBA lends to businesses and nonprofits; FEMA
   handles homeowners and renters; one application reaches both (item 18).
 - **Decided: sell to the workers and the neighbors, by advice and a goal.** Financing on equal terms;
@@ -497,3 +521,7 @@ there for people.** The SBA's Scorecard measures it every year (item 10).
 - **Decided: leave the small stuff alone.** The "medium-sized business" class, the budget, the Office
   of Advocacy's size, voter registration at SBA offices, religious groups' eligibility (the courts have
   largely settled it), and program-by-program rules are Congress's calls.
+- **Decided: the kitchen-table test** (THEMES.md #0). Nothing was dropped in the Dec. 2026 pass;
+  every item touches a town's own shops, a family's savings before they risk them, a paycheck at a
+  small business, or rebuilding after a disaster. Added: tariff refunds found from Customs' records.
+  Fixed: the local-ownership figures come from Grand Rapids (2008), not Maine.

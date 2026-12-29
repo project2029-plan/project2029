@@ -390,11 +390,13 @@ Don't consider it. Don't write about it, and never soften an idea or its languag
 Conservatives can choose to filibuster; that's their choice to make. They'd have to twist themselves
 in knots to filibuster anything in here. (User, 2026-12-24.)
 
-## 21. What Project 2025 ignored: Section 6
+## 21. Existential challenges: Section 6
 
-Project 2025 is silent on some of what matters most. Section 6 answers that silence: **Ch. 31, the
-courts; Ch. 32, Social Security; Ch. 33, the Postal Service (modernize it).** It gets its own section
-opener, like Sections 1–5.
+Project 2025 is silent on some of what matters most, and these are the challenges that will arrive in
+the next presidency if they haven't already. Section 6 answers that silence: **Ch. 31, the courts;
+Ch. 32, Social Security (its retirement fund runs short in late 2032); Ch. 33, the Postal Service
+(modernize it); Ch. 34, artificial intelligence; Ch. 35, the national debt.** It gets its own section
+opener, like Sections 1–5. (User, 2026-12-26: AI and the debt added as existential challenges.)
 - **Section openers (six):** words that carry the themes go where they belong. Chapters stay lean,
   with no wasted words; the openers carry the shared themes of their section, so the chapters don't
   repeat them. (User, 2026-12-24.)

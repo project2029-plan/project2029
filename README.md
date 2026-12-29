@@ -36,46 +36,48 @@ Audience: Members of Congress, committee staff, governors, candidates, and advoc
 | # | Chapter | P2025 pages | Status |
 |---|---------|-------------|--------|
 | — | Foreword: A Promise to America | 1–18 | **first draft** (`drafts/00-introduction.md`, "Power to the Many"; tally in `drafts/appendix-power-vs-limits.md`) |
-| **Section 1** | **Taking the Reins of Government** | 19 | |
+| **Section 1** | **Taking the Reins of Government** | 19 | **opener: first draft** (`drafts/s1-opener.md`; author's text, sourced) |
 | 1 | White House Office | 23–42 | **reviewed, decisions in; [VERIFY] pass pending** (kitchen-table pass done) |
 | 2 | Executive Office of the President (OMB) | 43–68 | **reviewed, decisions in; [VERIFY] pass pending** (kitchen-table pass done) |
 | 3 | Central Personnel Agencies (OPM, Schedule F) | 69–86 | **reviewed, decisions in; [VERIFY] pass pending** (kitchen-table pass done) |
-| **Section 2** | **The Common Defense** | 87 | |
+| **Section 2** | **The Common Defense** | 87 | **opener: first draft** (`drafts/s2-opener.md`; author's text, sourced) |
 | 4 | Department of Defense | 91–132 | **reviewed, decisions in; [VERIFY] pass pending** (kitchen-table pass done) |
 | 5 | Department of Homeland Security | 133–170 | **reviewed, decisions in; [VERIFY] pass pending** (kitchen-table pass done) |
 | 6 | Department of State | 171–200 | **reviewed, decisions in; [VERIFY] pass pending** (kitchen-table pass done) |
 | 7 | Intelligence Community | 201–234 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
 | 8 | Media Agencies (USAGM, CPB) | 235–252 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
 | 9 | USAID | 253–282 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
-| **Section 3** | **The General Welfare** | 283 | |
+| **Section 3** | **The General Welfare** | 283 | **opener: first draft** (`drafts/s3-opener.md`; author's text, sourced) |
 | 10 | Agriculture | 289–318 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]; 1 [DECIDE] open) |
 | 11 | Education | 319–362 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
 | 12 | Energy & related commissions | 363–416 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
 | 13 | EPA | 417–448 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
 | 14 | Health and Human Services | 449–502 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
-| 15 | HUD | 503–516 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 16 | Interior | 517–544 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 17 | Justice | 545–580 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 18 | Labor | 581–618 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 19 | Transportation | 619–640 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 20 | Veterans Affairs | 641–656 | **reviewed, decisions in; [VERIFY] pass pending** |
-| **Section 4** | **The Economy** | 657 | |
-| 21 | Commerce | 663–690 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 22 | Treasury | 691–716 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 23 | Export–Import Bank | 717–730 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 24 | Federal Reserve | 731–744 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 25 | Small Business Administration | 745–764 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 26 | Trade | 765–824 | **reviewed, decisions in; [VERIFY] pass pending** |
-| **Section 5** | **Independent Regulatory Agencies** | 825 | |
-| 27 | Financial regulators (SEC, CFPB) | 829–844 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 28 | FCC | 845–860 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 29 | FEC | 861–868 | **reviewed, decisions in; [VERIFY] pass pending** |
-| 30 | FTC | 869–882 | **reviewed, decisions in; [VERIFY] pass pending** |
-| **Section 6** | **What Project 2025 ignored** (new) | — | **to do:** section opener |
-| 31 | **The Supreme Court and the federal courts** (new: Project 2025 has no courts chapter) | — | **reviewed, decisions in; [VERIFY] pass pending** |
-| 32 | **Social Security** (new) | — | **to do** |
-| 33 | **The Postal Service** (new: modernize it) | — | **to do** |
-| — | Onward! | 883–887 | **to do:** our closing, answering it |
+| 15 | HUD | 503–516 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 16 | Interior | 517–544 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 17 | Justice | 545–580 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 18 | Labor | 581–618 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 19 | Transportation | 619–640 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 20 | Veterans Affairs | 641–656 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| **Section 4** | **The Economy** | 657 | **opener: first draft** (`drafts/s4-opener.md`; author's text, sourced) |
+| 21 | Commerce | 663–690 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 22 | Treasury | 691–716 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 23 | Export–Import Bank | 717–730 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 24 | Federal Reserve | 731–744 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 25 | Small Business Administration | 745–764 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 26 | Trade | 765–824 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| **Section 5** | **Independent Regulatory Agencies** | 825 | **opener: first draft** (`drafts/s5-opener.md`; author's text, sourced) |
+| 27 | Financial regulators (SEC, CFPB) | 829–844 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 28 | FCC | 845–860 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 29 | FEC | 861–868 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 30 | FTC | 869–882 | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| **Section 6** | **Existential challenges: what Project 2025 ignored** (new) | — | **opener: first draft, approved** (`drafts/s6-opener.md`; author's text, sourced) |
+| 31 | **The Supreme Court and the federal courts** (new: Project 2025 has no courts chapter) | — | **reviewed, decisions in; kitchen-table pass done, sourced** (one pass: format, #14, [VERIFY]) |
+| 32 | **Social Security** (new) | — | **first draft** (sourced; open questions at end; first in the STYLE.md §10 layout, analysis in `drafts/p2025/`) |
+| 33 | **The Postal Service** (new: modernize it) | — | **first draft, decisions applied** (sourced; STYLE.md §10 layout, analysis in `drafts/p2025/`) |
+| 34 | **Artificial intelligence** (new) | — | **first draft, rewritten** (author's framing; STYLE.md §10 layout, analysis in `drafts/p2025/`) |
+| 35 | **The national debt** (new) | — | **first draft, rewritten** ("how are you going to pay for it?"; STYLE.md §10 layout, analysis in `drafts/p2025/`) |
+| — | Onward! | 883–887 | **first draft** (`drafts/99-onward.md`; author's text, sourced) |
 
 ## Other drafts
 
@@ -91,11 +93,12 @@ Order: (1) the kitchen-table pass, Ch. 7–31; (2) the rest; (3) assembly last.
 1. **Kitchen-table pass, Ch. 7–31, one pass per chapter** (THEMES #0): kitchen-table test, current
    format ("What is it for?", story box, "What works" table, pattern paragraph), "Decisions" header
    with the "Dropped" line, the #14 check, and [VERIFY] sourcing (replace Wikipedia/Substack
-   sources). **Done: Ch. 7–14.** Next: Ch. 15. (Ch. 10's [DECIDE] on the bonus size stays open for
+   sources). **Done: Ch. 7–31.** Next: Ch. 1–6 (#14 and [VERIFY]). Section 6 opener drafted Dec. 27. (Ch. 10's [DECIDE] on the bonus size stays open for
    the read-through.)
 2. Ch. 1–6: #14 check and [VERIFY] sourcing still owed.
 3. Six section openers: Sections 1–5, answering Project 2025's, plus Section 6 (THEMES #21).
-4. New chapters: Ch. 32 Social Security; Ch. 33 Postal Service (modernize).
+4. New chapters (Section 6, existential challenges): Ch. 32 Social Security; Ch. 33 Postal Service
+   (modernize). Ch. 34 AI and Ch. 35 the national debt are in first draft.
 5. Where the standalone papers sit in the final document (recommended: purse brief into Ch. 2; the
    other two as appendices). Open questions stay open until the full read-through.
 6. Onward! (our closing).

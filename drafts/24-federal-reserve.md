@@ -2,8 +2,9 @@
 
 *Responds to: Mandate for Leadership 2025, Chapter 24, "Federal Reserve" (Paul Winfree), pp. 731–744.*
 
-> **Status: REVIEWED, decisions in.** Items marked **[VERIFY]** need a primary source before anything
-> goes out. Agency structure and toplines are left to Congress.
+> **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
+> source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
+> structure and toplines are left to Congress.
 
 ---
 
@@ -40,15 +41,19 @@ replacing it altogether, with private "free banking" or a return to gold.
 | 24.11 | **A gold standard:** a dollar redeemable for 1/2000 of an ounce of gold. | 737–738 |
 | 24.12 | **A fixed money-growth rule** (about 3% a year), or rules targeting inflation or total spending. | 738–740 |
 
-**What's notably absent:**
+### What's notably absent
+
 - **Jobs.** The chapter would drop maximum employment from the Fed's mission without saying what
   happens to workers when the Fed fights inflation alone.
 - **A President's pressure on the Fed.** The chapter warns about "self-interested politicians"
   (p. 736) but proposes nothing to stop a President from firing governors or prosecuting a chair.
 - **The gold standard's record.** The chapter admits the interwar gold standards were "disastrous"
-  (p. 738), and the Depression it blames on the Fed (p. 731) spread through gold **[VERIFY]**.
+  (p. 738), and the Depression it blames on the Fed (p. 731) spread around the world through gold;
+  countries that left gold sooner recovered sooner
+  ([NBER, *Golden Fetters*](https://www.nber.org/books-and-chapters/golden-fetters-gold-standard-and-great-depression-1919-1939)).
 
-**Where we agree:**
+### Where we agree
+
 - **Independence protects the public** from a government that would print money for its own
   advantage (pp. 731–732).
 - **The Fed's Depression-era mistakes** made it worse (p. 731).
@@ -63,14 +68,14 @@ replacing it altogether, with private "free banking" or a return to gold.
 
 ## 2. What happened (2025–26)
 
-> Searched Dec. 2026. Each line needs a primary citation **[VERIFY]** before circulation. Officials
-> are described by role, not name.
+> Searched and sourced Dec. 2026. Officials are described by role, not name.
 
 - **A governor "fired."** In August 2025, the President announced he was removing a Fed governor over
   unproven mortgage fraud allegations, without notice or a hearing. On June 29, 2026, the Supreme Court
-  ruled 5–4 that she can stay while the case goes on. The Chief Justice wrote that allowing it would
-  let a President remove a Fed governor "at any time, for any reason, without any notice before, and
-  without any judicial check after." The ruling was narrow and left the door open to another attempt
+  ruled 5–4 that she can stay while the case goes on; the administration's appeal continues. The
+  Chief Justice wrote that allowing it would let a President remove a Fed governor "at any time, for
+  any reason, without any notice before, and without any judicial check after." The ruling was
+  narrow and left the door open to another attempt
   ([SCOTUSblog](https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/);
   [Al Jazeera](https://www.aljazeera.com/economy/2026/6/29/supreme-court-blocks-trumps-bid-to-fire-us-federal-reserves-lisa-cook)).
 - **Everyone else can be fired.** The same day, the Court overturned *Humphrey's Executor* (1935) and
@@ -85,17 +90,23 @@ replacing it altogether, with private "free banking" or a return to gold.
   inspector general found no crime but faulted the project's management, as costs more than doubled
   ([Fortune](https://fortune.com/2026/03/13/judge-fed-subpoenas-doj-criminal-probe-jerome-powell-future-board-governor/);
   [Axios](https://www.axios.com/2026/10/02/fed-powell-blanche-justice)).
-- **A White House adviser on the board.** A senior White House economic adviser joined the Board of
-  Governors in 2025 while on leave from his White House job **[VERIFY]**.
+- **A White House adviser on the board.** The chair of the White House Council of Economic Advisers
+  served as a Fed governor from September 2025 to May 2026 while on leave from his White House job,
+  then gave his seat to the new chair
+  ([NPR](https://www.npr.org/2025/09/15/nx-s1-5542126/stephen-miran-fed-reserve-board);
+  [Federal Reserve History](https://www.federalreservehistory.org/people/stephen-miran)).
 - **A new chair, and rates up anyway.** The Senate confirmed a new chair 54–45 in May 2026. The
   former chair stayed on as a governor, the first to do so in 75 years, until the investigation of him
   was closed ([OPB](https://www.opb.org/article/2026/05/13/senate-confirms-kevin-warsh-as-next-chair-of-the-federal-reserve/)).
   With inflation at 3.7% in November, the Fed raised rates in September and December, to 4–4.25%
-  ([CBS](https://cbsnews.com/news/cpi-report-inflation-november-2026)) **[VERIFY]**. The President
+  ([CBS](https://cbsnews.com/news/cpi-report-inflation-november-2026);
+  [Chase](https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points)).
+  The President
   called the board "hostile" and "political" and demanded lower rates "fast"
   ([Fortune](https://fortune.com/2026/09/17/stocks-rebound-warsh-fed-rate-hike-trump-furious/)).
 - **Crypto brought in.** A March 2025 order created a "Strategic Bitcoin Reserve" from coins the
-  government had seized **[VERIFY]**. A January 2025 order barred work on a public digital dollar, and
+  government had seized, and barred selling them
+  ([Federal Register](https://govinfo.gov/content/pkg/FR-2025-03-11/html/2025-03992.htm)). A January 2025 order barred work on a public digital dollar, and
   the July 2025 stablecoin law set rules for private companies to issue their own digital dollars
   ([Covington](https://www.cov.com/en/news-and-insights/insights/2025/07/the-genius-act-becomes-law-key-provisions-from-the-federal-stablecoin-regulatory-framework))
   (Ch. 27).
@@ -139,6 +150,8 @@ no President can lean on it.**
    everyone.
 8. **Judged on results** (THEMES.md #5). **Big fights for big benefits;** we leave the small stuff
    alone.
+9. **Anyone who calls gets an answer (THEMES.md #14).** A family with a complaint about a bank the
+   Fed supervises reaches a person who looks into it and answers, without a paper chase.
 
 **Why this matters at the kitchen table.**
 - **The price of groceries and gas,** and whether your raise keeps up.
@@ -156,10 +169,11 @@ no President can lean on it.**
 
 ### B. Repair the damage already done
 
-1. **The President's public demands end.** A President may disagree with the Fed; he doesn't threaten
+4. **The President's public demands end.** A President may disagree with the Fed; he doesn't threaten
    its members. Communication about rates between the White House and the Fed goes through the
-   Treasury Secretary's regular, logged meetings **[VERIFY: current practice]**.
-2. **Nominations on time.** Empty seats are filled with qualified nominees, as the law intends.
+   Treasury Secretary's regular meetings with the chair, which the Fed already lists on the chair's
+   published calendar ([Federal Reserve](https://www.federalreserve.gov/foia/chairman-warsh-calendar-062026.htm)).
+5. **Nominations on time.** Empty seats are filled with qualified nominees, as the law intends.
 
 ### C. Repair the holes (structural fixes)
 
@@ -167,17 +181,20 @@ no President can lean on it.**
 narrowly and for now, while letting Presidents fire the heads of other independent agencies. A future
 Court, or a future President, could try again.
 
-3. **No firing to change the mission** (THEMES.md #12). Presidents keep faith with the decisions of
+6. **No firing to change the mission** (THEMES.md #12). Presidents keep faith with the decisions of
    earlier Presidents and Congresses.
    - **For misconduct:** a Fed governor can be removed only for serious misconduct or neglect of duty,
-     defined in the statute, after written notice, a hearing, and the chance to go to court
-     **[VERIFY: current "for cause" language, 12 U.S.C. § 242]**.
+     defined in the statute, after written notice, a hearing, and the chance to go to court. Today
+     the law says only "for cause," and doesn't say what that means
+     ([12 U.S.C. § 242](https://www.law.cornell.edu/uscode/text/12/242)).
    - **For a real clash:** a President who disagrees may ask a governor to resign, with clear stated
      reasons, and take it to Congress. Removing anyone to change or undo the Fed's mission needs
      Congress's approval.
    - **This is ordinary law, the kind Congress has written for 140 years.** The civil service laws
      already say whom a President may hire and fire, and why (Pendleton Act, 1883; Civil Service
-     Reform Act, 1978) **[VERIFY]**. The same law covers the Fed and every institution Congress
+     Reform Act, 1978) ([National Archives](https://www.archives.gov/milestone-documents/pendleton-act);
+     [MSPB](https://www.mspb.gov/STUDIES/studies/What_is_Due_Process_in_Federal_Civil_Service_Employment_1166935.pdf)).
+     The same law covers the Fed and every institution Congress
      creates, stated plainly.
    - **Legal questions to plan for.** The Court has protected the Fed, narrowly. But it struck down a
      Senate-consent rule for removals in *Myers v. United States* (1926) and widened the President's
@@ -186,16 +203,16 @@ Court, or a future President, could try again.
      equal ones. Congress's answer is to change the Court, which is within its power (Ch. 31). The
      fallback, placing these institutions under Congress itself, blurs the line between the branches;
      it's the last resort.
-4. **No pressure by prosecution.** Investigations of Fed officials are run by the independent
+7. **No pressure by prosecution.** Investigations of Fed officials are run by the independent
    prosecution branch, never directed by the President (Ch. 17). A judge's finding that a probe was
    meant "to harass and pressure" is referred for discipline.
-5. **Full-time, independent governors.** No governor holds another government job. Governors serve
+8. **Full-time, independent governors.** No governor holds another government job. Governors serve
    their full terms.
 
 **Hole 2: The Fed's mission could be cut to prices alone.** Fighting inflation by throwing people out
 of work is a choice, and Project 2025 would make it the only one.
 
-6. **Two jobs, both.** Maximum employment and stable prices stay the Fed's mission (rejects p. 732).
+9. **Two jobs, both.** Maximum employment and stable prices stay the Fed's mission (rejects p. 732).
    The Fed names its targets and its intended path (agrees with p. 740), and explains every miss to
    Congress.
 
@@ -203,23 +220,28 @@ of work is a choice, and Project 2025 would make it the only one.
 lifted home and stock prices (pp. 733–735). Those who own assets gain; those who rent and earn wages
 can fall behind.
 
-7. **Who gains, reported.** Every year, the Fed reports how its decisions affected families by income
-   and wealth: what happened to wages, rents, home prices, and stock prices.
-8. **Rescue the system, not the owners.** When the Fed lends in a crisis, a firm that caused its own
-   trouble pays for the help, and its shareholders and executives lose first. Emergency purchases of
-   anything beyond Treasuries are reported to Congress and end when the crisis does (agrees in part
-   with pp. 733–734). How the Fed does it is the Fed's call.
+10. **Who gains, reported.** Every year, the Fed reports how its decisions affected families by income
+    and wealth: what happened to wages, rents, home prices, and stock prices.
+11. **Rescue the system, not the owners.** When the Fed lends in a crisis, a firm that caused its own
+    trouble pays for the help, and its shareholders and executives lose first. Emergency purchases of
+    anything beyond Treasuries are reported to Congress and end when the crisis does (agrees in part
+    with pp. 733–734). This builds on the 2010 rule that emergency lending must be open to many firms,
+    not rescue one, and needs the Treasury's approval
+    ([CRS](https://sgp.fas.org/crs/misc/IN10426.pdf)). How the Fed does it is the Fed's call.
 
 **Hole 4: Crypto is being let into the money system.** Crypto is artificial money with nothing real
-behind it, and it can crash overnight **[VERIFY: 2022 crypto crash; stablecoin failures]**. The
+behind it, and it can crash overnight. In 2022, a "stablecoin" meant to hold at $1 collapsed within
+days, and the crypto market lost about $2 trillion from its peak
+([Bloomberg](https://www.bloomberg.com/graphics/2022-Crypto-contagion-from-bitcoin-to-FTX);
+[Yahoo/CoinDesk](https://news.yahoo.com/terrausds-meltdown-collapse-32-billion-131500242.html)). The
 government now holds it, and private companies can issue their own digital dollars.
 
-9. **Money we understand.** The dollar is the nation's money: cash from the mint, and money in an
-   insured bank that can be turned into cash at any time, all backed by the standing of the United
-   States. The electronic banking we already have does the job; nearly everyone pays by card or
-   transfer, and every insured dollar is real. No public digital currency is needed (agrees with
-   p. 741).
-10. **Crypto stays out of how we do business.**
+12. **Money we understand.** The dollar is the nation's money: cash from the mint, and money in an
+    insured bank that can be turned into cash at any time, all backed by the standing of the United
+    States. The electronic banking we already have does the job; nearly everyone pays by card or
+    transfer, and every insured dollar is real. No public digital currency is needed (agrees with
+    p. 741).
+13. **Crypto stays out of how we do business.**
     - **The government** doesn't hold, accept, or pay in crypto.
     - **Insured banks and the Fed's payment systems** don't carry crypto risk, and crypto is never
       treated as dollars or insured as deposits (Ch. 27).
@@ -230,34 +252,45 @@ government now holds it, and private companies can issue their own digital dolla
 
 | Proposal | What it does | Model / precedent |
 |---|---|---|
-| **No firing to change the mission** | Removal only for defined misconduct, with notice, a hearing, and court review; removal over the mission needs Congress; written in law like the civil service laws. | Federal Reserve Act (1913, as amended) **[VERIFY]**; THEMES.md #12 |
+| **No firing to change the mission** | Removal only for defined misconduct, with notice, a hearing, and court review; removal over the mission needs Congress; written in law like the civil service laws. | Federal Reserve Act (1913, as amended); THEMES.md #12 |
 | **No pressure by prosecution** | Investigations of Fed officials run by the independent prosecution branch. | Ch. 17 |
 | **Full-time governors** | No governor holds another government job. | |
 | **Two jobs, both** | Maximum employment and stable prices; targets named; misses explained. | Federal Reserve Reform Act (1977); Humphrey–Hawkins Act (1978) |
 | **Who gains, reported** | Annual report of the Fed's effects by income and wealth. | |
-| **Rescue the system, not the owners** | Owners and executives lose first; emergency purchases reported and temporary. | Dodd–Frank emergency lending limits (2010) **[VERIFY]** |
+| **Rescue the system, not the owners** | Owners and executives lose first; emergency purchases reported and temporary. | Dodd–Frank emergency lending limits (2010) |
 | **Money we understand** | The dollar, in cash or insured banks; no public digital currency. | |
 | **Crypto stays out** | Government doesn't hold, accept, or pay in crypto; banks and payment systems carry no crypto risk; no bailouts. | |
 
 ### E. Move forward: steady prices, steady jobs
 
-**The goal: prices steady and jobs plentiful, set by experts no President can lean on.** The Fed's
-Scorecard measures it every year (item 6).
+**The goal:** prices steady and jobs plentiful, set by experts no President can lean on. The Fed's
+Scorecard measures it every year (E5, item 6).
 
 > **The story: the tapes.** In late 1971, a President facing reelection pressed the Fed chair, whom he
 > had appointed, to keep money loose. The White House tapes record him pushing; the chair gave way.
 > Money flowed, the economy boomed into the election, and the President won in a landslide. Then
-> inflation took off and stayed high for most of a decade, ending only when a later chair raised rates
-> sharply and the country went through two deep recessions **[VERIFY all]**. One President's election
-> cost a generation of families their savings and their jobs. That is why the Fed is independent.
+> inflation took off and stayed high for most of a decade, passing 14% in 1980. It ended only when a
+> later chair raised rates sharply and the country went through two recessions, with unemployment
+> near 11% in 1982. One President's election cost a generation of families their savings and their
+> jobs. That is why the Fed is independent.
+>
+> Sources: [Journal of Economic Perspectives](https://fraser.stlouisfed.org/files/docs/meltzer/jep_2006_abrams_how_richard_nixon.pdf);
+> [NPR](https://www.npr.org/2025/02/07/nx-s1-5288129/what-happened-when-richard-nixon-wanted-more-control-over-interest-rates);
+> [FRED Blog](https://fredblog.stlouisfed.org/?p=17947);
+> [Federal Reserve History](https://www.federalreservehistory.org/essays/anti-inflation-measures).
 
 **What works:**
 
 | What | What it did | Result |
 |---|---|---|
-| **An independent Fed against inflation** (1979–82) | A chair who held firm despite pressure from both parties | Inflation fell from about 13% to about 4% **[VERIFY]** |
-| **A strong job market** (2021–23) | Unemployment near historic lows | The lowest-paid workers' wages grew fastest, narrowing the gap **[VERIFY: Autor, Dube, McGrew 2023]** |
-| **Independent central banks abroad** (UK 1997; New Zealand 1989) | Clear goals set by law, tools left to the bank | Lower, steadier inflation **[VERIFY]** |
+| **An independent Fed against inflation** (1979–82) | A chair who held firm despite pressure from both parties | Inflation fell from about 13.5% in 1980 to 3.7% in 1983 |
+| **A strong job market** (2021–23) | Unemployment near historic lows | The lowest-paid workers' wages grew fastest, undoing a quarter or more of four decades of widening wage gaps |
+| **Independent central banks abroad** (16 rich countries, 1955–88) | Central banks free of political control | Lower average inflation |
+
+Sources: [St. Louis Fed](https://www.stlouisfed.org/publications/page-one-economics/2012/10/01/the-great-inflation-a-historical-overview-and-lessons-learned);
+[Federal Reserve History](https://www.federalreservehistory.org/essays/anti-inflation-measures);
+[NBER (Autor, Dube, McGrew)](https://www.nber.org/papers/w31010);
+[St. Louis Fed (Alesina and Summers)](https://www.stlouisfed.org/annual-report/2009/central-bank-independence-and-inflation).
 
 #### E1. Steady
 
@@ -291,7 +324,7 @@ Scorecard measures it every year (item 6).
 
 ---
 
-## 4. Open questions for you
+## 4. Decisions
 
 - **Decided: let experts make expert decisions.** Interest rates, the balance sheet, interest on
   reserves, and the choice of rules are the Fed's calls.
@@ -309,3 +342,12 @@ Scorecard measures it every year (item 6).
   resignation, with stated reasons, through Congress; removal to change or undo a mission needs
   Congress's approval. It's ordinary law, like the civil service laws, not a constitutional amendment.
   If the Court strikes it down, Congress changes the Court (Ch. 31) (Hole 1).
+- **Decided: what the Federal Reserve is for.** Steady prices and plentiful jobs, so a paycheck and
+  savings hold their value, and standing behind the banks in a panic so a run doesn't become a
+  depression.
+- **Decided: anyone who calls gets an answer** (principle 9; THEMES.md #14). A family with a
+  complaint about a bank the Fed supervises reaches a person who answers.
+- **Decided: the kitchen-table test** (THEMES.md #0). Nothing was dropped in the Dec. 2026 pass;
+  every item touches grocery prices, the rate on a mortgage or car loan, a job, or savings. Added:
+  principle 9 (#14). §2 now covers the December rate hike with inflation at 3.7%, the White House
+  adviser's exit from the board, and the governor's case still on appeal.

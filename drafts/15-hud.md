@@ -3,8 +3,9 @@
 *Responds to: Mandate for Leadership 2025, Chapter 15, "Department of Housing and Urban Development"
 (Benjamin S. Carson, Sr.), pp. 503–512.*
 
-> **Status: REVIEWED, decisions in.** Items marked **[VERIFY]** need a primary source before anything
-> goes out. Agency structure and toplines are left to Congress.
+> **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
+> source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
+> structure and toplines are left to Congress.
 
 ---
 
@@ -55,7 +56,8 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
 | 15.18 | **Federal policy shouldn't crowd out private building** or worsen affordability. | 511 |
 | 15.19 | **One standard for housing inspections** across the government. | 510 |
 
-**What's notably absent:**
+### What's notably absent
+
 - **The shortage.** The country is short roughly 3.7 to 4.7 million homes
   ([Zillow](https://www.zillow.com/research/housing-deficit-2026-36511/);
   [CRS](https://www.everycrsreport.com/reports/IN12628.html)). The chapter never says so.
@@ -70,7 +72,8 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
 - **Wall Street landlords** and rent-setting software.
 - **Lead paint** in homes, except as an overlap of offices (pp. 506–507).
 
-**Where we agree:**
+### Where we agree
+
 - **Zoning decisions belong to localities** (p. 511).
 - **Federal policy shouldn't make housing less affordable** (p. 511).
 - **Homeownership is "the most accessible way to build generational wealth"** (p. 511).
@@ -88,8 +91,7 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
 
 ## 2. What happened (2025–26)
 
-> Searched Dec. 2026. Each line needs a primary citation **[VERIFY]** before circulation. Officials
-> are described by role, not name.
+> Searched and sourced Dec. 2026. Officials are described by role, not name.
 
 ### Homes: fewer sales, older buyers, record rent burdens
 
@@ -101,10 +103,13 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
 - **Renters at a record.** 22.7 million renter households were cost-burdened, up 2.3 million since
   2019; 83% of renters earning under $30,000 were.
   ([Harvard JCHS](https://jchs.harvard.edu/blog/ten-takeaways-2026-state-nations-housing))
-- **Building costs up.** Tariffs on lumber and other materials raised building costs **[VERIFY:
-  estimates range from about $5,000 to $17,500 per home]**, and housing starts in Dec. 2025 were down
-  more than 100,000 from a year earlier.
-  ([Cato](https://www.cato.org/blog/tile-roofing-tariffs-reach-nearly-every-part-new-home);
+- **Building costs up.** Builders estimated in Apr. 2025 that tariffs on lumber and other materials
+  added about $10,900 to the cost of a new home, and more than $17,000 over time; an independent
+  count of materials alone found about $4,400. Housing starts in Dec. 2025 were down more than
+  100,000 from a year earlier.
+  ([NAHB](https://www.nahb.org/advocacy/top-priorities/building-materials-trade-policy/how-tariffs-impact-home-building);
+  [NBC](https://www.nbcnews.com/specials/house-construction-cost-tariff-change);
+  [Cato](https://www.cato.org/blog/tile-roofing-tariffs-reach-nearly-every-part-new-home);
   [JEC minority](https://www.jec.senate.gov/public/_cache/files/fe5d79b2-97cb-4c55-aeba-3e31fdd235fd/april-2026-final-jec-report-on-housing.pdf))
 - **The 50-year mortgage** was floated in Nov. 2025 and dropped.
   ([Fortune](https://fortune.com/2025/11/09/housing-market-30-year-mortgage-trump-pulte-fhfa-50-year-option-home-affordability/))
@@ -122,8 +127,8 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
   build-to-rent. Large investors own about 450,000 single-family homes.
   ([Morgan Lewis](https://www.morganlewis.com/pubs/2026/07/congress-limits-institutional-acquisition-of-single-family-homes);
   [Bloomberg Law](https://news.bloomberglaw.com/mergers-and-acquisitions/wall-street-landlords-escape-worst-of-trump-threats-with-new-law))
-- **Rent-setting software.** The Justice Department settled with RealPage in Nov. 2025: no more real-time
-  private data from competing landlords, but no penalties and no finding of wrongdoing.
+- **Rent-setting software.** The Justice Department settled with RealPage in Nov. 2025: no more
+  real-time private data from competing landlords, but no penalties and no finding of wrongdoing.
   ([NPR](https://www.npr.org/2025/11/25/g-s1-99331/realpage-rent-algorithm-limits-settlement);
   [DOJ](https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and))
 - **Congress kept the vouchers funded.** It rejected deep proposed cuts in the FY2026 budget and
@@ -153,13 +158,20 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
 
 - **Time limits and work requirements proposed** (Mar. 2026): housing agencies and owners could cut off
   non-elderly, non-disabled families after as little as two years and require up to 40 hours a week of
-  work. CBPP estimates 3.7 million people at risk, more than half of them children. Not yet final.
+  work. CBPP estimates 3.7 million people at risk, more than half of them children. Comments closed in
+  May with nearly 2,000 filed; as of Dec. 2026 the rule isn't final.
   ([NPR](https://www.npr.org/2026/02/27/nx-s1-5728988/hud-proposes-time-limits-work-requirements-for-rental-aid);
-  [CBPP](https://www.cbpp.org/research/housing/nearly-37-million-people-at-risk-of-losing-needed-rental-assistance-to-harsh-time))
-- **Mixed-status families.** A final rule bars households with any member lacking eligible immigration
-  status from public housing and vouchers, effective Dec. 14, 2026 **[VERIFY: effective date and any
-  delay]**. Since 1995, such families could live together with aid prorated to eligible members.
-  ([NLIHC](https://nlihc.org/resource/hud-final-mixed-status-rule-threatens-housing-assistance-imposes-burdens-tenants-and);
+  [CBPP](https://www.cbpp.org/research/housing/nearly-37-million-people-at-risk-of-losing-needed-rental-assistance-to-harsh-time);
+  [NH&RA](https://www.housingonline.com/2026/03/04/hud-proposes-optional-work-requirements-and-time-limits-for-housing-assistance/))
+- **Mixed-status families.** A final rule would bar households with any member lacking eligible
+  immigration status from public housing and vouchers, about 20,000 families and 80,000 people by
+  HUD's count. Since 1995, such families could live together with aid prorated to eligible members.
+  On Dec. 11, 2026, three days before it took effect, a federal judge in Boston postponed the rule,
+  finding it likely conflicts with the 1980 law that allows that aid. Cities led by San Francisco
+  have sued too.
+  ([Nixon Peabody](https://www.nixonpeabody.com/insights/alerts/2026/12/21/us-district-court-halts-huds-mixed-status-family-rule);
+  [MLRI](https://mlri.org/2026/12/14/fed-court-blocks-hud-rule/);
+  [NLIHC](https://nlihc.org/resource/hud-final-mixed-status-rule-threatens-housing-assistance-imposes-burdens-tenants-and);
   [CBS](https://www.cbsnews.com/news/hud-public-housing-citizenship-immigration-rule/))
 
 ### Fair housing and the staff
@@ -182,15 +194,15 @@ century of "mission creep" by handing HUD's work to other agencies, states, and 
 | Carried out | Ignored, or the opposite was done |
 |---|---|
 | **Repeal AFFH** (p. 509) | **Don't worsen affordability** (p. 511): tariffs raised building costs |
-| **Bar mixed-status families** (p. 509): final rule | **Clean financial operations** (p. 512): GAO found staff cuts delayed funds |
-| **Time limits and work requirements** (p. 509): proposed | **Treat mental health and addiction first** (p. 509): Medicaid, the biggest payer for that care, was cut (Ch. 14) **[VERIFY]** |
+| **Bar mixed-status families** (p. 509): final rule, postponed by a court | **Clean financial operations** (p. 512): GAO found staff cuts delayed funds |
+| **Time limits and work requirements** (p. 509): proposed | **Treat mental health and addiction first** (p. 509): Medicaid, the biggest payer for that care, was cut (Ch. 14; [KFF](https://www.kff.org/mental-health/issue-brief/medicaids-role-in-financing-behavioral-health-services-for-low-income-individuals/)) |
 | **End Housing First** (p. 509): ordered, blocked in court | **Shorter mortgages build wealth** (p. 510): a 50-year mortgage was floated instead |
 | **Political control, fewer staff** (p. 508): 29% cut | **Eliminate the Housing Supply Fund** (p. 509): Congress created a new supply fund |
 
 **The pattern again: took the power, dropped the limits.** Project 2025 asked for the power to end
 Housing First, and promised that HUD would put "mental health and substance abuse issues" first
-instead (p. 509). The power was used against the grants that house people. The treatment it promised
-depends on Medicaid, and Medicaid was cut.
+instead (p. 509). The power was used against the grants that house people, until the courts blocked
+it. The treatment it promised depends on Medicaid, and Medicaid was cut.
 
 ---
 
@@ -226,8 +238,12 @@ outside.**
    that harm. And calling for help gets help, not a penalty (Ch. 13, Hole 3).
 9. **Discrimination is illegal, and enforced.** The Fair Housing Act has been law since 1968.
 10. **Good and fast, not cheap.**
+11. **Anyone who calls gets an answer** (THEMES.md #14). Help comes from the records the government
+    already has, with no waiting list and no stack of forms. A family that calls about a home, a
+    repair, or an eviction reaches a person who fixes it.
 
 **Why this matters at the kitchen table.**
+
 - **The rent:** half of renters pay more than they can afford.
 - **The first home:** the typical first-time buyer is 40.
 - **The car:** every errand, every school run, and every visit takes a drive.
@@ -238,8 +254,9 @@ outside.**
 
 ### A. Roll back (day-one executive actions)
 
-1. **Families stay together.** Suspend and withdraw the mixed-status rule, returning to the rule in
-   place since 1995: aid covers eligible members, and the family stays in its home.
+1. **Families stay together.** Withdraw the mixed-status rule and stop defending it in court,
+   returning to the rule in place since 1995: aid covers eligible members, and the family stays in
+   its home.
 2. **Withdraw the time limit and work requirement proposal** (Hole 3 does it right).
 3. **Restore the homelessness grants:** drop the appeals, fund permanent housing on the evidence, and
    revoke the grant conditions in the July 2025 order.
@@ -249,149 +266,171 @@ outside.**
 
 ### B. Repair the damage already done
 
-1. **Bring back the staff,** starting with fair housing investigators and the teams that move money to
+7. **Bring back the staff,** starting with fair housing investigators and the teams that move money to
    housing agencies, with a right of return (Ch. 3).
-2. **No one on an Emergency Housing Voucher returns to the street.** Convert all of them to permanent
+8. **No one on an Emergency Housing Voucher returns to the street.** Convert all of them to permanent
    vouchers before the money runs out.
-3. **Clear the fair housing complaint backlog.**
-4. **Make families whole.** Anyone evicted or split up under the mixed-status rule gets their place
-   back, or another one.
-5. **Accountability, ranked** (Ch. 4): grants cut in defiance of court orders, and funds withheld
-   unlawfully. Carrying out an unlawful order is bad, giving it is worse, and covering it up is worst.
-   No new crime reaches back before the law passed.
+9. **Clear the fair housing complaint backlog.**
+10. **Make families whole.** Any family that left its home or split up for fear of the mixed-status
+    rule gets its place back, or another one.
+11. **Accountability, ranked** (Ch. 4): grants cut in defiance of court orders, and funds withheld
+    unlawfully. Carrying out an unlawful order is bad, giving it is worse, and covering it up is worst.
+    No new crime reaches back before the law passed.
 
 ### C. Repair the holes (structural fixes)
 
 **Hole 1: Not enough homes, in the wrong places, built around the car.** The country is short 3.7 to
 4.7 million homes. Most of what we've built for 75 years is houses on large lots, reachable only by
-car, next to strip malls. Americans drive farther, spend more on cars **[VERIFY: household
-transportation costs, BLS]**, and report being lonelier than ever; the Surgeon General called
-loneliness an epidemic in 2023 **[VERIFY]**.
+car, next to strip malls. The average household spends about $13,300 a year getting around, more
+than on anything but housing ([BLS](https://www.bls.gov/opub/ted/2026/housing-and-transportation-accounted-for-50-percent-of-household-spending-in-2024.htm)).
+Americans report being lonelier than ever; the Surgeon General called loneliness an epidemic in 2023
+([HHS](https://www.hhs.gov/about/news/2023/05/03/new-surgeon-general-advisory-raises-alarm-about-devastating-impact-epidemic-loneliness-isolation-united-states.html)).
 
-6. **National housing targets, built where housing works.** Congress sets the number of homes each
-   region needs. HUD carries out the plan with states and cities, and they build. How, where, and how
-   tall is local: **zoning stays with localities** (agrees with p. 511), and the federal government
-   neither imposes nor protects any zoning.
-   - **Federal money builds communities.** Federal housing finance, grants, and infrastructure money go
-     to homes close together: apartments, townhouses, and large mixed developments near jobs, schools,
-     and transit, where daily needs are within a walk.
-   - **Big developments made easy.** One federal review on a deadline, financing for large projects,
-     and federal infrastructure money for the public parts: parks, schools, clinics, libraries,
-     transit, and places to gather (E1).
-   - **No federal money for new sprawl.** No federal financing or infrastructure money for new
-     car-dependent subdivisions of large houses or new strip malls. Rejects p. 511, which calls for
-     "any and all legislative support for the single-family home."
-   - **Nobody's home is touched.** People who live in large houses keep them. Older homeowners who want
-     to move closer in, to a smaller home near their family and the shops, get help to do it, never
-     pressure.
-   - **Suburbs keep thriving.** Suburban towns build their own centers, with homes over shops on a main
-     street, if they choose to.
+12. **National housing targets, built where housing works.** Congress sets the number of homes each
+    region needs. HUD carries out the plan with states and cities, and they build. How, where, and how
+    tall is local: **zoning stays with localities** (agrees with p. 511), and the federal government
+    neither imposes nor protects any zoning.
+    - **Federal money builds communities.** Federal housing finance, grants, and infrastructure money go
+      to homes close together: apartments, townhouses, and large mixed developments near jobs, schools,
+      and transit, where daily needs are within a walk.
+    - **Big developments made easy.** One federal review on a deadline, financing for large projects,
+      and federal infrastructure money for the public parts: parks, schools, clinics, libraries,
+      transit, and places to gather (E1).
+    - **No federal money for new sprawl.** No federal financing or infrastructure money for new
+      car-dependent subdivisions of large houses or new strip malls. Rejects p. 511, which calls for
+      "any and all legislative support for the single-family home."
+    - **Nobody's home is touched.** People who live in large houses keep them. Older homeowners who want
+      to move closer in, to a smaller home near their family and the shops, get help to do it, never
+      pressure.
+    - **Suburbs keep thriving.** Suburban towns build their own centers, with homes over shops on a main
+      street, if they choose to.
 
 **Hole 2: When the private sector doesn't build, nobody does.** Since 1998 the Faircloth Amendment has
-barred any net increase in public housing (p. 511), and public housing has a repair backlog in the tens
-of billions **[VERIFY]**. The situation today isn't tenable.
+barred any net increase in public housing (p. 511), and public housing has a repair backlog of $90
+billion to $169 billion, depending on who counts
+([NAHRO](https://www.nahro.org/national-housing-framework/preserve-existing-affordable-units);
+[NLIHC on CLPHA](https://nlihc.org/resource/council-large-public-housing-authorities-report-estimated-169-billion-needed-preserve)).
+The situation today isn't tenable.
 
-7. **Measure, judge, and step in.** Each region's progress against its target is published every year.
-   Where the private sector isn't building what's needed, the public sector does.
-   - **A public builder.** Repeal the Faircloth cap. Congress creates a revolving fund that builds and
-     owns mixed-income homes, so rents from higher earners carry homes for lower ones, and every dollar
-     repaid builds the next building. Vienna is one model: it has housed about half its people this way
-     for a century **[VERIFY]**. Montgomery County, Maryland, started a fund in 2021 **[VERIFY]**. Other
-     proposals stay on the table; Congress picks.
-   - **First on public land:** surplus federal land, old post offices, and military land.
-   - **Made in America, built fast:** factory-built buildings from American plants, the same way Ch. 12
-     builds energy.
-   - **Fix the public housing we have,** on a schedule, and never sell it off (agrees with p. 511).
-   - **Legal questions to plan for.** Federal land isn't subject to local zoning; elsewhere the public
-     builder follows local rules like any other builder. Congress can't order a state or city to build
-     (*Printz*), so the targets work through money, measurement, and the public builder.
+13. **Measure, judge, and step in.** Each region's progress against its target is published every year.
+    Where the private sector isn't building what's needed, the public sector does.
+    - **A public builder.** Repeal the Faircloth cap. Congress creates a revolving fund that builds and
+      owns mixed-income homes, so rents from higher earners carry homes for lower ones, and every dollar
+      repaid builds the next building. Vienna is one model: about half its people live in housing the
+      city built or subsidized, a program a century old
+      ([City of Vienna](https://www.wien.gv.at/en/politics/international-newsletter-04-2025-vienna-housing)).
+      Montgomery County, Maryland, started a $100 million revolving fund in 2021; its first building,
+      268 apartments, opened in 2023
+      ([HOC](https://www.hocmc.org/about-us/innovations/housing-production-fund/)). Other proposals
+      stay on the table; Congress picks.
+    - **First on public land:** surplus federal land, old post offices, and military land.
+    - **Made in America, built fast:** factory-built buildings from American plants, the same way Ch. 12
+      builds energy.
+    - **Fix the public housing we have,** on a schedule, and never sell it off (agrees with p. 511).
+    - **Legal questions to plan for.** Federal land isn't subject to local zoning; elsewhere the public
+      builder follows local rules like any other builder. Congress can't order a state or city to build
+      (*Printz*), so the targets work through money, measurement, and the public builder.
 
 **Hole 3: Help reaches about one in four families who qualify.** Rental assistance isn't an
-entitlement; most eligible families wait years on lists, or never get on one **[VERIFY: CBPP]**.
+entitlement; most eligible families wait years on lists, or never get on one. Only about 5.3
+million of the households who qualify get help
+([CBPP](https://www.cbpp.org/research/housing/funding-limitations-create-widespread-unmet-need-for-rental-assistance)).
 
-8. **Housing help for every family that qualifies, paid directly.** Every household paying more than
-   30% of income for rent gets help to close the gap, paid to them monthly, like the 2021 child tax
-   credit, so no state, city, or waiting list stands between them and it.
-   - **Work always pays.** Help phases out slowly as income rises; a raise never costs a family its home.
-     No marriage penalty (agrees with p. 509).
-   - **No time limits on families who need it.** Time limits don't produce work; they produce evictions.
-   - **Landlords can't refuse a tenant because the rent is paid with help** **[VERIFY: states with
-     source-of-income laws]**.
+14. **Housing help for every family that qualifies, paid directly.** Every household paying more than
+    30% of income for rent gets help to close the gap, paid to them monthly, like the 2021 child tax
+    credit, so no state, city, or waiting list stands between them and it.
+    - **From the records, not a waiting list** (THEMES.md #14). Rent and income are already on the
+      tax return; the help is figured from them and paid. A family whose rent or income changes
+      tells one office, once, and a person answers.
+    - **Work always pays.** Help phases out slowly as income rises; a raise never costs a family its
+      home. No marriage penalty (agrees with p. 509).
+    - **No time limits on families who need it.** Time limits don't produce work; they
+      produce evictions.
+    - **Landlords can't refuse a tenant because the rent is paid with help.** 23 states and D.C.
+      already ban it; this makes it the law everywhere
+      ([HUD OIG, 2025](https://www.oversight.gov/sites/default/files/documents/reports/2025-08/2025-BO-0003_508.pdf)).
 
 **Hole 4: Renting homes has become big business.** Corporate landlords own hundreds of thousands of
 homes, and landlords fed private data into shared software that recommended rents; the 2025 settlement
 carried no penalty.
 
-9. **The bigger the landlord, the more rules.** The rules depend on how far a landlord's properties
-   reach, counting every property the same real owner controls through any company.
-   - **In one community:** the community sets the rules for rents and quality.
-   - **In more than one community in a state:** the state sets the rules, and they're stricter, because
-     the landlord is now a bigger business. Congress offers states a model law and funds those that
-     adopt it.
-   - **In more than one state:** federal rules, under Congress's power over interstate commerce. Rents
-     are set by a federal regulator, the way utility rates are, tied to costs and a fair return. Every
-     property is inspected and measured: repairs and how fast they're made, safety, evictions, rent
-     against local incomes, and tenants' own ratings. An interstate landlord has to be exceptional on
-     every measure. One that falls short goes on the ladder (Ch. 10, Hole 4): published results; fixes
-     on a deadline; required sale of properties to local owners and tenants.
-   - **The principle:** owning a home shouldn't be a business. If you want to make it one, do it
-     locally.
-   - **Legal questions to plan for.** The Supreme Court has upheld rent regulation that allows a fair
-     return (*Pennell v. San Jose*, 1988; *Yee v. Escondido*, 1992), and the courts upheld New York's
-     rent stabilization in 2023–24 **[VERIFY]**. Rates set too low can be challenged as a taking, so the
-     regulator sets them the way utility rates are set. Congress can regulate businesses that cross
-     state lines directly; it can encourage the state tier but can't order states to adopt it.
-10. **No rent-fixing, and no hiding who owns.** Setting rents with competitors' private data is
-   price-fixing, banned in law, with damages to tenants above the profit made (THEMES.md #11). A
-   national registry shows the real owner of every rental property, including foreign owners (agrees
-   with p. 508). The 2026 limit on large investors buying homes stays, with its exceptions closed.
+15. **The bigger the landlord, the more rules.** The rules depend on how far a landlord's properties
+    reach, counting every property the same real owner controls through any company.
+    - **In one community:** the community sets the rules for rents and quality.
+    - **In more than one community in a state:** the state sets the rules, and they're stricter, because
+      the landlord is now a bigger business. Congress offers states a model law and funds those that
+      adopt it.
+    - **In more than one state:** federal rules, under Congress's power over interstate commerce. Rents
+      are set by a federal regulator, the way utility rates are, tied to costs and a fair return. Every
+      property is inspected and measured: repairs and how fast they're made, safety, evictions, rent
+      against local incomes, and tenants' own ratings. An interstate landlord has to be exceptional on
+      every measure. One that falls short goes on the ladder (Ch. 10, Hole 4): published results; fixes
+      on a deadline; required sale of properties to local owners and tenants.
+    - **The principle:** owning a home shouldn't be a business. If you want to make it one, do it
+      locally.
+    - **Legal questions to plan for.** The Supreme Court has upheld rent regulation that allows a fair
+      return (*Pennell v. San Jose*, 1988; *Yee v. Escondido*, 1992), and the courts upheld New York's
+      rent stabilization in 2023, and the Supreme Court declined to review it in 2024
+      ([*74 Pinehurst v. New York*, 2d Cir.](https://law.justia.com/cases/federal/appellate-courts/ca2/21-2516/21-2516-2023-02-06.html)).
+      Rates set too low can be challenged as a taking, so the
+      regulator sets them the way utility rates are set. Congress can regulate businesses that cross
+      state lines directly; it can encourage the state tier but can't order states to adopt it.
+16. **No rent-fixing, and no hiding who owns.** Setting rents with competitors' private data is
+    price-fixing, banned in law, with damages to tenants above the profit made (THEMES.md #11). A
+    national registry shows the real owner of every rental property, including foreign owners (agrees
+    with p. 508). The 2026 limit on large investors buying homes stays, with its exceptions closed.
 
 **Hole 5: People sleep outside, and each administration changes the method.** Chronic homelessness is
 at a record.
 
-11. **Homelessness at zero, absolutely.** Nobody sleeps outside. It takes two systems working
-   together, and nobody falls between them:
-   - **Health care for anyone who's sick.** The national health plan (Ch. 14) treats addiction, mental
-     illness, and physical illness, free, with a bed while the person gets that care.
-   - **A warm, safe home for anyone who isn't.** HUD guarantees a place to rebuild a life from, right
-     away, with help finding work and a case worker. Veteran homelessness has fallen by more than half
-     since 2010 by pairing homes with VA care **[VERIFY: HUD-VASH]**.
-   - **Measured, not argued.** Programs are funded by results: people housed, people still housed a
-     year later, and people healthier (THEMES.md #5).
-   - **Involuntary treatment** stays a state decision, with due process, for people who are a danger to
-     themselves or others. It's never a substitute for a home.
+17. **Homelessness at zero, absolutely.** Nobody sleeps outside. It takes two systems working
+    together, and nobody falls between them:
+    - **Health care for anyone who's sick.** The national health plan (Ch. 14) treats addiction, mental
+      illness, and physical illness, free, with a bed while the person gets that care.
+    - **A warm, safe home for anyone who isn't.** HUD guarantees a place to rebuild a life from, right
+      away, with help finding work and a case worker. Veteran homelessness has fallen by more than half
+      since 2010 by pairing homes with VA care
+      ([HUD, 2024 count](https://www.huduser.gov/portal/sites/default/files/pdf/2024-AHAR-Part-1.pdf)).
+    - **Measured, not argued.** Programs are funded by results: people housed, people still housed a
+      year later, and people healthier (THEMES.md #5).
+    - **Involuntary treatment** stays a state decision, with due process, for people who are a danger to
+      themselves or others. It's never a substitute for a home.
 
 **Hole 6: Fair housing depends on who runs HUD.** One administration cut most of the investigators and
 replaced fair housing planning with a checkbox.
 
-12. **Fair housing enforced, every year.** Investigators staffed to resolve every complaint within 100
-   days; paired testing funded permanently; penalties above the profit from discrimination. The
-   disparate impact standard, upheld by the Supreme Court in 2015 (*Inclusive Communities*), goes into
-   the statute. Appraisals are checked for bias, the same as loans.
+18. **Fair housing enforced, every year.** Investigators staffed to resolve every complaint within 100
+    days; paired testing funded permanently; penalties above the profit from discrimination. The
+    disparate impact standard, upheld by the Supreme Court in 2015 (*Inclusive Communities*), goes into
+    the statute. Appraisals are checked for bias, the same as loans.
 
-**Hole 7: Homes that make people sick.** About 29 million homes have lead paint hazards **[VERIFY: HUD
-American Healthy Homes Survey]**, and tenants who complain risk eviction.
+**Hole 7: Homes that make people sick.** About 29 million homes have significant lead paint hazards
+([HUD, American Healthy Homes Survey](https://hud.gov/sites/dfiles/HH/documents/AHHS%20II_Lead_Findings_Report_Final_29oct21.pdf)),
+and tenants who complain risk eviction.
 
-13. **The harm rule applies to homes** (THEMES.md #11; Ch. 13, Hole 1). A landlord who leaves lead
-   paint, mold, or no heat fixes it within 30 days, or has an approved plan underway in good faith, or
-   pays damages that grow every day. Tenants can pay rent into escrow until it's fixed, and retaliation
-   is illegal.
-   - **Help first** (Ch. 13, Hole 3). A small landlord who calls for help gets a free assessment and 0%
-     loans for lead removal, repairs, and efficiency, the Mass Save model. Hiding a known hazard is a
-     crime.
+19. **The harm rule applies to homes** (THEMES.md #11; Ch. 13, Hole 1). A landlord who leaves lead
+    paint, mold, or no heat fixes it within 30 days, or has an approved plan underway in good faith, or
+    pays damages that grow every day. Tenants can pay rent into escrow until it's fixed, and retaliation
+    is illegal.
+    - **Help first** (Ch. 13, Hole 3). A small landlord who calls for help gets a free assessment and 0%
+      loans for lead removal, repairs, and efficiency, the Mass Save model. Hiding a known hazard is a
+      crime.
 
-**Hole 8: One missed paycheck from eviction.** Most tenants face eviction court without a lawyer;
-most landlords have one **[VERIFY]**.
+**Hole 8: One missed paycheck from eviction.** About 3% of tenants have a lawyer in eviction court;
+about 82% of landlords do
+([ACLU](https://assets.aclu.org/live/uploads/publications/no_eviction_without_representation_research_brief_0.pdf)).
 
-14. **A lawyer in eviction court.** Every tenant facing eviction has a right to counsel. In New York
-   City, which started in 2017, most tenants with a lawyer stayed in their homes **[VERIFY]**.
-   Emergency rent help keeps a family housed through a lost job or a medical crisis.
+20. **A lawyer in eviction court.** Every tenant facing eviction has a right to counsel. In New York
+    City, which started in 2017, 84% to 89% of tenants with a lawyer stayed in their homes
+    ([NYC](https://www.nyc.gov/office-of-the-mayor/news/769-21/new-york-city-s-first-in-nation-right-to-counsel-program-expanded-citywide-ahead-schedule);
+    [NYC Comptroller](https://comptroller.nyc.gov/reports/evictions-up-representation-down/)).
+    Emergency rent help keeps a family housed through a lost job or a medical crisis.
 
 **Hole 9: Disasters wipe out homes, and recovery takes years.**
 
-15. **Rebuild fast and stronger.** Disaster recovery money flows within months, not years, through the
-   permanent program the 2026 law began; homes are rebuilt to withstand the next storm, and where it's
-   safer, closer together.
+21. **Rebuild fast and stronger.** Disaster recovery money flows within months, not years, through the
+    permanent program the 2026 law began; homes are rebuilt to withstand the next storm, and where it's
+    safer, closer together.
 
 ### D. Guard rails (legislation)
 
@@ -399,7 +438,7 @@ most landlords have one **[VERIFY]**.
 |---|---|---|
 | **National housing targets** | Regional targets; zoning stays local; federal money builds walkable, multifamily communities, not new sprawl or strip malls. | ROAD Act (2026) |
 | **The public steps in** | Targets measured yearly; public builder where private building falls short; Faircloth repealed; federal land first. | Vienna; Montgomery County, Md. |
-| **Help for every family that qualifies** | Paid directly; gradual phase-out; no marriage penalty, no time limits; no refusing tenants with help. | 2021 child tax credit |
+| **Help for every family that qualifies** | Paid directly from the records, no waiting list; a person answers; gradual phase-out; no marriage penalty, no time limits; no refusing tenants with help. | 2021 child tax credit; THEMES.md #14 |
 | **Landlord rules by size** | Local rules for local landlords; stricter state rules across communities; federal rents and inspections across states; the ladder for those that fall short. | Utility rate regulation; *Pennell* (1988) |
 | **No rent-fixing, no hidden owners** | Shared-data rent-setting banned; public registry of real owners; investor limit's exceptions closed. | RealPage settlement (2025) |
 | **Homelessness at zero** | Care from the health plan for the sick; a home from HUD for everyone else; funded by results. | HUD-VASH |
@@ -410,29 +449,40 @@ most landlords have one **[VERIFY]**.
 
 ### E. Move forward: a home for everyone, in a community that thrives
 
-**The goal: homelessness at zero; no family paying more than 30% of income for a home; the missing
+**The goal:** homelessness at zero; no family paying more than 30% of income for a home; the missing
 homes built within a decade, close together, in places where daily life is within a walk; and a first
-home within reach by 30.** Living in the city should be as good as living in the best suburb. The
-Community Scorecard measures it every year (item 14).
+home within reach by 30. Living in the city should be as good as living in the best suburb. The
+Community Scorecard measures it every year (E6, item 14).
 
 > **The story: we've built a country's worth of homes before.** After World War II, America built
-> more than a million homes a year for returning veterans, with federal mortgage insurance and the GI
-> Bill **[VERIFY]**. It made a generation of homeowners. It also shut Black families out by design,
-> through redlining, deeds that barred them, and loans they couldn't get. And it built almost
-> everything around the car, which is why so much of the country has nothing within walking distance.
-> This time we build at that speed, for everyone, and for communities.
+> homes at a record pace for returning veterans: more than 1.6 million started in 1950, about half of
+> them with federal FHA or GI Bill loans from 1947 on. It made a generation of homeowners. It also
+> shut Black families out by design, through redlining, deeds that barred them, and loans they
+> couldn't get. And it built almost everything around the car, which is why so much of the country
+> has nothing within walking distance. This time we build at that speed, for everyone, and for
+> communities.
+> ([NBER](https://www.nber.org/chapters/c9295.pdf);
+> [Center for Retirement Research](https://crr.bc.edu/arrival-of-first-long-term-mortgages-helped-fueled-baby-boom))
 
 **What works, at home and abroad:**
 
 | Where | What they did | Result |
 |---|---|---|
-| **Vienna** | A century of public and nonprofit mixed-income housing, with parks, schools, and transit built in | About half the city lives in it; rents among the lowest of Europe's big cities **[VERIFY]** |
-| **Montgomery County, Md.** (2021) | A public revolving fund for mixed-income apartments | **[VERIFY: units built or underway]** |
-| **Minneapolis** (2019) | The city chose to allow more homes everywhere and near transit | Rents rose about 1% in five years, against 14% in the rest of Minnesota **[VERIFY: Pew]** |
-| **Paris** | Daily needs within a 15-minute walk or bike ride | **[VERIFY]** |
+| **Vienna** | A century of public and nonprofit mixed-income housing, with parks, schools, and transit built in | About half the city lives in it, rich and poor side by side |
+| **Montgomery County, Md.** (2021) | A public revolving fund for mixed-income apartments | 268 apartments opened in 2023 in the first building; more underway, and the money is lent again |
+| **Minneapolis** (2019) | The city chose to allow more homes everywhere and near transit | Homes up 12% and rents up 1% in five years (2017–22), against 14% in the rest of Minnesota |
+| **Paris** | Daily needs within a 15-minute walk or bike ride; streets given to bikes and walking | Car traffic down about 13% from 2015 to 2022 |
 | **HUD-VASH** (2008) | Vouchers plus VA care for homeless veterans | Veteran homelessness down more than half, to a record low |
-| **Finland** (2008) | A home first, with care | The only EU country where homelessness kept falling **[VERIFY]** |
-| **New York City** (2017) | Right to counsel in eviction court | **[VERIFY: share of represented tenants who stayed]** |
+| **Finland** (2008) | A home first, with care | Homelessness fell 11 years running through 2023, and 40% from 2008 to 2019 |
+| **New York City** (2017) | Right to counsel in eviction court | 84% to 89% of tenants with a lawyer stayed in their homes |
+
+Sources: [City of Vienna](https://www.wien.gv.at/en/politics/international-newsletter-04-2025-vienna-housing);
+[HOC](https://www.hocmc.org/about-us/innovations/housing-production-fund/);
+[Pew](https://www.pew.org/en/research-and-analysis/articles/2024/01/04/minneapolis-land-use-reforms-offer-a-blueprint-for-housing-affordability);
+[TU Munich](https://mediatum.ub.tum.de/doc/1742832/1742832.pdf);
+[HUD](https://www.huduser.gov/portal/sites/default/files/pdf/2024-AHAR-Part-1.pdf);
+[European Commission](https://home-affairs.ec.europa.eu/projects/finland-housing-first-model-reduces-migrant-homelessness_en);
+[NYC Comptroller](https://comptroller.nyc.gov/reports/evictions-up-representation-down/).
 
 #### E1. Build communities
 
@@ -447,7 +497,8 @@ Community Scorecard measures it every year (item 14).
 
 #### E2. Afford
 
-6. **Help for every family that qualifies** (Hole 3), paid directly.
+6. **Help for every family that qualifies** (Hole 3), paid directly from the records, with a person
+   to call.
 7. **A lawyer for every tenant facing eviction** (Hole 8).
 8. **Homes for the people who keep a town running:** teachers, nurses, firefighters, and police get
    first claim on public builder homes in the places they serve.
@@ -458,43 +509,43 @@ Community Scorecard measures it every year (item 14).
    for first-time buyers; FHA focused on first-time buyers (agrees with p. 510); shorter mortgages at
    lower rates, so families build equity faster (agrees with p. 510).
 10. **Manufactured home owners** get ordinary mortgages and the right to buy the land under their homes
-   together.
+    together.
 
 #### E4. Homelessness at zero
 
 11. **Nobody sleeps outside** (Hole 5).
-   - **Veterans to zero,** city by city.
-   - **No young person ages out of foster care into homelessness.**
+    - **Veterans to zero,** city by city.
+    - **No young person ages out of foster care into homelessness.**
 
 #### E5. Healthy, efficient homes
 
 12. **Lead paint gone in ten years,** alongside the lead pipes (Ch. 13, E1). Homes made efficient, with
-   heat pumps and solar where they fit (Ch. 12), through help-first programs that pay for themselves on
-   the utility bill.
+    heat pumps and solar where they fit (Ch. 12), through help-first programs that pay for themselves on
+    the utility bill.
 
 #### E6. The measure
 
 13. **A Housing Scorecard, every year,** for the country, every state, and every region:
-   - homes built against the target, and what kind;
-   - the share of families paying more than 30% and more than 50% of income;
-   - the age of first-time buyers;
-   - homelessness, and how fast people are rehoused;
-   - evictions;
-   - every interstate landlord's results;
-   - lead hazards remaining;
-   - fair housing complaints and how fast they're resolved.
+    - homes built against the target, and what kind;
+    - the share of families paying more than 30% and more than 50% of income;
+    - the age of first-time buyers;
+    - homelessness, and how fast people are rehoused;
+    - evictions;
+    - every interstate landlord's results;
+    - lead hazards remaining;
+    - fair housing complaints and how fast they're resolved.
 14. **A Community Scorecard: the lens Congress uses to judge HUD.** Whether people live in places that
-   thrive, reported together across agencies for every community:
-   - the share of people who can walk to a grocery store, a school, a park, and transit;
-   - time and money spent driving;
-   - school results (Ch. 11), road and transit quality, and home quality;
-   - how connected people feel to their neighbors.
+    thrive, reported together across agencies for every community:
+    - the share of people who can walk to a grocery store, a school, a park, and transit;
+    - time and money spent driving;
+    - school results (Ch. 11), road and transit quality, and home quality;
+    - how connected people feel to their neighbors.
 
-   Congress sets the targets; HUD, the states, and the cities are judged on them (THEMES.md #5).
+    Congress sets the targets; HUD, the states, and the cities are judged on them (THEMES.md #5).
 
 ---
 
-## 4. Open questions for you
+## 4. Decisions
 
 - **Decided: build for community, not for the car.** Federal money builds homes close together,
   multifamily and walkable, with nice things built in; no federal money for new sprawl or strip malls;
@@ -507,3 +558,10 @@ Community Scorecard measures it every year (item 14).
 - **Decided: zoning is local.** Congress sets targets, HUD carries them out, states and cities build.
 - **Decided: measure, judge, and step in.** Where the private sector isn't building what's needed, the
   public sector does. Vienna is one model; Congress picks.
+- **Decided: what HUD is for.** Every American has a safe, decent home they can afford, in a
+  community where they can thrive, and a real chance to own one.
+- **Decided: anyone who calls gets an answer** (principle 11; Hole 3; THEMES.md #14). Housing help
+  is figured from the tax records and paid, with no waiting list; a person answers.
+- **Decided: the kitchen-table test** (THEMES.md #0). Nothing was dropped in the Dec. 2026 pass;
+  every item touches the rent, the first home, the commute, or the street outside. Added: help
+  from the records (principle 11), and the court's Dec. 2026 halt of the mixed-status rule.

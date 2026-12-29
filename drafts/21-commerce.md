@@ -3,8 +3,9 @@
 *Responds to: Mandate for Leadership 2025, Chapter 21, "Department of Commerce" (Thomas F. Gilman),
 pp. 663–690.*
 
-> **Status: REVIEWED, decisions in.** Items marked **[VERIFY]** need a primary source before anything
-> goes out. Agency structure and toplines are left to Congress.
+> **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
+> source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
+> structure and toplines are left to Congress.
 
 ---
 
@@ -81,7 +82,8 @@ China. Trade policy itself is in Ch. 26.
 | 21.35 | **Review "big tech" censorship;** use supply-chain security authority; lease federal spectrum. | 687 |
 | 21.36 | **Reset broadband grant priorities;** review FirstNet, the first responders' network. | 688 |
 
-**What's notably absent:**
+### What's notably absent
+
 - **Warnings that save lives.** The Weather Service appears as a business opportunity (p. 675).
 - **The cost of the internet** for families, and homes with no good connection at all.
 - **The cost of disasters,** which NOAA tracks.
@@ -89,7 +91,8 @@ China. Trade policy itself is in Ch. 26.
   (14th Amendment).
 - **Making things here,** beyond decoupling from China.
 
-**Where we agree:**
+### Where we agree
+
 - **Stop the transfer of critical technology to adversaries** (pp. 671–674).
 - **Watch supply chains all the time,** for chips, medicines, medical devices, and baby formula
   (pp. 669–670).
@@ -106,41 +109,46 @@ China. Trade policy itself is in Ch. 26.
 
 ## 2. What happened (2025–26)
 
-> Searched Dec. 2026. Each line needs a primary citation **[VERIFY]** before circulation. Officials
-> are described by role, not name.
+> Searched and sourced Dec. 2026. Officials are described by role, not name.
 
 ### Weather
 
 - **The Weather Service lost about 550 people** in early 2025, leaving it about 10% short going into
   hurricane season. 52 of 122 forecast offices had vacancy rates above 20%, and some cut weather
-  balloon launches. It began rehiring and has refilled some of the jobs, but not all
+  balloon launches. It began rehiring, mostly entry-level staff, and has refilled some of the jobs,
+  but not all; by late 2025 one California office was too short to run around the clock
   ([CBS](https://www.cbsnews.com/news/former-national-weather-service-leaders-letter-noaa-cuts);
-  [Alaska Public](https://alaskapublic.org/news/national/2025-06-03/stabilizing-operations-the-national-weather-service-hires-again-after-trump-cuts))
-  **[VERIFY]**.
+  [Alaska Public](https://alaskapublic.org/news/national/2025-06-03/stabilizing-operations-the-national-weather-service-hires-again-after-trump-cuts);
+  [CNN](https://www.cnn.com/2025/12/09/weather/national-weather-service-hiring-gaps-winter-weather-storms-trump)).
 - **The Texas floods.** On July 4, 2025, the Guadalupe River flooded in Kerr County, killing about 135
-  people, many of them children at a summer camp. Questions were raised about warnings and staffing at
-  local forecast offices; the Commerce inspector general reviewed the Weather Service's actions in
-  April 2026. When floods hit again in July 2026, better warning systems helped keep the death toll far
-  lower
+  people, many of them children at a summer camp. In April 2026 the Commerce inspector general found
+  the warnings uneven: one hard-hit community got a timely, life-saving warning, others got one much
+  later, and communication with county officials broke down. When floods hit again in July 2026, new
+  sirens sounded and the county sent alerts, which it had failed to do the year before
   ([Fox Weather](https://www.foxweather.com/weather-news/texas-hill-country-flooding-disaster-kerr-county-heartbreak-loss-deadly-guadalupe-river-2025);
   [Commerce OIG](https://www.oig.doc.gov/wp-content/OIGPublications/Highlights_OIG-26-017-I-SECURED.pdf);
-  [PBS](https://www.pbs.org/newshour/nation/texas-hill-country-floods-test-new-warning-systems-after-last-years-deadly-disaster))
-  **[VERIFY: OIG findings]**.
-- **Research cut.** The 2026 budget request would have cut NOAA by about 30%, research hardest; Senate
-  appropriators pushed back
-  ([Roll Call](https://rollcall.com/2025/07/15/trumps-proposed-noaa-cuts-meet-senate-appropriators-opposition/))
-  **[VERIFY: enacted levels]**. NOAA's database of billion-dollar disasters was discontinued in 2025
-  **[VERIFY]** (Ch. 5).
+  [Scripps News](https://www.scrippsnews.com/us-news/nws-gave-uneven-warnings-faced-communication-gaps-in-deadly-texas-flood-watchdog-finds);
+  [PBS](https://www.pbs.org/newshour/nation/texas-hill-country-floods-test-new-warning-systems-after-last-years-deadly-disaster)).
+- **Research cut, then saved by Congress.** The 2026 budget request would have cut NOAA by about $1.6
+  billion and eliminated its research office. Congress funded NOAA about $1.6 billion above the request
+  and kept the research office
+  ([Roll Call](https://rollcall.com/2025/07/15/trumps-proposed-noaa-cuts-meet-senate-appropriators-opposition/);
+  [CRS](https://www.everycrsreport.com/reports/IF13024.html)). NOAA stopped its database of
+  billion-dollar disasters in May 2025; a nonprofit run by its former lead scientist revived it
+  ([Fox Weather](https://www.foxweather.com/weather-news/noaa-billion-dollar-disaster-database-returns-climate-central))
+  (Ch. 5).
 
 ### The census
 
 - **A census without immigrants.** In August 2025 the President ordered work on a census excluding
   people here illegally. In February 2026 a citizenship question was proposed for the 2030 test. In
   September 2026 a proposed rule would leave out unauthorized immigrants and some people here legally
-  on a temporary basis, and change the race questions
+  on a temporary basis, and change the race questions. By December 2026 the final rule was at White
+  House review, the last step before publication
   ([NPR](https://www.npr.org/2026/09/09/nx-s1-5845147/trump-us-census-citizenship-question-race-categories);
-  [NPR](https://www.npr.org/2026/02/05/nx-s1-5584085/census-citizenship-question)). The topics are due
-  to Congress by April 1, 2027.
+  [NPR](https://www.npr.org/2026/02/05/nx-s1-5584085/census-citizenship-question);
+  [Immigration Analytics](https://immigration-analytics.com/2026/12/15/census-noncitizens-rule-oira-naacp-foia/)).
+  The topics are due to Congress by April 1, 2027.
 
 ### The government as shareholder
 
@@ -150,41 +158,42 @@ China. Trade policy itself is in Ch. 26.
   a say over plant closures, and stakes in mining and rare-earth companies. Several of those stocks
   fell after the deals
   ([Foreign Policy](https://foreignpolicy.com/2026/01/14/trump-state-capitalism-equity-stakes-list-companies/);
-  [S&P Global](https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/us-government-equity-stakes-deliver-short-lived-boost-to-metals-mining-shares-107027163))
-  **[VERIFY]**.
+  [S&P Global](https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/us-government-equity-stakes-deliver-short-lived-boost-to-metals-mining-shares-107027163)).
 
 ### Export licenses for a cut
 
 - **15% of chip sales to China.** In August 2025, two chipmakers agreed to pay the government 15% of
-  their China sales of certain chips in return for export licenses
-  ([Fortune](https://fortune.com/2025/08/22/trump-intel-stock-10-percent-stake-tech-chipmakers))
-  **[VERIFY: status in 2026]**.
+  their China sales of certain chips in return for export licenses. In December 2025 the President
+  allowed sales of a more powerful chip to China, again with a fee to the government
+  ([Fortune](https://fortune.com/2025/08/10/nvidia-amd-chips-h20-mi308-china-sales-revenue-trump-export-license/);
+  [Built In](https://builtin.com/articles/trump-lifts-ai-chip-ban-china);
+  [Bloomberg Tax](https://news.bloombergtax.com/international-trade/nvidia-steps-back-into-china-market-with-first-h200-chip-sales)).
 
 ### Broadband
 
 - **The broadband program rewritten** in June 2025: states redid their plans, about a fifth of
   locations went to satellite for about 4% of the money, and requirements for low-cost plans were
-  stripped
+  stripped. All 56 state and territory plans were approved by August 2026, more than a year late
   ([Fierce](https://www.fierce-network.com/broadband/more-20-bead-locations-will-go-satellite);
-  [Yahoo/AP](https://www.yahoo.com/news/trump-broadband-program-overhaul-favors-212713155.html))
-  **[VERIFY]**.
+  [Yahoo/AP](https://www.yahoo.com/news/trump-broadband-program-overhaul-favors-212713155.html);
+  [Benton](https://www.benton.org/headlines/ntia-announces-all-56-bead-final-proposals-now-approved)).
 
 ### Programs Congress funded
 
 - **Agencies closed by order, reopened by court.** A federal judge permanently blocked the elimination
   of the Minority Business Development Agency and three other agencies in November 2025. The
-  administration also moved to defund the program that helps small manufacturers, despite Congress's
-  appropriation
+  administration also withheld money Congress gave the program that helps small manufacturers,
+  starting in April 2025; after bipartisan pressure, centers up for renewal were funded in July 2026
   ([NY AG](https://ag.ny.gov/index%2ephp/press-release/2025/attorney-general-james-wins-lawsuit-stopping-elimination-four-vital-federal);
-  [IndustryWeek](https://industryweek.com/the-economy/public-policy/article/55331183/trump-administration-plans-to-defund-meps-next-year-ignoring-congress-allocation))
-  **[VERIFY]**.
+  [IndustryWeek](https://industryweek.com/the-economy/public-policy/article/55331183/trump-administration-plans-to-defund-meps-next-year-ignoring-congress-allocation);
+  [Rep. Davids](https://davids.house.gov/media/press-releases/davids-delivers-new-grant-kansas-manufacturing-after-administration-tried)).
 
 ### Scorecard: carried out vs. ignored
 
 | Carried out | Ignored, or the opposite was done |
 |---|---|
 | **A citizenship question** (p. 680): in the 2030 test | **The most accurate count** (p. 680): a rule to leave millions of residents out |
-| **Downsize NOAA research** (p. 676): about 30% cut requested | **Tighter export controls on China** (pp. 671–674): licenses granted for a 15% cut |
+| **Downsize NOAA research** (p. 676): elimination requested; Congress refused | **Tighter export controls on China** (pp. 671–674): licenses granted for a 15% cut |
 | **Reset broadband priorities** (p. 688) | **Data presented neutrally** (p. 676): the billion-dollar disaster database ended |
 | **Political control** (p. 665) | **Privatize, don't subsidize** (pp. 663, 686): the government took stakes in at least ten companies |
 
@@ -228,6 +237,9 @@ themselves.**
    without political appointees "in sync" over them.
 9. **Judged on results** (THEMES.md #5). **Big fights for big benefits;** we leave the small stuff
    alone.
+10. **Anyone who calls gets an answer (THEMES.md #14).** A family with no internet, a small shop
+    asking for help, a town cleaning up after a storm, or a person asking how to be counted reaches a
+    person who fixes it.
 
 **Why this matters at the kitchen table.**
 - **The warning on your phone** before the flood, the tornado, or the hurricane, free.
@@ -248,11 +260,11 @@ themselves.**
 
 ### B. Repair the damage already done
 
-1. **Every forecast office fully staffed,** around the clock, with the balloon launches back (Ch. 3).
+5. **Every forecast office fully staffed,** around the clock, with the balloon launches back (Ch. 3).
    The inspector general's recommendations from the Texas floods carried out on a public schedule.
-2. **Climate and ocean research restored** (Ch. 13), and the billion-dollar disaster database brought
+6. **Climate and ocean research restored** (Ch. 13), and the billion-dollar disaster database brought
    back.
-3. **Science and statistics advisory committees restored,** with members chosen for expertise.
+7. **Science and statistics advisory committees restored,** with members chosen for expertise.
 
 ### C. Repair the holes (structural fixes)
 
@@ -262,58 +274,64 @@ manufacturers (pp. 664, 675, 686). The administration turned grants into governm
 least ten companies. When the government owns part of a company, the profit goes to the company's
 other owners and its executives, and the public carries the risk.
 
-5. **Public services stay public.** The Weather Service, NOAA's satellites, ships, and planes, the
+8. **Public services stay public.** The Weather Service, NOAA's satellites, ships, and planes, the
    census and the statistical agencies, the standards lab and the nation's official time, and the help
    for small manufacturers stay public and whole (rejects pp. 664, 674–677, 686).
-6. **Partnerships fill gaps, temporarily.** When the public sector can't yet deliver a service, it may
+9. **Partnerships fill gaps, temporarily.** When the public sector can't yet deliver a service, it may
    hire a company to deliver it, for a fixed term, while it builds the capacity to do it itself. Every
    contract is public.
-7. **No government stakes in companies.** Public money buys public services and public capacity, not
-   shares. When Congress helps an industry, it uses grants and loans with conditions that are enforced
-   and money that comes back if they're broken.
+10. **No government stakes in companies.** Public money buys public services and public capacity, not
+    shares. When Congress helps an industry, it uses grants and loans with conditions that are enforced
+    and money that comes back if they're broken.
 
 **Hole 2: Whether a warning comes in time depends on who's on shift.** When offices are short, warnings
 suffer.
 
-8. **Every American warned in time.** The Weather Service is fully staffed, every office, every hour,
-   set by law, not by the budget year. Warnings reach everyone: every phone, outdoor sirens where
-   people camp, hike, and live along rivers, and radio where there's no cell signal. The 2026 Texas
-   floods showed it works. Data are presented neutrally (agrees with p. 676).
+11. **Every American warned in time.** The Weather Service is fully staffed, every office, every hour,
+    set by law, not by the budget year. Warnings reach everyone: every phone, outdoor sirens where
+    people camp, hike, and live along rivers, and radio where there's no cell signal. The 2026 Texas
+    floods showed it works. Data are presented neutrally (agrees with p. 676).
 
-**Hole 3: The count can be bent.** The census sets each state's seats in Congress and guides how more
-than $2 trillion a year in federal money is shared **[VERIFY]**. A count designed to leave people out
+**Hole 3: The count can be bent.** The census sets each state's seats in Congress and guided how more
+than $2.8 trillion in federal money was shared in 2021
+([Census Bureau](https://www.census.gov/newsroom/press-releases/2023/decennial-census-federal-funds-distribution.html)). A count designed to leave people out
 takes power and money from the places they live.
 
-9. **Every person counted.** The census counts the whole number of persons living here, by law, with
-   the methods the Census Bureau's scientists judge most accurate. Other questions, citizenship
-   included, are fine (agrees with p. 680), as long as every person is counted. With a fast path to
-   citizenship for those who want it (Ch. 5), knowing how many residents are citizens is useful.
-10. **Independent statistics** (Ch. 2, Hole 3; Ch. 18, Hole 9). The Census Bureau and the Bureau of
+12. **Every person counted.** The census counts the whole number of persons living here, by law, with
+    the methods the Census Bureau's scientists judge most accurate. Other questions, citizenship
+    included, are fine (agrees with p. 680), as long as every person is counted. With a fast path to
+    citizenship for those who want it (Ch. 5), knowing how many residents are citizens is useful.
+13. **Independent statistics** (Ch. 2, Hole 3; Ch. 18, Hole 9). The Census Bureau and the Bureau of
     Economic Analysis get directors on fixed terms, removable only for cause. How the statistical
     agencies are organized is Congress's call (p. 678). Their independence is not.
 
-**Hole 4: The internet is today's electricity, and many homes still don't have it.** Millions of homes
-lack a fast, reliable connection, and many families can't afford the one they have **[VERIFY: FCC]**.
+**Hole 4: The internet is today's electricity, and many homes still don't have it.** About 3% of
+Americans still can't get a fast wired connection at all, and many families can't
+afford the one they have ([FCC](https://docs.fcc.gov/public/attachments/FCC-26-55A1.pdf)).
 
-11. **Every home connected,** by a date Congress sets: fast, reliable, and affordable, with a low-cost
+14. **Every home connected,** by a date Congress sets: fast, reliable, and affordable, with a low-cost
     plan everywhere. The technology is whatever meets the standard for decades, judged by results.
-12. **Build it yourself.** A town or cooperative that wants its own network may build it, as farmers
+    Families on SNAP, Medicaid, or free school lunch get the low-cost plan automatically, from records
+    the government already has, with no form to fill out.
+15. **Build it yourself.** A town or cooperative that wants its own network may build it, as farmers
     did with electricity. Federal rules never stand in the way, and federal broadband money is open to
-    them. States decide for themselves, but they shouldn't block it **[VERIFY: states with such
-    bans]**.
+    them. States decide for themselves, but they shouldn't block it; 16 states still bar or burden
+    town networks ([ILSR](https://communitynetworks.org/content/state-preemption)).
 
-**Hole 5: We stopped making what we need to live.** The pandemic showed shortages of chips, masks,
-medicines, and baby formula **[VERIFY]**.
+**Hole 5: We stopped making what we need to live.** The pandemic brought shortages of chips, masks, and
+medicines, and in 2022, when one plant that made much of the country's baby formula shut down, 43% of
+formula was out of stock ([Fortune](https://fortune.com/2022/05/14/baby-formula-shortage-milk-monopoly-fda/);
+[Yahoo/USA Today](https://www.yahoo.com/video/baby-formula-shortage-continues-nearly-193924206.html)).
 
-13. **What we need is made here** (agrees with pp. 669–670). A standing watch on every critical supply
+16. **What we need is made here** (agrees with pp. 669–670). A standing watch on every critical supply
     chain: medicines, medical devices, baby formula, chips, batteries. Where one fails, Congress funds
-    making it here (Ch. 12, E5), by grants with enforced conditions (item 7). The chip plants started
+    making it here (Ch. 12, E5), by grants with enforced conditions (item 10). The chip plants started
     under the CHIPS Act are finished. Inventions paid for by taxpayers are priced fairly (Ch. 14,
     Hole 6).
 
 **Hole 6: Security decisions can be bought.**
 
-14. **Export decisions on security alone.** No payment, share of sales, or investment can buy a
+17. **Export decisions on security alone.** No payment, share of sales, or investment can buy a
     license. Every license decision goes to Congress quarterly (agrees with p. 672), and technology that
     helps adversaries' militaries stays home (agrees with pp. 671–674). Americans' personal data stays
     out of adversaries' hands (agrees with p. 674; Ch. 30).
@@ -335,26 +353,34 @@ medicines, and baby formula **[VERIFY]**.
 
 ### E. Move forward: warned, counted, connected, and made here
 
-**The goal: every American warned in time, every person counted, every home connected, and what we
-need made here, by public services that stay public.** The Commerce Scorecard measures it every year
-(item 7).
+**The goal:** every American warned in time, every person counted, every home connected, and what we
+need made here, by public services that stay public. The Commerce Scorecard measures it every year
+(E6, item 7).
 
 > **The story: the lights come on.** In 1935, about nine in ten city homes had electricity, and about
-> one in ten farms did. Power companies said running lines to farms didn't pay. Congress created the
-> Rural Electrification Administration in 1936 and lent money to farmers who formed their own
-> cooperatives and strung their own wire. By the early 1950s, most American farms had electricity
-> **[VERIFY all]**. Farm families got lights, refrigerators, and water pumps. The cooperatives still
-> serve millions today. No one stopped them from doing it themselves. The internet is this century's
-> wire.
+> one in ten farms did. Power companies said running lines to farms didn't pay. The Rural
+> Electrification Administration, created in 1935 and made permanent by Congress in 1936, lent money to
+> farmers who formed their own cooperatives and strung their own wire. By 1960, almost 97% of American
+> farms had electricity. Farm families got lights, refrigerators, and water pumps. The cooperatives
+> still serve millions today. No one stopped them from doing it themselves. The internet is this
+> century's wire.
+>
+> Sources: [MNopedia](https://www.mnhs.org/mnopedia/search/index/thing/rural-electrification-administration-minnesota);
+> [Living New Deal](https://livingnewdeal.org/glossary/rural-electrification-administration-rea-1935/).
 
 **What works:**
 
 | What | What it did | Result |
 |---|---|---|
-| **Rural electrification** (1936) | Loans to farmer cooperatives to build where companies wouldn't | Most farms electrified in about 15 years **[VERIFY]** |
-| **Chattanooga's public fiber** (2010) | The city power company built fiber to every home | Studies credit it with thousands of jobs and hundreds of millions in value **[VERIFY]** |
-| **The Texas warning upgrades** (2026) | Sirens, gauges, and better alerts after the 2025 floods | Far fewer deaths in the 2026 floods **[VERIFY]** |
-| **The National Weather Service** | Free public forecasts and warnings, and the data every private forecaster builds on | **[VERIFY: value estimates]** |
+| **Rural electrification** (1936) | Loans to farmer cooperatives to build where companies wouldn't | Farms with power went from about 11% to almost 97% by 1960 |
+| **Chattanooga's public fiber** (2010) | The city power company built fiber to every home | $2.69 billion in value and 9,516 jobs in its first decade, by a university study |
+| **The Texas warning upgrades** (2026) | Sirens and alerts after the 2025 floods | In the July 2026 floods, sirens sounded and the county sent alerts it failed to send the year before |
+| **Weather forecasts** | Free public forecasts and warnings, and the data every private forecaster builds on | Worth about $31.5 billion a year to households, against about $5.1 billion to provide them, public and private together |
+
+Sources: [Living New Deal](https://livingnewdeal.org/glossary/rural-electrification-administration-rea-1935/);
+[EPB](https://epb.com/newsroom/press-releases/new-economic-study-documents-269-billion-in-benefit-from-chattanoogas-community-fiber-optic-network/);
+[PBS](https://www.pbs.org/newshour/nation/texas-hill-country-floods-test-new-warning-systems-after-last-years-deadly-disaster);
+[NSF/NCAR](https://www.eurekalert.org/pub_releases/2009-06/nsf-wfo062309.php).
 
 #### E1. Warned
 
@@ -393,7 +419,7 @@ need made here, by public services that stay public.** The Commerce Scorecard me
 
 ---
 
-## 4. Open questions for you
+## 4. Decisions
 
 - **Decided: government isn't a business.** Public services that work stay public; privatizing them
   means paying the cost plus someone's profit for less (Hole 1).
@@ -413,3 +439,14 @@ need made here, by public services that stay public.** The Commerce Scorecard me
 - **Decided: trade policy is in Ch. 26.**
 - **Decided: leave the small stuff alone.** Fisheries rules, the space commerce office, where the patent
   office sits, and the overseas trade posts are Congress's calls.
+- **Decided: what the Commerce Department is for.** The facts and connections a working economy runs
+  on: warnings before the storm, an honest count, trusted numbers, the official time, a connection in
+  every home, and the things we need made here.
+- **Decided: anyone who calls gets an answer** (principle 10; THEMES.md #14). Families already on
+  SNAP, Medicaid, or free school lunch get the low-cost internet plan automatically, and a family, a
+  shop, or a town reaches a person who fixes it.
+- **Decided: the kitchen-table test** (THEMES.md #0). Nothing was dropped in the Dec. 2026 pass;
+  every item touches the warning on your phone, your internet bill, your state's seats and federal
+  money, or a job and the medicine on the shelf. Added: principle 10 (#14) and the automatic
+  low-cost plan. §2 now shows Congress saving NOAA's research office, the census rule at final
+  review, and all state broadband plans approved.

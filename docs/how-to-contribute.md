@@ -88,5 +88,5 @@ Start with the [Introduction](drafts/00-introduction.md), see where each chapter
 ## Use it freely
 
 This plan is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): quote it, share
-it, adapt it, and build bills on it, with credit to Project 2029. What you contribute is shared
+it, adapt it, and build bills on it. What you contribute is shared
 under the same license.
