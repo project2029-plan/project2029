@@ -18,11 +18,11 @@
 
 - section: "Section 1: Taking the Reins of Government"
   items:
-    - { file: drafts/s1-opener.md, title: "Section 1 opener" }
-    - drafts/01-white-house-office.md
-    - drafts/02-executive-office-of-the-president.md
-    - drafts/03-central-personnel-agencies.md
-    - drafts/standalone-prosecution-branch.md
+    - { file: drafts/s1-opener.md, title: "Section 1 opener", status: reviewed }
+    - { file: drafts/01-white-house-office.md, status: reviewed }
+    - { file: drafts/02-executive-office-of-the-president.md, status: reviewed }
+    - { file: drafts/03-central-personnel-agencies.md, status: reviewed }
+    - { file: drafts/standalone-prosecution-branch.md, status: reviewed }
 
 - section: "Section 2: The Common Defense"
   items:
