@@ -51,6 +51,12 @@
     .md-typeset .page-status > .admonition-title::before { display: none; }
     .md-typeset .page-status > .admonition-title { padding-left: .8rem; }
     @media (max-width: 60em) { .home-grid { grid-template-columns: 1fr; } .home-figure { position: static; order: -1; } }
+    /* Left menu, wide screens: a line between sections, and no grey heading where the
+       section's first link (its opener) already says the same words. */
+    @media screen and (min-width: 76.25em) {
+      .md-nav--primary .md-nav__item--section { border-top: .05rem solid var(--md-default-fg-color--lightest); padding-top: .4rem; margin-top: .6rem; }
+      .md-nav--primary .nav-opener-section > .md-nav__link { display: none; }
+    }
   </style>
   {#- Visit counter: GoatCounter (no cookies, no personal data). Set extra.goatcounter in mkdocs.yml. #}
   {%- if config.extra.goatcounter %}

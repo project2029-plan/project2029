@@ -7,6 +7,7 @@ Each part can carry a `status:` saying how finished it is (see STATUSES). Parts 
 "incomplete"; a Project 2025 analysis shares its chapter's status.
 """
 import os
+import re
 
 import yaml
 
@@ -95,3 +96,16 @@ def on_config(config):
             nav.extend(written)
     config["nav"] = nav
     return config
+
+
+# In the left menu each section's grey heading ("Section 1: ...") repeats its first link, the
+# section opener ("Section 1 - ..."). Mark those sections so the stylesheet can hide the heading
+# on wide screens and draw a line between sections instead (overrides/main.html).
+_OPENER_SECTION = re.compile(
+    r'(<li class="md-nav__item[^"]*md-nav__item--section[^"]*)'
+    r'(">\s*<input [^>]*>\s*<label class="md-nav__link"[^>]*>\s*<span class="md-ellipsis">\s*Section \d)'
+)
+
+
+def on_post_page(output, page, config):
+    return _OPENER_SECTION.sub(r"\1 nav-opener-section\2", output)
