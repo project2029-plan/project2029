@@ -6,8 +6,8 @@ without raising a single tax. The analysis of what Project 2025 said and what ha
 the companion file, `drafts/p2025/35-national-debt.md`.*
 
 > **Status: FIRST DRAFT, REWRITTEN (Dec. 27, 2026). Sourced:** every claim carries a source. Legal
-> questions are marked as such. Toplines are left to Congress. Written in the STYLE.md §10 layout: the
-> plan first, the Project 2025 analysis in its own file.
+> questions are marked as such. Toplines are left to Congress. Written with the
+> plan first and the Project 2025 analysis in its own file.
 
 ---
 

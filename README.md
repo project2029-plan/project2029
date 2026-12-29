@@ -76,7 +76,7 @@ Audience: Members of Congress, committee staff, governors, candidates, and advoc
 | 32 | **Social Security** (new) | — | **first draft** (sourced; open questions at end; first in the STYLE.md §10 layout, analysis in `drafts/p2025/`) |
 | 33 | **The Postal Service** (new: modernize it) | — | **first draft, decisions applied** (sourced; STYLE.md §10 layout, analysis in `drafts/p2025/`) |
 | 34 | **Artificial intelligence** (new) | — | **first draft, rewritten** (author's framing; STYLE.md §10 layout, analysis in `drafts/p2025/`) |
-| 35 | **The national debt** (new) | — | **first draft, rewritten** ("how are you going to pay for it?"; STYLE.md §10 layout, analysis in `drafts/p2025/`) |
+| 35 | **The national debt** (new) | — | **first draft, rewritten** ("how are you going to pay for it?"; plan first, analysis in `drafts/p2025/`) |
 | — | Onward! | 883–887 | **first draft** (`drafts/99-onward.md`; author's text, sourced) |
 
 ## Other drafts
