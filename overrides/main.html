@@ -52,4 +52,8 @@
     .md-typeset .page-status > .admonition-title { padding-left: .8rem; }
     @media (max-width: 60em) { .home-grid { grid-template-columns: 1fr; } .home-figure { position: static; order: -1; } }
   </style>
+  {#- Visit counter: GoatCounter (no cookies, no personal data). Set extra.goatcounter in mkdocs.yml. #}
+  {%- if config.extra.goatcounter %}
+  <script data-goatcounter="https://{{ config.extra.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {%- endif %}
 {% endblock %}

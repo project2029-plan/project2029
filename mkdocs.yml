@@ -40,6 +40,11 @@ hooks:
   - hooks/home_page.py
 
 # Hypothesis: readers highlight any passage and comment in the margin.
+# Visit counter (goatcounter.com, free, no cookies): put the site code here, e.g. project2029.
+# Empty means no counter.
+extra:
+  goatcounter: ""
+
 extra_javascript:
   - https://hypothes.is/embed.js
 
