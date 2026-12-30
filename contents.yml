@@ -19,7 +19,7 @@
 - section: "Section 1: Taking the Reins of Government"
   items:
     - { file: drafts/s1-opener.md, title: "Section 1 opener", status: reviewed }
-    - drafts/01-white-house-office.md
+    - { file: drafts/01-white-house-office.md, status: reviewed }
     - drafts/02-executive-office-of-the-president.md
     - drafts/03-central-personnel-agencies.md
     - drafts/standalone-prosecution-branch.md
