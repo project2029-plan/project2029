@@ -89,7 +89,7 @@ Audience: Members of Congress, committee staff, governors, candidates, and advoc
 - [appendix-power-vs-limits.md](drafts/appendix-power-vs-limits.md): the tally behind the introduction (generated)
 - [Ch. 3.1](drafts/standalone-prosecution-branch.md): the fourth-branch amendment (concept draft; 5-year terms, two at most, Congress funds it; 2 [DECIDE]s open)
 - [the mission-accountability paper](drafts/standalone-mission-accountability.md): agency scorecards (concept draft; 6 [DESIGN]s, 1 [DECIDE] open)
-- [Ch. 2.1](drafts/standalone-power-of-the-purse.md): brief for appropriators (first draft)
+- [Ch. 2.1](drafts/standalone-power-of-the-purse.md): brief for appropriators (reviewed Dec. 30, 2026)
 
 ## Open work (gap review, Dec. 24, 2026; decisions in)
 

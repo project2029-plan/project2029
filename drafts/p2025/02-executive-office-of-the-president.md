@@ -88,7 +88,12 @@ directly at stake.**
 - **The public ledger taken down.** OMB took down the public apportionment website Congress required by
   law. In July 2025 a federal judge ruled that it broke the 2022 and 2023 appropriations laws and
   ordered it restored, and it came back in August
-  ([Bloomberg Law](https://news.bloomberglaw.com/litigation/omb-must-comply-with-order-to-publicly-disclose-agency-spending)).
+  ([Roll Call](https://rollcall.com/2025/08/19/white-house-restores-spending-database-it-sought-to-keep-secret/)),
+  but without some of the footnotes OMB uses to hold money back. In Jan. 2026 the court ordered OMB
+  to post those too, along with the spend plans its apportionments rely on
+  ([LeadingAge](https://leadingage.org/court-reiterates-omb-apportionment-disclosures-requirement/);
+  [Bloomberg Law](https://news.bloomberglaw.com/litigation/omb-must-comply-with-order-to-publicly-disclose-agency-spending)).
+  The site is up today at [apportionment-public.max.gov](https://apportionment-public.max.gov/).
 
 ### Shutdowns used as a weapon
 

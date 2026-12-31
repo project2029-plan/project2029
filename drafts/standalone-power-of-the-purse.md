@@ -1,12 +1,12 @@
 # Chapter 2.1 — The Power of the Purse: Taking Back Article I
 
-*A Project 2029 brief for Members of Congress and appropriations staff, of both parties. It stands on
-its own as a handout and goes with [Ch. 2](02-executive-office-of-the-president.md), the budget
+*A Project 2029 brief for Members of Congress and appropriations staff, of both parties. It stands
+on its own as a handout and goes with [Ch. 2](02-executive-office-of-the-president.md), the budget
 office.*
 
-> **Status: FIRST DRAFT. Sourced (review pass, Dec. 30, 2026):** every claim carries a source.
-> Tone is deliberately institutional rather than partisan. The audience includes Republican
-> appropriators.
+> **Status: REVIEWED (Dec. 30, 2026).** The author has read it and stands by it. Every claim carries
+> a source, and every link was checked. Tone is deliberately institutional rather than partisan. The
+> audience includes Republican appropriators.
 
 ---
 
@@ -23,14 +23,18 @@ longer controls the budget, no matter which party holds the White House.**
 
 The Framers gave the purse to the branch closest to the people. James Madison called it "the most
 complete and effectual weapon with which any constitution can arm the immediate representatives of
-the people" ([Federalist No. 58](https://avalon.law.yale.edu/18th_century/fed58.asp)). An appropriation is a law. The President's duty to "take Care
-that the Laws be faithfully executed" applies to spending laws like any other.
+the people" ([Federalist No. 58](https://avalon.law.yale.edu/18th_century/fed58.asp)). An
+appropriation is a law. The President's duty to "take Care that the Laws be faithfully executed"
+applies to spending laws like any other.
 
 ## We have been here before
 
 In the early 1970s, President Richard Nixon impounded billions of dollars that Congress had
 appropriated for programs he opposed, including clean-water money he had vetoed and Congress had
-passed over his veto ([Ch. 2](02-executive-office-of-the-president.md)). Congress answered on a
+passed over his veto
+([American Presidency Project](https://www.presidency.ucsb.edu/documents/veto-the-federal-water-pollution-control-act-amendments-1972);
+[U.S. Senate](https://www.senate.gov/legislative/vetoes/NixonR.htm);
+[Ch. 2](02-executive-office-of-the-president.md)). Congress answered on a
 bipartisan basis with the **Impoundment Control Act of 1974**
 ([88 Stat. 297](https://www.govinfo.gov/link/statute/88/297)). Under the Act, a President who wants
 to cancel funding must ask Congress, and if Congress doesn't approve within 45 days, the money must
@@ -46,7 +50,9 @@ cancellations, and Congress approved 461 of them
 ## What changed in 2025
 
 - **Funds withheld across agencies:** grants, infrastructure, research, disaster, and health
-  dollars that Congress had appropriated and the President had signed into law.
+  dollars that Congress had appropriated and the President had signed into law
+  ([Government Executive](https://www.govexec.com/oversight/2025/08/trump-illegally-froze-1800-nih-medical-research-grants-congress-watchdog-says/407296/);
+  the GAO findings below).
 - **GAO findings:** the Government Accountability Office, Congress's own watchdog, has found the
   Impoundment Control Act violated 12 times since Jan. 2025, including money for Head Start,
   electric-vehicle chargers, and FEMA grants
@@ -60,9 +66,15 @@ cancellations, and Congress approved 461 of them
   ([*Department of State v. AIDS Vaccine Advocacy Coalition*](https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf)).
   In Sept. 2026 OMB did it again, and when GAO ruled it unlawful, OMB said GAO was wrong
   ([GAO B-338788](https://www.gao.gov/products/b-338788)).
-- **Apportionments hidden:** OMB took down the public apportionment website that Congress had
-  required by law, until a federal court ordered it restored
-  ([Bloomberg Law](https://news.bloomberglaw.com/litigation/omb-must-comply-with-order-to-publicly-disclose-agency-spending)).
+- **Apportionments hidden:** in March 2025 OMB took down the public apportionment website that
+  Congress had required by law. A federal court ordered it restored, and it came back in Aug. 2025
+  ([Roll Call](https://rollcall.com/2025/08/19/white-house-restores-spending-database-it-sought-to-keep-secret/)),
+  but without some of the footnotes OMB uses to hold money back, until the court ordered those
+  posted too in Jan. 2026
+  ([LeadingAge](https://leadingage.org/court-reiterates-omb-apportionment-disclosures-requirement/);
+  [Bloomberg Law](https://news.bloomberglaw.com/litigation/omb-must-comply-with-order-to-publicly-disclose-agency-spending)).
+  It's up today: anyone can see what OMB has released to each agency at
+  [apportionment-public.max.gov](https://apportionment-public.max.gov/).
 - **The shutdown as a weapon:** during the record shutdown of Oct. 1 – Nov. 12, 2025, OMB announced
   layoffs and cancelled or froze projects. The cancellations were concentrated in particular
   states: $7.56 billion in clean-energy awards, all in states that voted for the other party's

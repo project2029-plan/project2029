@@ -163,8 +163,9 @@ grid doesn't stop at a state line, and neither does your bill.
 
 1. **Release every appropriated dollar** still withheld. Career officials sign apportionments again;
    political appointees can be informed, but any hold needs a written legal basis.
-2. **The money in public.** Restore the public apportionment website in full, back to Jan. 2025, so
-   anyone can see whether the money Congress voted is moving.
+2. **The money in public.** Keep the public apportionment website complete, every footnote and spend
+   plan, back to Jan. 2025, so anyone can see whether the money Congress voted is moving
+   ([apportionment-public.max.gov](https://apportionment-public.max.gov/)).
 3. **No ideological strings.** Revoke the 10-for-1 rule and the anti-DEI contractor certification, and
    restore the 1965 order barring discrimination by federal contractors
    ([EO 11246](https://www.archives.gov/federal-register/codification/executive-order/11246.html)),
