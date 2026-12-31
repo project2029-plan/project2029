@@ -38,6 +38,7 @@ hooks:
   - hooks/contents.py
   - hooks/suggest_links.py
   - hooks/home_page.py
+  - hooks/external_links.py
 
 # Hypothesis: readers highlight any passage and comment in the margin.
 # Visit counter (goatcounter.com, free, no cookies): put the site code here, e.g. project2029.
@@ -61,6 +62,7 @@ nav:
   - Status tracker: tracker.md
   - Themes: themes.md
 
-# Project 2025 analyses are extras: linked from each chapter and the home page, not in the menu.
+# Project 2025 analyses and decisions files are extras: linked from each chapter, not in the menu.
 not_in_nav: |
   drafts/p2025/
+  drafts/decisions/
