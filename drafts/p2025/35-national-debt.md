@@ -1,7 +1,7 @@
 # Chapter 35 — Project 2025 analysis: The National Debt
 
 *Reference for Chapter 35. What Project 2025 said about the national debt, and what happened in
-2025–26. The plan is in `drafts/35-national-debt.md`.*
+2025–26. Our plan is in [the chapter](../35-national-debt.md).*
 
 ---
 
@@ -23,14 +23,14 @@
   and never adds them up.
 - **The debt limit,** and the standoffs over it.
 - **Interest,** now the fastest-growing bill the government pays.
-- **Social Security's trust fund,** which runs short in the next President's term (§2; Ch. 32).
+- **Social Security's trust fund,** which runs short in the next President's term (§2; [Ch. 32](../32-social-security.md)).
 - **Who holds the debt,** and what keeps them buying it: trust.
 
 ### Where we agree
 
 - **The situation is serious** (p. 46), and the President's budget should set a goal for it.
 - **Health care costs drive the long-term debt** (p. 283). We cut the cost of care, not the care.
-- **A statement every family can read** (p. 702; Ch. 22, item 24).
+- **A statement every family can read** (p. 702; [Ch. 22](../22-treasury.md), item 24).
 - **Stop improper payments** (THEMES.md #4): money paid to the wrong person, or in the wrong amount.
 
 ---
@@ -45,7 +45,7 @@
   about $4.1 trillion with interest, and raised the borrowing limit by $5 trillion
   ([CRFB](https://www.crfb.org/press-releases/final-obbba-score-confirms-long-road-fiscal-recovery);
   [CRS](https://www.everycrsreport.com/files/2026-09-21_IF10292_c2e7be2cbda8c7c7acfafd40d64a2f6fc9b45aa8.html);
-  Ch. 22).
+  [Ch. 22](../22-treasury.md)).
 - **The credit rating cut.** In May 2025 the last of the three major rating agencies took away the
   country's top credit rating, citing "current fiscal proposals" and more than a decade of rising debt
   ([CBS News](https://www.cbsnews.com/news/us-credit-rating-downgraded-by-moodys-loses-aaa-status)).
@@ -71,7 +71,7 @@
   unlawful, leaving up to $175 billion to be refunded; refunds began that spring
   ([Penn Wharton](https://budgetmodel.wharton.upenn.edu/p/2026-02-20-supreme-court-tariff-ruling/);
   [Anadolu](https://aa.com.tr/en/americas/us-refunds-nearly-22b-in-tariffs-in-may-offsetting-customs-revenue/3963233);
-  Ch. 26). Revenue built on an unlawful tax was never a plan.
+  [Ch. 26](../26-trade.md)). Revenue built on an unlawful tax was never a plan.
 - **Improper payments rose** to about $186 billion in fiscal 2025, $24 billion more than the year
   before ([GAO](https://www.gao.gov/press-release/gao-reports-improper-payments-rose-estimated-186-billion-across-federal-government-fiscal-year-2025)).
 
@@ -80,7 +80,7 @@
 - **Social Security's retirement fund runs short in late 2032,** in the next President's term. If
   Congress does nothing, benefits are cut about 22% that year. Medicare's hospital fund runs short in
   2033 ([Social Security Trustees](https://www.ssa.gov/OACT/TRSUM/index.html);
-  [Axios](https://www.axios.com/2026/06/09/social-security-trust-fund-medicare); Ch. 32).
+  [Axios](https://www.axios.com/2026/06/09/social-security-trust-fund-medicare); [Ch. 32](../32-social-security.md)).
 - **The borrowing limit is nearly reached again.** The $41.1 trillion limit set in 2025 had less than
   $500 billion of room left in December 2026, and forecasters expect another standoff
   ([Fortune](https://fortune.com/2026/11/09/us-debt-limit-outlook-xdate-deadline-default-congress-summer-recess/)).

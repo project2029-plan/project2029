@@ -2,8 +2,9 @@
 
 *Project 2029 adds this chapter. Mandate for Leadership 2025 has no chapter on the Postal Service. It
 mentions the mail only to prosecute people who mail abortion pills and to question ballots that come
-by mail. The analysis of what Project 2025 said and what happened in 2025–26 is in the companion file,
-`drafts/p2025/33-postal-service.md`.*
+by mail. The analysis of what Project 2025 said and what happened in 2025–26 is in
+[the companion file](p2025/33-postal-service.md). How we got here, and what's still open, is in
+[the decisions file](decisions/33-postal-service.md).*
 
 > **Status: FIRST DRAFT, DECISIONS APPLIED (Dec. 27, 2026). Sourced:** every claim carries a source.
 > Legal questions are marked as such. Toplines are left to Congress. Written in the STYLE.md §10
@@ -84,7 +85,7 @@ American, not a business that should cut the customers who don't pay.
    ([Route Fifty](https://www.route-fifty.com/digital-government/2026/04/trump-signs-executive-order-setting-rules-mail-voting-and-eligibility-lists/412548/);
    [NPR](https://www.npr.org/2026/06/25/nx-s1-5869755/judge-blocks-postal-service-proposal-to-restrict-mail-%E2%80%A6)).
    The Postal Service delivers every ballot a state sends; voting rules belong to the states and
-   Congress (Ch. 29).
+   Congress ([Ch. 29](29-fec.md)).
 2. **No service cuts by management decision.** Fewer delivery days, door delivery swapped for cluster
    boxes, closed post offices and outsourced counters are all on the table in the inspector general's
    2026 list of options ([USPS OIG](https://www.uspsoig.gov/sites/default/files/reports/2026-07/risc-wp-26-002.pdf)).
@@ -92,7 +93,7 @@ American, not a business that should cut the customers who don't pay.
 
 ### B. Repair the damage already done
 
-3. **Packages from abroad flow again.** Tariffs come off on day one (Ch. 26). The Postal Service and
+3. **Packages from abroad flow again.** Tariffs come off on day one ([Ch. 26](26-trade.md)). The Postal Service and
    Customs give foreign postal services a simple way to collect any duties still owed, so a family's
    package from overseas arrives the way it did before 2025
    ([CBS News](https://www.cbsnews.com/amp/news/postal-traffic-us-fell-trump-administration-stopped-exemption-low-value-parcels)).
@@ -163,7 +164,7 @@ caller ID every day.
    then on, phone companies stop handing out numbers; new numbers come from the post office. Calls
    from your number are verified as yours, and your number is one more way into your box (item 7) if
    you turn it on. Verified caller ID on every network, and carriers that pay for the scams they let
-   through, are in Ch. 28, item 18.
+   through, are in [Ch. 28](28-fcc.md), item 18.
    - **Legal questions to plan for.** Federal law gives the FCC exclusive control of U.S. phone
      numbers and has it pick an outside administrator to hand them out
      ([47 U.S.C. § 251(e)](https://www.law.cornell.edu/uscode/text/47/251)). Congress changes that law
@@ -204,9 +205,9 @@ warrant rule to cell phone location records, one case at a time
 
 12. **Sealed like a letter, in law.** Everything in your digital mailbox and every record of your
     calls through the post is protected the way a sealed letter is: opened only with a warrant, for
-    anyone. The Postal Service can't read it, sell it, scan it for ads or use it to train AI (Ch. 34).
+    anyone. The Postal Service can't read it, sell it, scan it for ads or use it to train AI ([Ch. 34](34-artificial-intelligence.md)).
     Mail is encrypted so that only you can read it. Misuse is a crime, whoever orders it, and an
-    independent inspector audits it every year. Ch. 30's privacy law covers everyone else.
+    independent inspector audits it every year. [Ch. 30](30-ftc.md)'s privacy law covers everyone else.
 
 ### D. Guard rails (legislation)
 
@@ -215,11 +216,11 @@ warrant rule to cell phone location records, one case at a time
 | **Universal service funded** | Congress pays the cost of reaching every address; no cuts to six-day or door delivery, no post office closings | [Postal Service Reform Act of 2022](https://bidenwhitehouse.archives.gov/briefing-room/legislation/2022/04/06/bill-signed-h-r-3076/) (six-day delivery in law) |
 | **Hands off the Postal Service** | Stays independent; governors removed only for cause; no sale, no merger into a department | Current law ([NPR](https://npr.org/2025/03/07/nx-s1-5310639/us-postal-service-trump-louis-dejoy)) |
 | **One box for life** | Free lifelong mailbox reached by street address, phone number or names you pick; you choose how you're found; official mail with the weight of certified mail; paper on request | [Denmark's Digital Post](https://lifeindenmark.borger.dk/apps-and-digital-services/digital-post) |
-| **Number for life** | Your number attached to you through the post office, on any carrier; new numbers issued by the post office, not phone companies | [47 U.S.C. § 251(e)](https://www.law.cornell.edu/uscode/text/47/251) (amended); Ch. 28, item 18 |
+| **Number for life** | Your number attached to you through the post office, on any carrier; new numbers issued by the post office, not phone companies | [47 U.S.C. § 251(e)](https://www.law.cornell.edu/uscode/text/47/251) (amended); [Ch. 28](28-fcc.md), item 18 |
 | **Sealed like a letter** | A warrant for any digital mail or call record; no ads, sales or AI training; encryption | [Ex parte Jackson](https://supreme.justia.com/cases/federal/us/96/727/case.html) |
 | **Real senders only** | Verified senders; only unrequested advertising pays a digital stamp; you can match it to turn the junk away | Do Not Call ([FTC](https://www.donotcall.gov/)) |
 | **Move once** | One change of address updates federal agencies and joining states | Item 11 |
-| **Every ballot delivered** | The Postal Service delivers every ballot a state sends | Ch. 29 |
+| **Every ballot delivered** | The Postal Service delivers every ballot a state sends | [Ch. 29](29-fec.md) |
 
 ### E. Move forward: everyone connected
 
@@ -287,33 +288,3 @@ review published before and after. Congress reviews the results before it expand
 Sources: [USPS Annual Report FY2026](https://about.usps.com/what/financials/annual-reports/fy2026.pdf);
 [USPS](https://about.usps.com/what/performance/service-performance/fy2026-q1-single-piece-first-class-mail-quarterly-performance.html);
 [PIRG](https://pirg.org/edfund/resources/ringing-in-our-fears-2025-robocalls-hit-6-year-high/).
-
----
-
-## Decisions (Dec. 27, 2026)
-
-- **One box, many ways in.** Everything goes to a single box. Your street address, your phone number
-  and the names you pick all arrive there (item 7).
-- **You choose how you're found:** by street address, by phone number, and how many names on top of
-  those (item 7).
-- **Digital by default is the end goal, not the start** (item 8, principle 6).
-- **The number:** give your number to the post office, which attaches it to you and your address and
-  connects it to your phone. Phone companies stop issuing numbers; new ones come from the post office
-  (item 9).
-- **Postal banking is cut.**
-- **Only junk pays,** and you can match the price to turn it away (item 10).
-- **An idea, not a blueprint.** The detailed design is work for the people who build it (item 7, E3).
-
-## Still open
-
-- **What the Postal Service is for.** The draft uses your words: everyone's connection to everything
-  else.
-- **#14.** A person at the counter helps (principle 8, E2); a change of address reaches every agency
-  (item 11).
-- **Kitchen-table test.** Every item touches the mailbox, the phone, a package or a ballot.
-- **"Match the pay."** Meant as written: you match what the junk sender paid and skip the hassle of
-  the letter. The free national "do not mail" list was dropped in its place. The idea of setting your
-  own price for junk to reach you is in item 10 as a thought experiment, to revisit (author,
-  Dec. 29, 2026).
-- **Overlap.** Ch. 28 covers verified caller ID; Ch. 29 covers ballots; Ch. 30 covers privacy for
-  everyone else; Ch. 26 covers tariffs. Is that split right?

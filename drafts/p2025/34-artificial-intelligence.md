@@ -1,7 +1,7 @@
 # Chapter 34 — Project 2025 analysis: Artificial Intelligence
 
 *Reference for Chapter 34. What Project 2025 said about artificial intelligence, and what happened in
-2025–26. The plan is in `drafts/34-artificial-intelligence.md`.*
+2025–26. Our plan is in [the chapter](../34-artificial-intelligence.md).*
 
 ---
 
@@ -34,7 +34,7 @@ shouldn't get.
 ### Where we agree
 
 - **Don't feed China's AI** (pp. 852–853). We agree, and §2 shows this Administration did the opposite
-  (Ch. 34, item 18).
+  ([Ch. 34](../34-artificial-intelligence.md), item 18).
 - **Lead the world in AI** (p. 685), by building it here.
 - **No degree screens by algorithm** (p. 596). A machine shouldn't throw out a qualified worker's
   application.

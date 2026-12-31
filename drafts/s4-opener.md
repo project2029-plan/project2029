@@ -52,7 +52,7 @@ The policies of the past two years try to combine two of those ideas: trickle-do
 The 2025 tax law cuts the income of the poorest tenth of households by about 3.1% and gives the richest
 tenth about $13,600 a year, by the Congressional Budget Office's estimate
 ([Thomson Reuters](https://tax.thomsonreuters.com/news/cbo-analyzes-distributional-effects-of-budget-act/)),
-and tariffs went up on nearly every country (Ch. 26). Together they're really juicing the stock market,
+and tariffs went up on nearly every country ([Ch. 26](26-trade.md)). Together they're really juicing the stock market,
 which set record after record
 ([Bloomberg](https://www.bloomberg.com/news/articles/2026-01-05/stock-market-today-dow-s-p-live-updates)).
 
@@ -82,9 +82,9 @@ These chapters are how.
 
 | Chapter | The principle | The finish line |
 |---|---|---|
-| 21. Commerce | Public services stay public, everyone counts, and people are free to build for themselves | Everyone warned in time, every person counted, every home connected, what we need made here |
-| 22. Treasury | The tax code points the country toward building, not hoarding; everyone pays their share; simple lives, simple taxes | One America, not two |
-| 23. Export–Import Bank | Soft power abroad that makes opportunities at home | A bank that wins back our friends, beats China's offer, and never serves the connected |
-| 24. Federal Reserve | Let experts make expert decisions; Congress sets the goals, and no President can lean on it | Steady prices and plenty of jobs |
-| 25. Small Business Administration | Every town builds its own economy | At least half of every town's businesses owned by people who live there |
-| 26. Trade | Trade is soft power; no tariff or ban without a vote of Congress | Made in America competes and wins; no family pays for a trade war |
+| [21. Commerce](21-commerce.md) | Public services stay public, everyone counts, and people are free to build for themselves | Everyone warned in time, every person counted, every home connected, what we need made here |
+| [22. Treasury](22-treasury.md) | The tax code points the country toward building, not hoarding; everyone pays their share; simple lives, simple taxes | One America, not two |
+| [23. Export–Import Bank](23-export-import-bank.md) | Soft power abroad that makes opportunities at home | A bank that wins back our friends, beats China's offer, and never serves the connected |
+| [24. Federal Reserve](24-federal-reserve.md) | Let experts make expert decisions; Congress sets the goals, and no President can lean on it | Steady prices and plenty of jobs |
+| [25. Small Business Administration](25-small-business-administration.md) | Every town builds its own economy | At least half of every town's businesses owned by people who live there |
+| [26. Trade](26-trade.md) | Trade is soft power; no tariff or ban without a vote of Congress | Made in America competes and wins; no family pays for a trade war |

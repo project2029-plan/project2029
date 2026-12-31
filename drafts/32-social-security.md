@@ -2,8 +2,9 @@
 
 *Project 2029 adds this chapter. Mandate for Leadership 2025 has no chapter on Social Security and no
 plan for it, though the retirement fund runs short in the next President's term. The analysis of what
-Project 2025 said and what happened in 2025–26 is in the companion file,
-`drafts/p2025/32-social-security.md`.*
+Project 2025 said and what happened in 2025–26 is in
+[the companion file](p2025/32-social-security.md). How we got here, and what's still open, is in
+[the decisions file](decisions/32-social-security.md).*
 
 > **Status: FIRST DRAFT (Dec. 2026). Sourced:** every claim carries a source. Legal questions are
 > marked as such. Toplines are left to Congress. The first chapter written in the new layout
@@ -39,7 +40,7 @@ system, 90% of the country's earnings were taxed; today it's about 82%
 Productivity keeps climbing while a typical worker's pay hasn't kept up
 ([EPI](https://www.epi.org/productivity-pay-gap/)). As machines and AI do more of the work, more of
 the country's income will come from owning things rather than from wages, and a system that taxes
-only wages will fall further behind (Ch. 34).
+only wages will fall further behind ([Ch. 34](34-artificial-intelligence.md)).
 
 **The easy answers are the wrong ones.** People who want Social Security to go away will tell you to
 raise the retirement age. That's a benefit cut by another name, and it falls hardest on the workers
@@ -123,7 +124,7 @@ every check in full, forever. Raise the checks that are too small to live on. An
    and that money goes to Social Security. The Chief Actuary estimates the trust funds lose about
    $168.6 billion over ten years, and the retirement fund runs short a quarter sooner
    ([SSA Chief Actuary](https://www.ssa.gov/OACT/solvency/RWyden_20250805.pdf)). Congress replaces
-   every dollar from general revenue, and pays for it as Ch. 22, item 25 requires.
+   every dollar from general revenue, and pays for it as [Ch. 22](22-treasury.md), item 25 requires.
 
 ### C. Repair the holes (structural fixes)
 
@@ -155,7 +156,7 @@ is done in the first week of January.
 
 **Hole 2: Machines don't pay in.** Social Security is funded almost entirely by a tax on wages. When a
 company replaces workers with software, the payroll tax on those wages disappears, and the profits
-show up as investment income that pays nothing into Social Security (Ch. 34).
+show up as investment income that pays nothing into Social Security ([Ch. 34](34-artificial-intelligence.md)).
 
 6. **Investment income pays in too, from the first dollar.** Interest, dividends, capital gains,
    rents and business profits pay the same 12.4% that wages do, dedicated to the trust funds. A
@@ -165,7 +166,7 @@ show up as investment income that pays nothing into Social Security (Ch. 34).
    [HousingWire](https://www.housingwire.com/articles/social-security-2100-act-seeks-higher-benefits-long-term-program-solvency/)).
    As the economy's income shifts from work to ownership, Social Security shifts with it.
    - **Questions to settle in the bill.** How it treats retirement accounts, the sale of a family's
-     home, and profits already paid out as wages, so that no dollar pays twice (Ch. 22).
+     home, and profits already paid out as wages, so that no dollar pays twice ([Ch. 22](22-treasury.md)).
 
 **Hole 3: The check isn't enough to live on.** After a lifetime of low-wage work, a retiree can still
 fall below the poverty line, and about 15% of older Americans do once medical costs are counted
@@ -289,7 +290,7 @@ Sources: [SSA History (1983)](https://www.ssa.gov/history/1983amend.html);
 
 **E1. Close the gap before 2032, not at the cliff.** Items 5–9 are passed as one bill in the first
 two years of the term, and the Chief Actuary scores it whole for 75 years. If a gap remains, Congress
-closes it from the top or from general revenue (Ch. 22), never by raising the retirement age or
+closes it from the top or from general revenue ([Ch. 22](22-treasury.md)), never by raising the retirement age or
 cutting checks.
 
 **E2. A promise you can read.** Every worker gets a yearly statement, on paper or online, showing what
@@ -299,7 +300,7 @@ full. Young workers should see the finish line from the day they start.
 **E3. A floor at every age.** Alaska's dividend shows a universal payment can give people security
 without pulling them out of work (above). Congress asks the Congressional Budget Office and the
 Social Security actuaries for a study of a universal floor for working-age Americans, funded by the
-tax on the work machines do (Ch. 34, item 19), never from Social Security's trust funds.
+tax on the work machines do ([Ch. 34](34-artificial-intelligence.md), item 19), never from Social Security's trust funds.
 
 **E4. The measure.** The Social Security Scorecard, published every year:
 
@@ -318,24 +319,3 @@ Sources: [SSA Trustees](https://www.ssa.gov/OACT/TRSUM/index.html);
 [KFF](https://www.kff.org/medicare/how-many-older-adults-live-in-poverty/);
 [CBPP](https://www.cbpp.org/media/at-ssa-unprecedented-staffing-loss-and-record-low-hiring);
 [Pew Research Center](https://www.pewresearch.org/social-trends/2019/03/21/retirement-social-security-and-long-term-care/).
-
----
-
-## Decisions (Dec. 27, 2026)
-
-- **The Alaska passage** is in the author's own voice.
-- **No extra benefit above the cap.** Earnings above today's cap pay the tax and earn nothing more
-  (item 5).
-- **Investment income pays from the first dollar,** like wages (item 6).
-- **The full retirement age comes back to 65** (principle 4, item 9).
-- **A floor at every age is a study** (E3), funded from the gains of automation, never from Social
-  Security's trust funds; Alaska's fund is invested, and the project has a rule against government
-  stakes in companies.
-- **SSI's savings test ends** (item 11).
-
-## Still open
-
-- **#14.** A person answers (principle 8), and the agency pays what it owes unasked (item 12).
-- **Kitchen-table test.** Every item touches a check, a phone call, or a family's records.
-- **Overlap.** Ch. 35 (the debt) points here for Social Security; Ch. 18 covers private pensions;
-  Ch. 34 covers automation. Is that split right?

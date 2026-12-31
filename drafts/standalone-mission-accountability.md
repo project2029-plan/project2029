@@ -109,7 +109,7 @@ officials at will, it's the most durable home. *(Decided, Dec. 2026.)*
 - **Earn-back path.** An employee who falls short gets a structured development assignment:
   retraining, mentoring, and a defined period to show improvement. Success restores full standing
   and choice of assignments. Those who still fall short are separated through **one fast,
-  fair appeals process** (see Ch. 3, item 10).
+  fair appeals process** (see [Ch. 3](03-central-personnel-agencies.md), item 10).
 - **Turnover set agency by agency.** Each agency's expected turnover reflects its performance
   rather than a fixed quota. A high-performing agency should see little forced turnover, and a
   failing unit should see more. The committee of jurisdiction sets the formula, and GAO certifies
@@ -130,7 +130,7 @@ comes through the union. Each has a separate seat at the table.
   procurement officials, and anyone handling money or secrets.
 - **Lifetime career paths:** training, rotation across agencies, and advancement, so expertise
   builds over decades instead of walking out the door.
-- **Protection from politics:** no at-will firing, no loyalty tests (Ch. 3 guard rails).
+- **Protection from politics:** no at-will firing, no loyalty tests ([Ch. 3](03-central-personnel-agencies.md) guard rails).
 
 ---
 
@@ -244,7 +244,7 @@ is a rule without enforcement.
 | **Body cameras and footage access** | Body cameras for all interior immigration enforcement. Footage retained and available to the people recorded and to oversight bodies. | DHS body camera policy (strengthen and codify) **[VERIFY]** |
 | **Mission scorecard for ICE** | Includes integrity measures: wrongful detentions of U.S. citizens, deaths and medical failures in custody, sustained complaints, court findings against the agency, plus Citizen Oversight Panel review. | This paper |
 
-*(Full treatment in Ch. 5, Homeland Security.)*
+*(Full treatment in [Ch. 5](05-homeland-security.md), Homeland Security.)*
 
 ---
 

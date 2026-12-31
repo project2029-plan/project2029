@@ -3,7 +3,8 @@
 *Project 2029 adds this chapter. Mandate for Leadership 2025 has no chapter on the national debt. It
 calls the fiscal situation "untenable," blames it on health care, and promises to balance the budget
 without raising a single tax. The analysis of what Project 2025 said and what happened in 2025–26 is in
-the companion file, `drafts/p2025/35-national-debt.md`.*
+[the companion file](p2025/35-national-debt.md). How we got here, and what's still open, is in
+[the decisions file](decisions/35-national-debt.md).*
 
 > **Status: FIRST DRAFT, REWRITTEN (Dec. 27, 2026). Sourced:** every claim carries a source. Legal
 > questions are marked as such. Toplines are left to Congress. Written with the
@@ -40,7 +41,8 @@ nearly 238,000 people ([Pew](https://www.pewresearch.org/short-reads/2026/03/13/
 to the smallest share of America's workers in records going back to the 1930s
 ([CBPP](https://www.cbpp.org/research/governance/administrations-radical-personnel-cuts-bypassed-congress-and-lacked)).
 And we are still in more debt than we have ever been: more than $40 trillion, with more than $1
-trillion a year in interest, more than we spend on defense (`drafts/p2025/35-national-debt.md`, §2).
+trillion a year in interest, more than we spend on defense ([the Project 2025
+analysis](p2025/35-national-debt.md), §2).
 
 **The cost-cutting team cost more money than it returned,** to the economy and to the federal
 government.
@@ -105,7 +107,7 @@ with it.
    don't cut what brings money in.
 3. **Spend first where it pays back most.** Tax collection, less paperwork, small-business loans,
    health care, and children come first, because they return more than they cost.
-4. **Everyone pays their share** (Ch. 22). Revenue rises until the evidence says more would hurt,
+4. **Everyone pays their share** ([Ch. 22](22-treasury.md)). Revenue rises until the evidence says more would hurt,
    not until a slogan says so.
 5. **Measure it, and compare.** Every dollar shows what it costs and what it brings back, checked
    against the countries that already do it.
@@ -128,7 +130,7 @@ with it.
   ([CBS News](https://www.cbsnews.com/news/irs-audit-revenue-decline-worker-cuts/)). The rest of us
   make up the difference: about $696 billion a year goes unpaid
   ([IRS](https://www.irs.gov/statistics/irs-the-tax-gap)).
-- **Your Social Security check,** and whether it's paid in full in 2032 (Ch. 32).
+- **Your Social Security check,** and whether it's paid in full in 2032 ([Ch. 32](32-social-security.md)).
 - **Your kids,** who inherit the bill, or the country it built.
 
 ---
@@ -142,8 +144,8 @@ Every plan in this book is paid for the same way: by spending first on what brin
 | **IRS audits of high incomes** | Each $1 spent auditing the top 0.1% brings back more than $6 up front; counting the cheating it prevents, audits of the top 10% bring back more than $12 ([NBER](https://www.nber.org/digest/20238/comparative-returns-irs-audits-income-groups)) | Audit revenue and the tax gap |
 | **IRS hiring** | The 2022 funding was estimated to bring back about $204 billion for about $80 billion spent ([Yale Budget Lab](https://budgetlab.yale.edu/research/weakened-irs-has-substantial-consequences), citing CBO). Cutting it proved the point in reverse: audit revenue fell 35% ([NPR](https://www.npr.org/2026/09/02/nx-s1-5954022/irs-tax-collection-job-reductions)) | Revenue per IRS employee |
 | **Cutting paperwork** | Americans spend 10 to 11.6 billion hours a year on federal paperwork ([OMB](https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/05/2018-2021-ICB.pdf)); every hour handed back is an hour of work, for families and for federal employees | Hours returned, each year |
-| **Small-business loans** | About 3 to 3.5 jobs for every $1 million lent ([Journal of Finance](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12492)), from a program built to cover its own losses with fees ([CRS](https://www.everycrsreport.com/reports/R41146.html)) (Ch. 25) | Jobs and taxes paid by borrowers |
-| **Universal health care** | One national plan would cut health spending about 13%, about $450 billion a year ([Lancet](https://pubmed.ncbi.nlm.nih.gov/32061298/)) (Ch. 14) | Health spending as a share of the economy |
+| **Small-business loans** | About 3 to 3.5 jobs for every $1 million lent ([Journal of Finance](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12492)), from a program built to cover its own losses with fees ([CRS](https://www.everycrsreport.com/reports/R41146.html)) ([Ch. 25](25-small-business-administration.md)) | Jobs and taxes paid by borrowers |
+| **Universal health care** | One national plan would cut health spending about 13%, about $450 billion a year ([Lancet](https://pubmed.ncbi.nlm.nih.gov/32061298/)) ([Ch. 14](14-hhs.md)) | Health spending as a share of the economy |
 | **Children's health and education** | Many of these programs have paid for themselves through the taxes the children later pay ([NBER](https://www.nber.org/papers/w26144)); childhood Medicaid returned 58 cents on the dollar by age 28 alone ([Review of Economic Studies](https://academic.oup.com/restud/article/87/2/792/5538992)) | Earnings and taxes as adults |
 
 ---
@@ -160,11 +162,11 @@ Every plan in this book is paid for the same way: by spending first on what brin
 
 ### B. Repair the damage already done
 
-4. **The 2025 tax law paid for.** Its unpaid cost is paid for under the pay-as-you-go rule (Ch. 22,
+4. **The 2025 tax law paid for.** Its unpaid cost is paid for under the pay-as-you-go rule ([Ch. 22](22-treasury.md),
    item 25), starting with the tax breaks that went to the top. How is Congress's call. No ex post
    facto: changes apply going forward.
-5. **What it cut, restored.** Food aid and health coverage cut to pay for the tax law come back (Ch.
-   10; Ch. 14). They're investments that pay back, starting with children.
+5. **What it cut, restored.** Food aid and health coverage cut to pay for the tax law come back ([Ch.
+   10](10-agriculture.md); [Ch. 14](14-hhs.md)). They're investments that pay back, starting with children.
 6. **The IRS funded for the long haul.** Congress restores the IRS money taken back since 2023 and
    funds it years ahead, so it can hire and train auditors who take years to learn the job
    ([Yale Budget Lab](https://budgetlab.yale.edu/research/weakened-irs-has-substantial-consequences)).
@@ -173,9 +175,9 @@ Every plan in this book is paid for the same way: by spending first on what brin
 
 **Hole 1: Tax cuts sold as paying for themselves.** They never have. Kansas tried it in 2012 and its own
 legislature repealed it five years later (story, below). The pay-as-you-go law has been waived for
-about $17 trillion (Ch. 22, Hole 7).
+about $17 trillion ([Ch. 22](22-treasury.md), Hole 7).
 
-7. **No tax cut on credit** (Ch. 22, item 25). Every tax cut is paid for over ten years, measured
+7. **No tax cut on credit** ([Ch. 22](22-treasury.md), item 25). Every tax cut is paid for over ten years, measured
    against the law as written, with the growth it's expected to bring counted honestly. The only
    exceptions are a declared war, a recession, or a disaster (THEMES.md #19), each named in the law
    that uses it.
@@ -195,9 +197,9 @@ never what it brings back. So cutting auditors looks like a savings, when it's a
 
 **Hole 3: Taxes below the point where they help.** Americans pay less of the economy in taxes than
 the people of almost every other wealthy democracy, and the richest pay a smaller share than the
-people who work for them (Ch. 22, Holes 1–2).
+people who work for them ([Ch. 22](22-treasury.md), Holes 1–2).
 
-10. **Everyone pays their share, up to the point where it helps** (Ch. 22, items 8–15). The tax on
+10. **Everyone pays their share, up to the point where it helps** ([Ch. 22](22-treasury.md), items 8–15). The tax on
     borrowing against what you could sell, no profitable giant paying nothing, and audits where the
     money is. Revenue rises until the evidence, measured and compared with other countries, says more
     would hurt. The numbers are Congress's.
@@ -213,21 +215,21 @@ businesses and the federal employees who process them
 **Hole 5: Health care costs drive the long-term debt.** The country spent $5.3 trillion on health care
 in 2024, 18% of the economy ([CMS](https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet)).
 
-12. **Cut the cost, not the care.** One national health plan (Ch. 14) bargains for drug and hospital
+12. **Cut the cost, not the care.** One national health plan ([Ch. 14](14-hhs.md)) bargains for drug and hospital
     prices and ends the overhead of insurance middlemen and billing paperwork. A healthier country
     works more and earns more.
 
-**Hole 6: Social Security runs short in 2032** (Ch. 32).
+**Hole 6: Social Security runs short in 2032** ([Ch. 32](32-social-security.md)).
 
-13. **Social Security paid in full, for good** (Ch. 32). Every dollar of earnings pays in, and
+13. **Social Security paid in full, for good** ([Ch. 32](32-social-security.md)). Every dollar of earnings pays in, and
     investment income pays in from the first dollar. That pays for the retirement age back at 65 and
     checks people can live on, scored by Social Security's Chief Actuary.
 
 **Hole 7: Interest costs more than defense.** More than $1 trillion in fiscal 2026
-(`drafts/p2025/35-national-debt.md`, §2).
+([the Project 2025 analysis](p2025/35-national-debt.md), §2).
 
 14. **Keep our bonds the safest investment in the world.** No default threats (item 2), an independent
-    Fed (Ch. 24), and a Treasury whose career professionals manage the debt for the lowest long-run
+    Fed ([Ch. 24](24-federal-reserve.md)), and a Treasury whose career professionals manage the debt for the lowest long-run
     cost. A steady, predictable paydown, never a sudden one, so no one has a reason to dump our bonds.
     Trust is what keeps the interest low.
 
@@ -239,7 +241,7 @@ fiscal 2000 alone it paid down $223 billion of the debt the public holds ([GAO](
     year than the year before, by at least a penny. More is welcome, never at the cost of the present
     or the future, and never all at once. The President's budget shows the path to the first year of
     paydown; Congress sets the date and sticks with it. Bonds held by Social Security's trust fund
-    (Ch. 32) are savings the country owes itself, and don't count against the goal.
+    ([Ch. 32](32-social-security.md)) are savings the country owes itself, and don't count against the goal.
     - **Every year, a report.** The Congressional Budget Office reports whether the country is on that
       path, and compares the United States with other wealthy democracies on taxes, debt, health
       spending and results.
@@ -320,37 +322,3 @@ Sources: [CBO](https://www.cbo.gov/publication/62105);
 [IRS](https://www.irs.gov/statistics/irs-the-tax-gap);
 [NPR](https://www.npr.org/2026/09/02/nx-s1-5954022/irs-tax-collection-job-reductions);
 [OMB](https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/05/2018-2021-ICB.pdf).
-
----
-
-## Decisions (Dec. 27, 2026)
-
-- **What the chapter is for:** answering "how are you going to pay for it?" The debt is a problem for
-  every generation, and we caused it: tax cuts without spending cuts, then cuts to the spending that
-  brought in revenue. Starving the beast failed; the beast is starved, and the debt is the biggest
-  ever.
-- **The answer:** increase revenue and increase spending on what pays back, until we reach the point
-  on the Laffer curve where more of either would hurt. We're not there.
-- **How:** IRS spending and hiring, cutting paperwork, SBA loans, universal health care. Not all
-  instant; measured, and compared with other countries.
-- **The debt limit stays** (Dec. 27): a reminder, every time we get close, that we're doing something
-  wrong. Never used to threaten a default.
-- **The goal: less debt every year, by at least a penny of principal** (Dec. 27). Pay the interest,
-  then the principal, like a mortgage. Not inflation, austerity, or selling the Grand Canyon. No bond
-  selloff: our debt stays a safe, stable investment. Don't sacrifice the now or the future, and
-  don't try to do it in a year. We ran a surplus 26 years ago; we can again.
-- **Which debt counts** (Dec. 27): the debt the public holds. Bonds in Social Security's trust fund
-  are savings the country owes itself, so a stronger trust fund never counts as more debt (item 15).
-- **Hard times come first** (Dec. 27): a recession, war or disaster gets the full response, and
-  paydown picks up after. We never sacrifice our people or our future; we're planning on being here
-  for a long time (principle 7).
-- **Dropped from the first draft:** the improper-payments item (small next to the rest), and the 1790
-  story, replaced by Kansas.
-
-## Still open
-
-- **#14.** A taxpayer who calls the IRS reaches a person (principle 8, item 3).
-- **Kitchen-table test.** Every item touches a family's loans, taxes, tax return, health care, Social
-  Security check or kids.
-- **Overlap with Ch. 22.** Ch. 22 carries pay-as-you-go (item 25) and the tax items this chapter
-  cites. This chapter refers to them rather than repeating them.

@@ -1,7 +1,7 @@
-# A Fourth Branch: Independent Federal Prosecution
+# Chapter 3.1 — A Fourth Branch: Independent Federal Prosecution
 
-*Project 2029 standalone proposal, constitutional amendment. Applies to Ch. 1 (White House),
-Ch. 4 (Defense: unlawful-orders prosecutions), Ch. 17 (Justice), and every chapter where someone
+*Project 2029 standalone proposal, constitutional amendment. Applies to [Ch. 1](01-white-house-office.md) (White House),
+[Ch. 4](04-defense.md) (Defense: unlawful-orders prosecutions), [Ch. 17](17-justice.md) (Justice), and every chapter where someone
 must answer for breaking the law.*
 
 > **Status: CONCEPT DRAFT.** This is the outline of an amendment, not final text. Items marked
@@ -21,7 +21,7 @@ That arrangement is broken, and it can't be repaired by promising to behave bett
 
 - **The custom is gone.** It was set aside openly. Prosecutors who refused to bring cases were
   removed. Cases were opened against a President's critics and dropped against his allies.
-  **[VERIFY: specific 2025–26 instances, to be documented in Ch. 17]**
+  **[VERIFY: specific 2025–26 instances, to be documented in [Ch. 17](17-justice.md)]**
 - **The trust is gone.** Once half the country believes the Justice Department is a political
   weapon, every prosecution it brings is doubted by somebody. That happens whichever party holds
   the White House, and whether or not the belief is true in a given case.
@@ -115,8 +115,8 @@ rule only decides what the public learns in return.
 
 1. **The statement.** Within 60 days of a pardon, and before it takes effect, the recipient
    files a sworn statement with the pardon. It describes each offense covered, what the recipient
-   did, and every person who directed, joined, or knew of it. It is published in full. *(Decided, Dec. 2026:
-   60 days.)*
+   did, and every person who directed, joined, or knew of it. It is published in full. *(Decided,
+   Dec. 2026: 60 days.)*
 2. **The pardon covers only what's disclosed.** A blanket pardon ("any offenses from 2025 to
    2029") protects only the crimes actually described in the statement. Anything left out was
    never pardoned. This ends the open-ended, preemptive pardon without forbidding it.
@@ -164,21 +164,21 @@ Even without the amendment, much of this is already available:
 
 ## 6. Design questions to work through
 
-1. **What moves to the new branch?** *Decided (Ch. 17):* everything that investigates or enforces
+1. **What moves to the new branch?** *Decided ([Ch. 17](17-justice.md)):* everything that investigates or enforces
    the law, because investigating is part of the core job. That means the 93 U.S. Attorneys and the
-   criminal divisions; the FBI, with its intelligence work inside the country (Ch. 7); the DEA and ATF;
+   criminal divisions; the FBI, with its intelligence work inside the country ([Ch. 7](07-intelligence-community.md)); the DEA and ATF;
    and the Marshals' fugitive and witness-protection work.
    *Stays with the President:* the Solicitor General and the lawyers who defend the government, and
-   the prisons, with a rehabilitation mission (Ch. 17, Hole 11). Immigration judges become an
-   independent court (Ch. 17, Hole 8).
-2. **Civil enforcement.** *Decided (Ch. 17):* civil enforcement of the law (civil rights, antitrust,
+   the prisons, with a rehabilitation mission ([Ch. 17](17-justice.md), Hole 11). Immigration judges become an
+   independent court ([Ch. 17](17-justice.md), Hole 8).
+2. **Civil enforcement.** *Decided ([Ch. 17](17-justice.md)):* civil enforcement of the law (civil rights, antitrust,
    environmental, fraud) moves too. The branch makes sure the law is followed, by whoever breaks it.
 3. **Military justice.** *Decided (Dec. 2026):* military justice stays with the military and doesn't
    cross the boundary. The President stays commander in chief. Service members are tried by
    court-martial, by independent military prosecutors outside the chain of command (the Offices of
    Special Trial Counsel). Civilian officials, who aren't under the military code, answer to the
    prosecution branch. When a chain of orders reaches a civilian, the military prosecutors hand over
-   what they've found (Ch. 4, item 12).
+   what they've found ([Ch. 4](04-defense.md), item 12).
 4. **A nonpartisan office.** *Decided (Dec. 2026):* a nonpartisan ballot, and qualifications to run
    (years as a prosecutor or judge). State experience shows elected AGs often become partisan
    figures. We as a nation need to prevent this office from becoming partisan: it's a crew of
@@ -194,7 +194,7 @@ Even without the amendment, much of this is already available:
    depend on classified information that the executive controls. The amendment needs a duty for
    the executive to share it with the branch.
 7. **The transition.** Until the amendment is ratified, a statute does as much as a statute
-   can: the Justice Department Independence Act (Ch. 1, item 13), contact logs, and
+   can: the Justice Department Independence Act ([Ch. 1](01-white-house-office.md), item 13), contact logs, and
    for-cause protection for prosecutors. Then the amendment's first AG election is set for the
    first year after ratification that doesn't fall in a presidential election year, and every five
    years after that.

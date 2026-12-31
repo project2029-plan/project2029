@@ -2,7 +2,9 @@
 
 *Responds to: Mandate for Leadership 2025, Chapter 22, "Department of the Treasury," by William L.
 Walton, a leader of the 2016 presidential transition's economic team; Stephen Moore, a Heritage
-Foundation economist; and David R. Burton, a Heritage senior fellow, pp. 691–716.*
+Foundation economist; and David R. Burton, a Heritage senior fellow, pp. 691–716. The analysis of
+what Project 2025 proposed and what happened in 2025–26 is in [the companion
+file](p2025/22-treasury.md). How we got here is in [the decisions file](decisions/22-treasury.md).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced:** every claim carries a
 > source; the Dec. 2026 pass cleared the [VERIFY] tags. Legal questions are marked as such. Agency
@@ -10,211 +12,11 @@ Foundation economist; and David R. Burton, a Heritage senior fellow, pp. 691–7
 
 ---
 
-## 1. What Project 2025 proposed
+## What is the Treasury for?
 
-Project 2025 wants a Treasury focused on growth, lower taxes, and less regulation. It would cut tax
-rates, especially on corporations and investment, hold the IRS budget flat, repeal the law requiring
-companies to report their real owners, and pull out of the IMF, the World Bank, and the OECD.
-
-### Taxes
-
-| # | Recommendation | Page |
-|---|---|---|
-| 22.1 | **Two income tax rates, 15% and 30%,** with most deductions and credits gone. | 696 |
-| 22.2 | **Corporate rate cut to 18%;** capital gains and dividends at 15%; immediate expensing; capital gains indexed for inflation. | 696 |
-| 22.3 | **Repeal the Inflation Reduction Act's taxes** (corporate minimum tax, stock buyback tax, drug company excise taxes) **and its clean energy credits.** | 696 |
-| 22.4 | **Universal Savings Accounts,** up to $15,000 a year, tax-free. | 696–697 |
-| 22.5 | **Lower taxes on investment and estates:** end the net investment income tax; estate tax no higher than 20%; keep the doubled exemption. | 697 |
-| 22.6 | **Repeal the state and local tax deduction** and education deductions. | 697 |
-| 22.7 | **Cap tax-free employee benefits** at $12,000 a year or less. | 697 |
-| 22.8 | **Move toward a consumption tax** (national sales tax, flat tax, or similar). | 698 |
-| 22.9 | **A three-fifths vote of Congress to raise tax rates.** | 698 |
-| 22.10 | **Oppose the global minimum tax;** leave the OECD. | 698 |
-
-### The IRS and taxpayers
-
-| # | Recommendation | Page |
-|---|---|---|
-| 22.11 | **Reverse the $80 billion IRS expansion;** oppose $600 reporting for payment apps. | 699 |
-| 22.12 | **More political appointees at the IRS,** seven more at least. | 699 |
-| 22.13 | **Fix IRS technology** with new management and an outside oversight board. | 699–700 |
-| 22.14 | **Taxpayer rights:** the same interest rate both ways, more time to sue, a stronger Tax Court, lighter penalties. | 700 |
-| 22.15 | **A stronger, independent Taxpayer Advocate,** with 20% more money. | 700–701 |
-| 22.16 | **Less information reporting,** especially for small businesses. | 700–701 |
-| 22.17 | **IRS operating budget held flat** in real terms. | 701 |
-
-### International, debt, and China
-
-| # | Recommendation | Page |
-|---|---|---|
-| 22.18 | **Withdraw from the IMF and the World Bank;** oppose international tax information sharing. | 701–702 |
-| 22.19 | **Balance the budget by cutting spending,** without raising taxes. | 702 |
-| 22.20 | **Lock in rates with longer bonds,** perhaps 50-year bonds. | 702 |
-| 22.21 | **An annual financial statement for every family,** with its share of the debt. | 702 |
-| 22.22 | **Foreign investment review (CFIUS):** published penalties, Defense as co-chair, review of Chinese "greenfield" investments, a school of financial warfare, scrutiny of U.S. investment in China. | 703–705 |
-
-### Financial regulation and money laundering
-
-| # | Recommendation | Page |
-|---|---|---|
-| 22.23 | **Merge the bank regulators;** new charters with fewer limits on what financial firms do. | 705 |
-| 22.24 | **Repeal the Dodd-Frank provisions** on systemically important firms and orderly liquidation. | 705–706 |
-| 22.25 | **Privatize Fannie Mae and Freddie Mac.** | 706 |
-| 22.26 | **Publish money-laundering data,** and review which rules work. | 706–707 |
-| 22.27 | **Repeal the Corporate Transparency Act;** withdraw the rule requiring companies to report their real owners. | 707–708 |
-
-### "Equity," climate, and other
-
-| # | Recommendation | Page |
-|---|---|---|
-| 22.28 | **End the equity offices;** treat participation in diversity programs as grounds for firing. | 708 |
-| 22.29 | **Close the Climate Hub;** leave the UN climate treaty and the Paris Agreement; oppose ESG investing. | 708–709 |
-| 22.30 | **Consider moving the Coast Guard and ATF back to Treasury;** eliminate the Trade and Development Agency. | 709–710 |
-
-### What's notably absent
-
-- **What taxes are for.** The chapter wants a "neutral" tax code (p. 696), as if a tax code could
-  avoid steering. Today's steers companies toward buybacks and the richest toward living on loans.
-- **Who pays.** The chapter's cuts go mostly to corporations, investors, and estates.
-- **Tax cheating by the wealthy.** The IRS appears only as a burden on taxpayers.
-- **Free filing.** The chapter admits that tax preparers profit from complexity (p. 698) but offers
-  nothing to let families file for free.
-- **Taxpayer privacy from the government itself,** beyond foreign governments.
-- **What a family gets for its taxes.**
-
-### Where we agree
-
-- **A simpler tax code** with fewer special-interest breaks (pp. 695–696). Complexity mostly helps
-  "lobbyists, lawyers, benefit consultants, accountants, and tax preparers" (p. 698).
-- **Taxes applied consistently, "with special privileges for none"** (p. 696).
-- **The same interest rate on what the IRS owes you and what you owe it** (p. 700).
-- **A stronger, independent Taxpayer Advocate** (pp. 700–701).
-- **Fix the IRS's technology** (pp. 699–700).
-- **An annual financial statement for every family** (p. 702).
-- **Publish the data on money laundering** and find out which rules work (pp. 706–707).
-- **Tougher review of Chinese investment,** with published penalties (pp. 703–705).
-
----
-
-## 2. What happened (2025–26)
-
-> Searched and sourced Dec. 2026. Officials are described by role, not name.
-
-### The tax law
-
-- **The 2025 tax and spending law** (signed July 4, 2025) made the 2017 tax cuts permanent and cut
-  Medicaid and food aid. By the Congressional Budget Office's estimate, the poorest tenth of households
-  lose about 3.1% of their income, and the richest tenth gain about $13,600 a year
-  ([Thomson Reuters](https://tax.thomsonreuters.com/news/cbo-analyzes-distributional-effects-of-budget-act/);
-  [CBS](https://www.cbsnews.com/news/big-beautiful-bill-tax-medicaid-snap-impact-cbo)).
-- **Billionaires pay lower rates.** A 2025 study found the 400 richest Americans paid about 24% of
-  their income in all taxes, against about 30% for the population as a whole and 45% for top earners
-  who work for a living
-  ([NBER](https://www.nber.org/papers/w34170)). Critics say counting state and local taxes and
-  charitable giving puts the rate higher
-  ([Cato](https://www.cato.org/blog/whats-tax-rate-forbes-400)).
-
-### Two Americas
-
-- **Record buybacks, little tax.** The 500 largest public companies were on track to spend a record
-  $1 trillion buying back their own stock in 2025; the twelve months to September alone set a record
-  of $1.02 trillion
-  ([S&P Dow Jones Indices](https://press.spglobal.com/2025-12-18-S-P-500-Q3-2025-Buybacks-Post-Modest-6-2-Gain-to-249-0-Billion-After-Declining-20-1-Amidst-Uncertainty-in-Q2-Q4-2025-Expenditures-Expected-to-Post-Similar-Growth,-As-2025-Anticipates-a-Record-1-Trillion)). At least 88 of the largest companies paid no federal income tax on
-  $105 billion in U.S. profits, and 706 profitable companies paid an average of 10.4%, the lowest in
-  more than forty years of study
-  ([ITEP](https://itep.org/88-profitable-corporations-paid-zero-income-tax-in-2025/);
-  [ITEP](https://itep.org/114-profitable-corporations-paid-zero-federal-income-tax-2025/)). Critics
-  say the zeros come from breaks Congress chose on purpose
-  ([Cato](https://www.cato.org/blog/did-88-corporations-really-pay-no-income-tax-billions-profits)).
-  That's the point: the tax code steers.
-- **The K-shaped economy.** By Moody's estimate, the richest tenth of households did nearly half of
-  all consumer spending in 2025, a record. The official survey puts it closer to a quarter, and
-  economists dispute the measure
-  ([Bloomberg](https://www.bloomberg.com/opinion/articles/2026-04-07/the-k-shaped-economy-s-defining-statistic-has-some-problems);
-  [Minneapolis Fed](https://minneapolisfed.org/article/2026/have-us-consumers-gone-k-shaped-a-review-of-the-data)).
-- **"Buy, borrow, die."** Borrowing against stock instead of selling it, and passing it on at death
-  with the gain erased, drew wide attention in 2026
-  ([Fortune](https://fortune.com/2026/12/05/why-the-ultrawealthy-borrow-money-they-dont-need-inside-buy-borrow-die/)).
-
-### The IRS
-
-- **A quarter of the IRS gone.** Auditors and collectors fell to about 17,500 by January 2026, nearly
-  10,000 fewer than in 2024. The unit that audits the very wealthy lost 38% of its staff. Audit revenue
-  fell from about $10 billion to $6.5 billion
-  ([NPR](https://www.npr.org/2026/09/02/nx-s1-5954022/irs-tax-collection-job-reductions);
-  [Brookings](https://www.brookings.edu/articles/tax-season-with-a-hollowed-out-irs-what-do-taxpayers-need-to-know/)).
-- **A harder filing season.** Taxpayer service suffered in 2026, and paper returns waiting to be
-  processed rose fivefold
-  ([Brookings](https://www.brookings.edu/articles/the-trump-administrations-irs-cuts-undermined-filing-season-performance/)).
-- **Free filing ended.** Direct File, the IRS's free online filing, was not offered in 2026
-  ([PBS](https://www.pbs.org/newshour/nation/irs-faces-challenges-in-2026-tax-season-due-to-jobs-cuts-and-new-laws)).
-- **Tax data given to immigration enforcement.** A judge found the IRS broke the law about 42,695
-  times by giving taxpayers' addresses to ICE. An appeals court upheld a block on the agreement in
-  September 2026
-  ([Fortune](https://fortune.com/2026/02/27/the-irs-turned-over-confidential-taxpayer-info-to-ice-approximately-42695-times-that-was-illegal-judge-says/);
-  [CPA Practice Advisor](https://www.cpapracticeadvisor.com/2026/09/09/appeals-court-upholds-block-on-irs-ice-taxpayer-data-sharing-deal/189889/)).
-- **The government's checkbook.** In February 2025, staff from the "Department of Government
-  Efficiency" got access to the Treasury's payment systems, which send out Social Security checks and
-  tax refunds. Courts first limited it, then let it go ahead by May 2025
-  ([Bloomberg](https://www.bloomberg.com/news/articles/2025-02-06/treasury-access-by-musk-s-doge-partly-limited-by-judge-for-now);
-  [ABC7](https://abc7.com/16574555)).
-
-### Hidden owners
-
-- **Shell companies exempted.** In March 2025, every company formed in the United States was exempted
-  from reporting its real owners; only foreign companies must report. The GAO warned in May 2026 of
-  the risks
-  ([Orrick](https://www.orrick.com/en/Insights/2025/03/Updated-Beneficial-Ownership-Reporting-Rules-All-US-Companies-Exempt-Foreign-Companies-Must-Report);
-  [GAO](https://www.gao.gov/assets/890/886366.pdf)).
-- **U.S. companies carved out of the global minimum tax** by a G7 deal in June 2025, finalized in
-  January 2026
-  ([Thomson Reuters](https://tax.thomsonreuters.com/news/g7-side-by-side-international-tax-framework-what-we-know-so-far/)).
-
-### Money and Congress
-
-- **Tariffs struck down.** On February 20, 2026, the Supreme Court ruled 6–3 that the emergency
-  powers law doesn't let a President impose tariffs, and the administration announced a replacement
-  tariff under another law. In March the trade court ordered all of it refunded to every importer,
-  about $165 billion; by November the Treasury had paid back about $147 billion
-  ([NPR](https://npr.org/2026/02/21/g-s1-110987/supreme-court-tariffs-refunds);
-  [EY](https://globaltaxnews.ey.com/news/2026-0486);
-  [Orrick](https://www.orrick.com/en/Insights/2026/03/Court-of-International-Trade-Orders-Refunds-for-IEEPA-Tariffs);
-  [StockTitan](https://stocktitan.net/articles/us-tariff-revenue-after-refunds-november-2026)) (Ch. 26).
-  The refunds go to importers; families who paid the higher prices get nothing back.
-- **A $20 billion credit line to Argentina** in October 2025, without a vote of Congress. Argentina
-  drew $2.5 billion and repaid it
-  ([Fortune](https://fortune.com/2026/01/09/argentina-has-repaid-its-20-billion-credit-line-from-trump-administration-scott-bessent-says/)).
-- **A tax cut not paid for.** The Congressional Budget Office estimates the 2025 law adds about
-  $3.4 trillion to deficits by 2034, about $4.1 trillion with interest. Its backers used a "current
-  policy" baseline that treats keeping expiring tax cuts as costing nothing
-  ([Maryland Matters](https://marylandmatters.org/?p=90472);
-  [CRFB](https://www.crfb.org/blogs/whats-one-big-beautiful-bill-act);
-  [Fiscal Times/CBO](https://www.thefiscaltimes.com/2025/03/21/Extending-Trump-Tax-Cuts-Would-Explode-Debt-Almost-50-CBO)).
-- **The debt passed $40 trillion.** Interest reached about $1.1 trillion in fiscal 2026, more than
-  defense or Medicaid; the deficit was about $2 trillion
-  ([CRFB](https://www.crfb.org/blogs/net-interest-totaled-11-trillion-2026)).
-
-### Scorecard: carried out vs. ignored
-
-| Carried out | Ignored, or the opposite was done |
-|---|---|
-| **Reverse the IRS expansion** (p. 699): a quarter of the staff gone | **Balance the budget** (p. 702): a $2 trillion deficit, and interest above defense |
-| **Withdraw the ownership reporting rule** (p. 707): U.S. companies exempted | **"Special privileges for none"** (p. 696): the poorest tenth lose, the richest tenth gain |
-| **Oppose the global minimum tax** (p. 698): U.S. companies carved out | **Fix IRS technology** (p. 699): free filing shut down |
-| **Repeal clean energy credits** (p. 696) | **Respect taxpayer privacy** (p. 691): tax data handed to immigration enforcement tens of thousands of times |
-
-**The pattern again: took the power, dropped the limits.** Project 2025 wanted a smaller IRS and more
-political control of it. This administration cut the IRS by a quarter, with the deepest cuts among the
-auditors of the very wealthy, and turned taxpayers' private data into a tool for another agency. A
-President who can direct tax data at his targets can direct audits at them too.
-
----
-
-## 3. Project 2029 response
-
-**What is the Treasury for?** Collecting what's owed, fairly and under the same rules for everyone;
-paying what Congress has promised, on time; keeping the nation's money sound; and following the money
-that crime and corruption use.
+Collecting what's owed, fairly and under the same rules for everyone; paying what Congress has
+promised, on time; keeping the nation's money sound; and following the money that crime and
+corruption use.
 
 **What is the tax code for?** Paying for the government, yes. But a country can raise the same money
 a hundred different ways, and every one of them rewards some things and discourages others. Project
@@ -272,12 +74,12 @@ under the same rules, simple lives get simple taxes, and the public's money and 
    the loans are where the tax belongs.
 4. **Big picture in the law, numbers by Congress.** Congress sets the direction and the rates, or
    directs the IRS to set them by explicit rules.
-5. **One tier** (Ch. 17). The tax law is enforced against everyone, and most closely where the money
+5. **One tier** ([Ch. 17](17-justice.md)). The tax law is enforced against everyone, and most closely where the money
    is.
 6. **Your tax data is for taxes only.** Not for immigration, not for politics, not for anything else.
 7. **Congress holds the purse** (Art. I, §§ 8–9). No tax, tariff, or fee without an act of Congress,
    and no money out of the Treasury except as Congress appropriated.
-8. **Government isn't a business** (Ch. 21). Free filing is a public service, and what the public
+8. **Government isn't a business** ([Ch. 21](21-commerce.md)). Free filing is a public service, and what the public
    needs is publicly owned.
 9. **Oligarchy is the danger** (THEMES.md #8). We don't need trillionaires. We do need working sewer
    systems.
@@ -304,7 +106,7 @@ under the same rules, simple lives get simple taxes, and the public's money and 
 ### B. Repair the damage already done
 
 4. **Rebuild the IRS,** taxpayer service first, and the auditors of the very wealthy and large
-   companies (Ch. 3). Every dollar spent auditing the top tenth of earners brings back more than $12
+   companies ([Ch. 3](03-central-personnel-agencies.md)). Every dollar spent auditing the top tenth of earners brings back more than $12
    ([NBER](https://www.nber.org/papers/w31376)).
 5. **Clear the backlog,** paper returns included, and pay refunds on time.
 6. **Tell every person whose tax data was unlawfully shared,** and make them whole (THEMES.md #11).
@@ -325,11 +127,11 @@ nothing, and taxpayers cover the food and medicine of workers the companies won'
    strengthened (rejects p. 696). It survived the 2025 law at 15%
    ([Deloitte](https://www.deloitte.com/us/en/services/tax/articles/corporate-alternative-minimum-tax-guide.html)).
 10. **Pay your workers, or pay the public back.** A large company whose full-time workers' pay is too
-    low to live on without public aid repays the public for that aid (THEMES.md #11; Ch. 18, Hole 1).
+    low to live on without public aid repays the public for that aid (THEMES.md #11; [Ch. 18](18-labor.md), Hole 1).
     The charge is measured by the company's pay, not by which workers apply for help, so the only way
     out is a raise.
 11. **Profits taxed where they're earned.** The United States joins the world's minimum tax on large
-    companies (Ch. 6), so no country can win jobs by letting companies pay nothing (rejects p. 698).
+    companies ([Ch. 6](06-state.md)), so no country can win jobs by letting companies pay nothing (rejects p. 698).
 
 **Hole 2: The richest live on borrowed money and never pay.** Wealth in stock grows untaxed until it's
 sold. So the richest don't sell, and many don't take a paycheck either. They borrow against their
@@ -366,7 +168,7 @@ upper class: the great-grandchildren should get a profession.
     - **The public chooses the need.** The town, city, or state picks from its own list of what it
       needs.
     - **The public owns the result.** The finished work belongs to the public, which runs and keeps
-      it (Ch. 21, Hole 1). The giver gets their name on it and nothing else: no control, no fees, no
+      it ([Ch. 21](21-commerce.md), Hole 1). The giver gets their name on it and nothing else: no control, no fees, no
       profit.
     - The country's great fortunes once built libraries, universities, and concert halls. We don't
       need trillionaires. We do need working sewer systems.
@@ -412,9 +214,9 @@ shouldn't depend on one person's courage.
     one acting for one, may ask for an audit of anyone or see anyone's return. Today's ban on such
     requests ([26 U.S.C. § 7217](https://www.law.cornell.edu/uscode/text/26/7217)) gets teeth.
 19. **A professional IRS.** The Commissioner serves a fixed term, removable only for cause, and the
-    IRS gets no more political appointees (rejects p. 699; Ch. 3).
+    IRS gets no more political appointees (rejects p. 699; [Ch. 3](03-central-personnel-agencies.md)).
 20. **The Treasury pays what Congress appropriated,** on time, to whoever it's owed. No one can stop a
-    lawful payment for political reasons (Ch. 17, Hole 9; the power of the purse).
+    lawful payment for political reasons ([Ch. 17](17-justice.md), Hole 9; the power of the purse).
 
 **Hole 5: Hidden owners.** Anonymous companies hide crime, corruption, and foreign money, and let
 anyone buy influence or dodge a tax without a name. The Treasury's own risk assessment calls
@@ -433,7 +235,7 @@ anonymous shell companies a go-to tool for criminals, corrupt officials, and adv
 families, under an emergency law the Supreme Court said didn't allow it. A $20 billion credit line went
 to a foreign government without a vote.
 
-22. **No tax without Congress.** Every tax, tariff, and fee is set by an act of Congress (Ch. 26). When
+22. **No tax without Congress.** Every tax, tariff, and fee is set by an act of Congress ([Ch. 26](26-trade.md)). When
     a court strikes one down, refunds are paid promptly.
 23. **Large loans and credit lines to foreign governments** need Congress's approval above a limit
     Congress sets.
@@ -464,7 +266,7 @@ Everyone pays for this, including the voters it's aimed at.
     ([CRFB](https://www.crfb.org/blogs/crs-congress-has-excluded-17-trillion-statutory-paygo-enforcement)).
 26. **A majority decides.** Taxes are raised or cut by the same majority that passes any law (rejects
     p. 698).
-27. **Fannie Mae and Freddie Mac stay public** (rejects p. 706; Ch. 21, Hole 1). The mortgage system
+27. **Fannie Mae and Freddie Mac stay public** (rejects p. 706; [Ch. 21](21-commerce.md), Hole 1). The mortgage system
     families depend on isn't sold off.
 
 ### D. Guard rails (legislation)
@@ -473,7 +275,7 @@ Everyone pays for this, including the voters it's aimed at.
 |---|---|---|
 | **Build, don't extract** | Profits put into building taxed lightly; profits paid out taxed more. | Postwar tax code; investment tax credit (1962) |
 | **No profitable giant pays nothing** | A minimum tax on large companies' reported profits. | Corporate minimum tax (2022) |
-| **Pay your workers, or pay the public back** | Large companies repay public aid their full-time pay makes necessary. | Ch. 18, Hole 1 |
+| **Pay your workers, or pay the public back** | Large companies repay public aid their full-time pay makes necessary. | [Ch. 18](18-labor.md), Hole 1 |
 | **The world's minimum tax** | Profits taxed where earned; no race to the bottom. | OECD Pillar Two (2021) |
 | **Tax on borrowing against sellable assets** | Withheld at closing; rate by how easily the asset sells; homes exempt. | Federal stock transfer tax (1914–1960s) |
 | **The civic credit** | Public works built and given to the public count against taxes owed. | Carnegie libraries |
@@ -562,43 +364,3 @@ Sources: [Saez and Zucman](https://eml.berkeley.edu/~saez/SaezZucman2016QJE.pdf)
     - companies with known owners.
 
     Congress sets the targets; the department is judged on them (THEMES.md #5).
-
----
-
-## 4. Decisions
-
-- **Decided: the tax code steers, so steer on purpose.** Reward building and paying workers; tax
-  payouts to owners more; no profitable giant pays nothing; companies repay public aid their low pay
-  makes necessary (Hole 1).
-- **Decided: tax borrowing against sellable assets,** at a rate set by how easily the asset sells. The
-  home you live in pays nothing. Congress sets the rates, or directs the IRS by explicit rules (Hole 2).
-- **Decided: no permanent upper class.** Gains taxed when great fortunes pass on; no trust lasts
-  forever. The grandkids live well; the great-grandkids get a profession (Hole 2).
-- **Decided: the civic credit.** Public works built and given to the public count against taxes owed
-  (Hole 2).
-- **Decided: simple lives never file again.** Standard-deduction families get the result; everyone
-  else gets a filled-in return (Hole 3).
-- **Decided: every company's real owners are public,** and hiding ownership through shell companies
-  is a crime (Hole 5).
-- **Decided: the two Santas end.** Tax cuts are paid for like spending, and the family statement
-  shows who got what (Hole 7).
-- **Decided: big picture, not brackets.** Who pays which rate is Congress's call.
-- **Decided (Ch. 18): the 40-to-1 pay rule** and pensions.
-- **Decided (Ch. 14): free care for everyone and the monthly child payment;** Project 2025's cap on
-  tax-free benefits (p. 697) no longer matters once health care doesn't come through a job.
-- **Decided (Ch. 13): the climate charge** replaces carbon sources; Project 2025's climate withdrawals
-  are rejected.
-- **Decided (Ch. 6): stay in and use the international institutions,** the IMF and World Bank included.
-- **Decided (Ch. 21): government isn't a business,** and no government stakes in companies.
-- **Decided: tariffs are in Ch. 26; financial regulators in Ch. 27.**
-- **Decided: leave the small stuff alone.** Savings accounts, the state and local tax deduction,
-  50-year bonds, and where the Coast Guard and ATF sit are Congress's calls.
-- **Decided: what the Treasury is for.** Collecting what's owed under the same rules for everyone,
-  paying what Congress promised on time, keeping the money sound, and following the money crime uses.
-- **Decided: anyone who calls gets an answer** (principle 11; THEMES.md #14). Simple returns are
-  done from what the IRS already knows, credits a family qualifies for are paid without asking, and
-  a taxpayer who calls reaches a person who fixes it.
-- **Decided: the kitchen-table test** (THEMES.md #0). Nothing was dropped in the Dec. 2026 pass;
-  every item touches a paycheck, paying a fair share, the town's library and pipes, filing for free,
-  or keeping an address private. Added: principle 11 (#14) and credits paid without asking. §2 now
-  covers the tariff refunds that went to importers, not families.

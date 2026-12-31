@@ -115,9 +115,9 @@ deliberative branch, decides whether to go to war" (p. 88). We agree, and econom
 
 | Chapter | Our principle |
 |---|---|
-| 4. Defense | Mission first. Sent to war only when the country decides, and able to account for every dollar |
-| 5. Homeland Security | Small, focused and answerable to Congress. The law enforced impartially, and no killing except to protect a life |
-| 6. State | Diplomacy makes the ties that bind. America's word trusted again |
-| 7. Intelligence | Tell the truth to the President, to Congress, and through Congress to the people |
-| 8. Media agencies | Tell the truth, and keep the warnings on |
-| 9. USAID | Aid is soft power, and soft power keeps us from needing hard power |
+| [4. Defense](04-defense.md) | Mission first. Sent to war only when the country decides, and able to account for every dollar |
+| [5. Homeland Security](05-homeland-security.md) | Small, focused and answerable to Congress. The law enforced impartially, and no killing except to protect a life |
+| [6. State](06-state.md) | Diplomacy makes the ties that bind. America's word trusted again |
+| [7. Intelligence](07-intelligence-community.md) | Tell the truth to the President, to Congress, and through Congress to the people |
+| [8. Media agencies](08-media-agencies.md) | Tell the truth, and keep the warnings on |
+| [9. USAID](09-usaid.md) | Aid is soft power, and soft power keeps us from needing hard power |

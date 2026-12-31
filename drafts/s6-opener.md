@@ -104,11 +104,11 @@ and the interest alone passed $1 trillion, more than we spend on defense
 
 | Chapter | The smoke now | The fire if we wait |
 |---|---|---|
-| 31. The courts | Immunity for the President; landmark cases overturned | Two sets of rules, decided by party |
-| 32. Social Security | The trust fund runs out in late 2032 | An automatic cut of about 22% in every check |
-| 33. The Postal Service | 2.56 billion spam robocalls a month; record scam losses | Lines of communication we can't trust, or shut down |
-| 34. Artificial intelligence | Young workers in exposed jobs already 19% behind | Work, and worse, out of our hands |
-| 35. The national debt | More than $40 trillion; interest above defense | Austerity, or a bond selloff, forced on us |
+| [31. The courts](31-courts.md) | Immunity for the President; landmark cases overturned | Two sets of rules, decided by party |
+| [32. Social Security](32-social-security.md) | The trust fund runs out in late 2032 | An automatic cut of about 22% in every check |
+| [33. The Postal Service](33-postal-service.md) | 2.56 billion spam robocalls a month; record scam losses | Lines of communication we can't trust, or shut down |
+| [34. Artificial intelligence](34-artificial-intelligence.md) | Young workers in exposed jobs already 19% behind | Work, and worse, out of our hands |
+| [35. The national debt](35-national-debt.md) | More than $40 trillion; interest above defense | Austerity, or a bond selloff, forced on us |
 
 Sources: the sections above;
 [PIRG](https://pirg.org/edfund/resources/ringing-in-our-fears-2025-robocalls-hit-6-year-high/) (robocalls).

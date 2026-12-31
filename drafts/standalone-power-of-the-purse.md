@@ -1,8 +1,10 @@
-# The Power of the Purse: Taking Back Article I
+# Chapter 2.1 — The Power of the Purse: Taking Back Article I
 
-*A Project 2029 brief for Members of Congress and appropriations staff, of both parties*
+*A Project 2029 brief for Members of Congress and appropriations staff, of both parties. It stands on
+its own as a handout and goes with [Ch. 2](02-executive-office-of-the-president.md), the budget
+office.*
 
-> **Status: FIRST DRAFT.** Items marked **[VERIFY]** need a primary source before circulation.
+> **Status: FIRST DRAFT. Sourced (review pass, Dec. 30, 2026):** every claim carries a source.
 > Tone is deliberately institutional rather than partisan. The audience includes Republican
 > appropriators.
 
@@ -17,42 +19,63 @@ longer controls the budget, no matter which party holds the White House.**
 
 > "No Money shall be drawn from the Treasury, but in Consequence of Appropriations made by Law."
 > — U.S. Constitution, Art. I, § 9, cl. 7
+> ([National Archives](https://www.archives.gov/founding-docs/constitution-transcript))
 
 The Framers gave the purse to the branch closest to the people. James Madison called it "the most
 complete and effectual weapon with which any constitution can arm the immediate representatives of
-the people" (*Federalist* No. 58). An appropriation is a law. The President's duty to "take Care
+the people" ([Federalist No. 58](https://avalon.law.yale.edu/18th_century/fed58.asp)). An appropriation is a law. The President's duty to "take Care
 that the Laws be faithfully executed" applies to spending laws like any other.
 
 ## We have been here before
 
-In the early 1970s, President Nixon impounded billions of dollars that Congress had appropriated
-for programs he opposed. Congress answered on a bipartisan basis with the **Impoundment Control Act
-of 1974**. Under the Act, a President who wants to cancel funding must ask Congress, and if
-Congress doesn't approve within 45 days, the money must be spent. The Supreme Court agreed that the
-executive could not withhold funds Congress required to be spent (*Train v. City of New York*, 420
+In the early 1970s, President Richard Nixon impounded billions of dollars that Congress had
+appropriated for programs he opposed, including clean-water money he had vetoed and Congress had
+passed over his veto ([Ch. 2](02-executive-office-of-the-president.md)). Congress answered on a
+bipartisan basis with the **Impoundment Control Act of 1974**
+([88 Stat. 297](https://www.govinfo.gov/link/statute/88/297)). Under the Act, a President who wants
+to cancel funding must ask Congress, and if Congress doesn't approve within 45 days, the money must
+be spent. The Supreme Court agreed that the executive could not withhold funds Congress required to
+be spent ([*Train v. City of New York*](https://www.law.cornell.edu/supremecourt/text/420/35), 420
 U.S. 35 (1975)).
 
 For fifty years, Presidents of both parties pushed at the edges of that settlement, but the
-settlement held.
+settlement held. Presidents asked instead of refusing: through 2009 they proposed 1,178
+cancellations, and Congress approved 461 of them
+([GAO-10-320T](https://www.gao.gov/products/gao-10-320t)).
 
 ## What changed in 2025
 
-**[VERIFY each item; add GAO decision numbers, dates, and dollar amounts]**
-
 - **Funds withheld across agencies:** grants, infrastructure, research, disaster, and health
   dollars that Congress had appropriated and the President had signed into law.
-- **GAO findings:** the Government Accountability Office, Congress's own watchdog, issued multiple
-  decisions finding violations of the Impoundment Control Act.
+- **GAO findings:** the Government Accountability Office, Congress's own watchdog, has found the
+  Impoundment Control Act violated 12 times since Jan. 2025, including money for Head Start,
+  electric-vehicle chargers, and FEMA grants
+  ([Federal News Network](https://federalnewsnetwork.com/federal-newscast/2026/09/omb-violated-congressional-budget-and-impoundment-control-act-with-1-billion-rescission/);
+  [GAO B-337137](https://www.gao.gov/products/b-337137);
+  [CBS News](https://www.cbsnews.com/news/trump-head-start-funds-congressional-watchdog)).
 - **The "pocket rescission":** in August 2025, OMB proposed cancelling about $4.9 billion so close
   to the end of the fiscal year that the 45-day clock could not run before the money expired.
   Congress never voted, and the money was gone. The Supreme Court allowed it to stand and signaled
-  that affected grantees likely cannot sue to enforce the Act.
+  that affected grantees likely cannot sue to enforce the Act
+  ([*Department of State v. AIDS Vaccine Advocacy Coalition*](https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf)).
+  In Sept. 2026 OMB did it again, and when GAO ruled it unlawful, OMB said GAO was wrong
+  ([GAO B-338788](https://www.gao.gov/products/b-338788)).
 - **Apportionments hidden:** OMB took down the public apportionment website that Congress had
-  required by law, until a federal court ordered it restored.
+  required by law, until a federal court ordered it restored
+  ([Bloomberg Law](https://news.bloomberglaw.com/litigation/omb-must-comply-with-order-to-publicly-disclose-agency-spending)).
 - **The shutdown as a weapon:** during the record shutdown of Oct. 1 – Nov. 12, 2025, OMB announced
-  layoffs and cancelled or froze projects. The cancellations were concentrated in particular states.
-- **Members of both parties objected.** **[VERIFY and quote: statements by Appropriations
-  Committee members of both parties on the pocket rescission and withheld funds.]**
+  layoffs and cancelled or froze projects. The cancellations were concentrated in particular
+  states: $7.56 billion in clean-energy awards, all in states that voted for the other party's
+  candidate, and nearly $18 billion for New York's rail tunnel and subway
+  ([NPR](https://www.npr.org/2025/10/02/nx-s1-5560869/energy-trump-democrats-shutdown);
+  [NBC News](https://www.nbcnews.com/politics/trump-administration/white-house-freezes-18-billion-new-york-city-infrastructure-funding-rcna234928)).
+- **Members of both parties objected.** The Senate Appropriations Committee's Republican chair
+  called the 2025 pocket rescission unlawful
+  ([Senate Appropriations Committee](https://www.appropriations.senate.gov/news/majority/sen-collins-calls-administrations-pocket-rescissions-package-unlawful)),
+  and its Democratic vice chair pushed a bill to ban pocket rescissions
+  ([Senate Appropriations Committee](https://www.appropriations.senate.gov/news/minority/republicans-block-democrats-bill-to-stop-trump-from-robbing-the-american-people-with-pocket-rescissions)).
+  In Sept. 2026 the chair said lawmakers were "already looking at language" to stop them
+  ([Roll Call](https://rollcall.com/2026/09/29/appropriators-seek-ways-to-curb-trumps-spending-cancellations/)).
 
 The legal result: **a law with no enforcer.** If grantees cannot sue and GAO does not, nothing
 stops the next President from doing the same thing.
@@ -72,24 +95,29 @@ stops the next President from doing the same thing.
 
 | # | Reform | What it does |
 |---|---|---|
-| 1 | **Enforcement with teeth** | Expedited judicial review of impoundment claims. A clear right of action for affected states, grantees, and the House and Senate. Mandatory GAO litigation after a violation finding. |
+| 1 | **Enforcement with teeth** | Expedited judicial review of impoundment claims. A clear right of action for affected states, grantees, and the House and Senate. GAO can sue too, but a lawsuit is the start, not the teeth (row 5). |
 | 2 | **End pocket rescissions** | Any rescission proposal sent within 45 days of fiscal year-end automatically extends the funds' availability until Congress acts. |
 | 3 | **Permanent apportionment transparency** | All apportionments and footnotes posted publicly within two business days. No "deliberative" exemptions. |
 | 4 | **Career sign-off** | Apportionment holds require a written legal basis signed by a career official and are reported to the Appropriations Committees within 3 days. |
-| 5 | **Personal accountability** | Officials who knowingly withhold funds after a GAO finding face administrative discipline and referral, under the existing Anti-Deficiency Act model. |
+| 5 | **Personal accountability** | Knowingly withholding appropriated money after a GAO finding or a court order is contempt of Congress: up to two years in prison, the same as for spending too much under the Anti-Deficiency Act ([31 U.S.C. § 1350](https://www.law.cornell.edu/uscode/text/31/1350)), and a lifetime bar from federal service. Prosecuted by a prosecutor the President can't call off ([Ch. 3.1](standalone-prosecution-branch.md)). |
 | 6 | **A shutdown is not a weapon** | Shutdowns stay: funding the government is Congress's job, and the pressure of a shutdown is what brings everyone back. But a lapse gives the President no new powers: no layoffs, grant cancellations, project terminations, or targeting of states. A GAO finding stands, and the money flows, until Congress or a court says otherwise; no executive order or in-house legal memo is a defense against the written law. |
 | 7 | **Make it whole** | Restore availability of funds that expired because they were unlawfully withheld. |
 
-**Models to build on:** Congressional Power of the Purse Act (116th Cong.); the spending-power
-titles of the Protecting Our Democracy Act (117th Cong.); the Government Employee Fair Treatment Act
-(2019) for back pay. **[VERIFY bill numbers and sponsors]**
+**Models to build on:** the Congressional Power of the Purse Act, now Title XXII of the Protecting
+Our Democracy Act ([S. 2838, 119th Cong.](https://www.govinfo.gov/app/details/BILLS-119s2838is);
+[House Budget Committee Democrats](https://democrats-budget.house.gov/sites/evo-subsites/democrats-budget.house.gov/files/evo-media-document/2025-9-9-hbc-section-by-section-congressional-power-of-the-purse-act.pdf));
+and the Government Employee Fair Treatment Act of 2019 for back pay
+([Pub. L. 116-1](https://www.govinfo.gov/link/plaw/116/public/1)).
 
 ## The appeal
 
 Congress has lost this power before and won it back. In 1974, the Congressional Budget and
-Impoundment Control Act passed with overwhelming bipartisan majorities, and President Nixon signed
-it. **[VERIFY vote counts; reported as roughly 401–6 in the House and 75–0 in the Senate]** The
-institution defended itself because its members understood that a Congress that can't control
+Impoundment Control Act passed with overwhelming bipartisan majorities: the final version passed
+401–6 in the House and 75–0 in the Senate
+([Voteview, House](https://voteview.com/rollcall/RH0930746);
+[Voteview, Senate](https://voteview.com/rollcall/RS0930854)), and President Nixon signed it
+([American Presidency Project](https://www.presidency.ucsb.edu/documents/statement-about-the-congressional-budget-and-impoundment-control-act-1974)).
+The institution defended itself because its members understood that a Congress that can't control
 spending can't control much else.
 
 That is the choice again.

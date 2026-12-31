@@ -1,246 +1,23 @@
 # Chapter 5 — Department of Homeland Security
 
 *Responds to: Mandate for Leadership 2025, Chapter 5, "Department of Homeland Security," by Ken
-Cuccinelli, a former acting Deputy Secretary of Homeland Security (2019–2021), pp. 133–170.*
+Cuccinelli, a former acting Deputy Secretary of Homeland Security (2019–2021), pp. 133–170. The
+analysis of what Project 2025 proposed and what happened in 2025–26 is in [the companion
+file](p2025/05-homeland-security.md). How we got here is in [the decisions
+file](decisions/05-homeland-security.md).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026).** Items marked **[VERIFY]**
 > need a primary source before anything goes out.
 
 ---
 
-## 1. What Project 2025 proposed
+## What is Homeland Security for?
 
-The chapter's first recommendation is to **dismantle DHS** (p. 133). Until that happens, it
-calls for turning the department toward immigration enforcement above all else, and for
-removing the offices, lawyers, and congressional oversight that could slow it down.
-
-Its own mission statement for DHS is worth quoting, because Project 2029 will hold the
-department to it: DHS "**enforces U.S. immigration laws impartially**" (p. 134).
-
-### Structure and control
-
-| # | Recommendation | Page |
-|---|---|---|
-| 5.1 | **Dismantle DHS** (but build a bigger immigration department). Merge CBP, ICE, USCIS, HHS's refugee office, and DOJ's immigration courts (EOIR) into one Cabinet-level border and immigration agency of 100,000+ people. Move FEMA to Interior, CISA to Transportation, the Coast Guard to DOJ or DoD, and split the Secret Service. **Privatize TSA.** | 133–134 |
-| 5.2 | **A "political-only" line of succession.** Where a career employee holds a leadership post, "that position should be deemed vacant" so a political appointee takes over. Install nominees as "actings" in other posts while their confirmations are pending. | 136–137 |
-| 5.3 | **Political lawyers.** The General Counsel should advise "how DHS can execute its missions within the law instead of… why they cannot." Hire "significantly more" political appointees to supervise career lawyers, because "the legal function cannot be allowed to thwart the Administration's agenda." | 162 |
-| 5.4 | **Remove the watchdogs.** Fold the Office for Civil Rights and Civil Liberties and the Privacy Office into the General Counsel, under a political deputy. **Eliminate** the Immigration Detention Ombudsman and the Citizenship and Immigration Services Ombudsman. Eliminate the Office of Intelligence and Analysis. | 161, 164–166 |
-| 5.5 | **Answer to less of Congress.** Limit oversight to one committee per chamber, and if Congress won't agree, "DHS should identify one… and answer only to it." Stop filing reports DHS considers outdated. Only political appointees may talk to congressional staff. The legislative and public affairs offices' "clients… are the President and the Secretary, not the media, external organizations, or Congress." | 163–164 |
-| 5.6 | Remove all unions in the department "for national security purposes." | 135, 147, 159 |
-
-### Enforcement
-
-| # | Recommendation | Page |
-|---|---|---|
-| 5.7 | **Rescind "sensitive zones"** (schools, hospitals, churches). "Rely on the good judgment of officers in the field." | 142, 152 |
-| 5.8 | ICE civil arrests "anywhere in the United States, **without warrant where appropriate**." Expedited removal (deportation without a court hearing) nationwide, not just within 100 miles of the border. | 142 |
-| 5.9 | **100,000 detention beds**, tents and temporary facilities, 20,000 ERO officers, and a single national detention standard that overrides state standards. | 140, 143, 148 |
-| 5.10 | **Mass-migration emergency power.** The Secretary could expel people and "waive all legal requirements of Title 8" in "his or her sole discretion," exempt from the Administrative Procedure Act. | 152 |
-| 5.11 | **Grant conditions.** States and cities get DHS grants only if they honor all detainers, use E-Verify across all of government, and give DHS access to **motor vehicle and voter registration databases.** | 137–138 |
-| 5.12 | Treasury gives DHS "all tax information of illegal aliens." | 167 |
-| 5.13 | DoD uses "military personnel and hardware to prevent illegal crossings." (Ch. 4 response.) | 166–167 |
-
-### Legal immigration and humanitarian protection
-
-| # | Recommendation | Page |
-|---|---|---|
-| 5.14 | **Retrain USCIS staff on fraud detection "rather than speed in processing."** Pause intake when backlogs grow. Anyone denied any benefit must leave "immediately" until backlogs clear. | 144, 146 |
-| 5.15 | Raise all fees, add an asylum fee, and sharply limit fee waivers. | 146 |
-| 5.16 | Restore a USCIS **denaturalization** unit. USCIS "will not honor court decisions" where it decides no jurisdiction exists. | 143–144, 146 |
-| 5.17 | **Eliminate T and U visas** for trafficking and crime victims: "Victimization should not be a basis for an immigration benefit." | 141 |
-| 5.18 | Repeal TPS designations. End the diversity lottery and "chain migration." Move to a merit system. Make the H-1B an elite, high-wage program. | 145–146, 150 |
-| 5.19 | Repeal protections for unaccompanied children (TVPRA § 235), end the *Flores* settlement, narrow asylum, and restore "Remain in Mexico." | 148–149 |
-
-### FEMA, CISA, and the rest
-
-| # | Recommendation | Page |
-|---|---|---|
-| 5.20 | **Shift disaster costs to the states.** Federal share of 25% for small disasters, up to 75% at most. Raise the threshold for federal aid. Terminate DHS preparedness grants. Wind down federal flood insurance in favor of private insurance. | 153–154 |
-| 5.21 | **CISA:** end all mis- and disinformation work. On elections, help states with "cyber hygiene… but nothing more," and stay out "closer to an election." Dismiss the Cybersecurity Advisory Committee. | 155 |
-| 5.22 | **Coast Guard:** reinstate members discharged over the COVID vaccine. Re-vet promotions made under the last administration. | 156–157 |
-
-### What's notably absent
-
-The chapter never addresses how agents should identify themselves,
-use force, or treat U.S. citizens they encounter. Masks, body cameras, and use-of-force rules
-are not mentioned. Neither are deportations to foreign prisons, the Alien Enemies Act, or the
-detention of citizens. All of these became central in 2025–26.
-
-### Where we agree
-
-More than in most chapters:
-- **Publish the border data, without political review.** DHS should require CBP "to publish
-  accurate and timely border security data… that **avoid White House and DHS leadership review
-  and approval**" (p. 139). Yes. Put it in law.
-- **Answer Congress.** The Secretary should assume "congressional inquiries and public
-  information requests were unfulfilled and then seek to fulfill them" (p. 138). Agreed, for
-  every Administration.
-- **Ports of entry.** Fund technology and staff at ports of entry, where cartels "exploit the
-  aging facilities" to smuggle drugs (p. 140, 147). That's where most fentanyl comes through.
-  **[VERIFY: CBP seizure data by location]**
-- **Let agents be agents.** Hire support staff so Border Patrol agents can return to the field
-  (p. 140).
-- **Hire more immigration judges** to process cases (p. 167).
-- **Forced-labor trafficking** in temporary work visa programs deserves attention (p. 144).
-- **H-1B for real skills at real wages**, so it doesn't undercut American workers (p. 145).
-- **Secret Service:** focus on protection, adopt the 2015 *bipartisan* House Oversight
-  recommendations, and fix Uniformed Division understaffing (p. 157–158).
-- **Visitor logs for "all facilities where the President works or resides,"** so the public
-  knows "who is influencing the highest levels of their own government" (p. 158). Agreed, and
-  that includes private clubs and residences.
-- **Coast Guard:** a 30-year shipbuilding plan, a Pacific presence against China's fishing
-  fleet, and real Arctic funding (p. 155–156).
-- **Measure what grants buy:** "building resilience and return on investment in line with real
-  threats" (p. 154). Agreed. That's a Mission Scorecard.
-- **End DHS.** Project 2025's first recommendation is to dismantle the department (p. 133).
-  We agree it should end, but not with its replacement: a 100,000-person immigration department.
-  See Section 3.
-
----
-
-## 2. What happened (2025–26)
-
-> Searched Dec. 2026. Each line needs a primary citation **[VERIFY]** before circulation. Officials
-> are described by role, not name.
-
-### The border
-
-- **Crossings fell to historic lows.** Southwest border apprehensions dropped to their lowest
-  levels in more than 50 years. **[VERIFY: CBP monthly data]** Project 2029 should say this
-  plainly. A border under control is a real outcome, and pretending otherwise costs credibility.
-- Asylum access at the border was suspended by proclamation as an "invasion," the CBP One app
-  was shut down, refugee admissions were suspended, and "Remain in Mexico" was restarted.
-  **[VERIFY: EO 14159, Proclamation 10888, EO 14163]**
-- The bipartisan Laken Riley Act (Jan. 2025) required detention of migrants charged with
-  certain crimes.
-
-### Enforcement in the interior
-
-- **Sensitive-locations protections rescinded** (Jan. 2025). Enforcement at schools, churches,
-  hospitals, and courthouses followed. People were arrested at immigration court hearings after
-  the government moved to dismiss their cases. **[VERIFY]**
-- **Masked, unidentified agents.** Agents routinely made arrests wearing masks, without visible
-  names or badge numbers, and in unmarked cars. **[VERIFY]**
-- **City operations.** Large operations in Los Angeles (June 2025), Chicago ("Midway Blitz,"
-  fall 2025), Charlotte, New Orleans, and Minneapolis (winter 2025–26). A federal judge in
-  Chicago found agents' use of force, including tear gas, unjustified, and ordered body cameras.
-  **[VERIFY: the ruling and its status]**
-- **Deaths.** People were killed in enforcement operations, including Silverio Villegas González
-  in Franklin Park, Ill. (Sept. 2025), and two U.S. citizens in Minneapolis (Jan. 2026), Renee
-  Good and Alex Pretti. No one has been charged in either death; the Justice Department is investigating
-  one of them **[VERIFY]**. Hennepin County charged an ICE officer over a nonfatal shooting in May 2026, a
-  federal officer was charged with lying to investigators about it, and the county is investigating at
-  least 17 other possible crimes by federal agents
-  ([PBS](https://www.pbs.org/newshour/nation/minnesota-county-charges-ice-officer-in-shooting-during-immigration-crackdown);
-  [AP via WSLS](https://www.wsls.com/news/national/2026/04/16/a-look-at-investigations-into-federal-officers-months-after-immigration-crackdown-in-minnesota/))
-  **[VERIFY]**.
-- **Racial-profiling stops allowed.** The Supreme Court stayed a Los Angeles order that barred
-  stops based on apparent race or ethnicity, language, location, or type of work (*Noem v.
-  Vasquez Perdomo*, Sept. 2025). **[VERIFY]**
-- **U.S. citizens detained.** Reporting documented well over 100 U.S. citizens detained by
-  immigration agents. **[VERIFY: ProPublica count and later figures]**
-- **Worksite raid on a battery plant.** About 475 workers, many of them Korean nationals, were
-  detained at the Hyundai–LG battery plant under construction in Georgia (Sept. 2025). It
-  strained relations with a major ally and investor in America's battery industry. **[VERIFY]**
-- **287(g)** agreements deputizing local police multiplied to more than 1,000. **[VERIFY]**
-- **Members of Congress blocked** from detention facilities. A Senator was handcuffed at a
-  press conference, and a Representative was charged after a visit to a Newark facility.
-  **[VERIFY]**
-
-### Due process and removals
-
-- **Alien Enemies Act** invoked in peacetime (Mar. 2025). Venezuelan men were flown to El
-  Salvador's CECOT prison, many without any hearing. **[VERIFY: litigation, *J.G.G.*, *A.A.R.P.*]**
-- **Kilmar Abrego Garcia** was deported despite a court order barring it, and the Supreme Court
-  required the government to "facilitate" his return. **[VERIFY]**
-- **Third-country deportations** to countries people had no tie to, including South Sudan and
-  Eswatini. **[VERIFY]**
-- **TPS** terminated for Venezuela, Haiti, and others. Humanitarian parole (CHNV) was revoked
-  for hundreds of thousands of people. **[VERIFY]**
-- **Immigration judges** fired by the dozens while the backlog stood at more than 3 million
-  cases. Military lawyers were assigned as temporary judges. **[VERIFY]**
-- **Birthright citizenship** was challenged by executive order, and the Supreme Court struck the order
-  down 6–3 (*Trump v. Barbara*, June 30, 2026) (Ch. 31).
-
-### Money and detention
-
-- **The 2025 reconciliation law** provided roughly $170 billion for immigration enforcement and
-  border, including about $45 billion for detention and funding for 10,000 more ICE officers.
-  **[VERIFY]**
-- **Detention reached record levels,** about 71,000 people in Jan. 2026, in new facilities including the
-  Florida Everglades site ("Alligator Alcatraz") and a tent camp at Fort Bliss **[VERIFY]**.
-- **Deaths in ICE custody hit a record:** 37 in fiscal 2026 by one review
-  ([Migration Policy Institute](https://www.migrationpolicy.org/journal/policy-beat/ice-mandatory-detention-deaths);
-  [U.S. News](https://www.usnews.com/news/national-news/articles/2026-08-13/tracking-the-record-high-deaths-in-ice-custody))
-  **[VERIFY]**.
-- **Congress's first answer was small.** The 2026 homeland security spending law set aside $20 million for
-  body cameras but didn't require agents to wear them; bipartisan proposals to ban masks and require
-  identification haven't passed ([CRS](https://www.congress.gov/crs-product/R48705)) **[VERIFY]**.
-- **Hiring surge.** ICE recruited with large bonuses, lifted age limits, and shortened training.
-  **[VERIFY]**
-
-### Data
-
-- **IRS–ICE data-sharing agreement** (Apr. 2025). The acting IRS commissioner resigned over it.
-  Medicaid data was also shared with ICE. **[VERIFY: litigation status]**
-
-### Oversight offices (5.4)
-
-- **CRCL, the Detention Ombudsman, and the CIS Ombudsman** were gutted by reductions in force in
-  Mar. 2025. **[VERIFY: litigation]**
-
-### FEMA (5.20)
-
-- The President said he wanted to "phase out" FEMA, and a FEMA Review Council was created.
-  **[VERIFY]**
-- The BRIC disaster-mitigation program was canceled (Apr. 2025). **[VERIFY: court order]**
-- **Texas Hill Country floods (July 2025).** More than 130 people died. Reports followed of FEMA
-  delays, including a new rule that the Secretary personally approve expenses over $100,000.
-  **[VERIFY]**
-- FEMA staff cut. Employees who signed a public letter of dissent were placed on leave.
-  Leadership turned over repeatedly. **[VERIFY]**
-- **The FEMA Review Council's final report** (May 7, 2026) proposed cutting the minimum federal share of
-  disaster costs from 75% to 50%, handing public assistance to the states, and moving flood insurance
-  toward private insurers; most of it needs Congress
-  ([DHS](https://www.dhs.gov/sites/default/files/2026-05/26_0507_fema%20review%20council_final%20report.pdf);
-  [ICMA](https://www.icma.org/articles/article/fema-review-council-releases-final-report-what-local-governments-need-know)).
-
-### CISA (5.21)
-
-- The workforce was cut by roughly a third. Election-security work was halted and funding for
-  the election information-sharing center was cut. **[VERIFY]**
-- The Cybersecurity Information Sharing Act of 2015 lapsed in Oct. 2025. **[VERIFY: status]**
-
-### Other
-
-- **TSA** collective bargaining was ended (Mar. 2025). **[VERIFY: litigation]**
-- **Coast Guard** Commandant removed (Jan. 2025). **[VERIFY]**
-- **H-1B:** a $100,000 fee on new petitions (Sept. 2025). **[VERIFY]**
-
-### Scorecard: carried out vs. ignored
-
-| Carried out | Ignored, or the opposite was done |
-|---|---|
-| **Border enforcement** (pp. 139–152): crossings at historic lows | **"Enforces U.S. immigration laws impartially"** (p. 134): racial-profiling stops allowed; citizens detained |
-| **Sensitive zones rescinded; arrests "anywhere"** (pp. 142, 152): done | **Detention standards that "focus on meeting human needs"** (p. 148): record deaths in custody |
-| **100,000 detention beds** (p. 140): record detention, funded by the 2025 law | **Answer Congress** (p. 138): Members blocked from detention facilities, one charged |
-| **Watchdog offices gutted** (pp. 161–166): done | **Hire more immigration judges** (p. 167): judges fired by the dozens |
-| **Disaster costs shifted to states** (p. 153): proposed by the Review Council | **Publish border data without political review** (p. 139) **[VERIFY]** |
-
-**The pattern again: took the power, dropped the limits.** The department took the power to arrest anyone,
-anywhere, masked, and to deport without a hearing, while dropping every limit on how it treats people: the
-lawyers, the ombudsmen, the civil rights office, the courts' orders, and Congress's right to look inside.
-What the chapter never mentioned, how agents treat the public, became the department's defining issue.
-
----
-
-## 3. Project 2029 response
-
-**What is Homeland Security for?** Keeping Americans safe at home: answering when disaster strikes,
-rescuing people at sea, screening travelers, defending the power grid and water systems from hackers,
-stopping drugs at the ports, guarding the border, and, in Project 2025's own words, enforcing immigration
-law "impartially" (p. 134). These are separate jobs, each one vital, and each one done best by people
-focused on it. Every one of them serves the public, citizen and visitor alike, under the law.
+Keeping Americans safe at home: answering when disaster strikes, rescuing people at sea, screening
+travelers, defending the power grid and water systems from hackers, stopping drugs at the ports,
+guarding the border, and, in Project 2025's own words, enforcing immigration law "impartially" (p.
+134). These are separate jobs, each one vital, and each one done best by people focused on it. Every
+one of them serves the public, citizen and visitor alike, under the law.
 
 **The federal government pays for disasters.** The federal government is, in effect, a compact among the
 states. When that compact starts to feel onerous, or only the "bad" side of the partnership feels real,
@@ -326,7 +103,7 @@ for everyone; and a government that never kills except to protect a life.**
 
 1. **Small, focused, and answerable to Congress** (THEMES.md #6). Every agency that leaves DHS gets:
    - **Its own mission, set in law by Congress.** With a Mission Scorecard that Congress writes
-     (`standalone-mission-accountability.md`).
+     ([the mission-accountability paper](standalone-mission-accountability.md)).
    - **Its own budget.** A separate appropriation. The President proposes, Congress decides,
      and **no one moves money between agencies** without a vote. Transfer authority is capped at
      a small percentage and requires approval by the Appropriations Committees.
@@ -338,10 +115,10 @@ for everyone; and a government that never kills except to protect a life.**
      yearly review. Existing ones are converted back into annual appropriations.
 2. **Enforce the law impartially** (agrees with p. 134). The same rules for every person, in every
    neighborhood, of every appearance.
-3. **Due process for everyone.** No one is removed, imprisoned abroad, or detained as an "enemy" without a
-   hearing.
-4. **Officers who can be identified and held to account.** A name or badge number, a body camera, and the
-   same right to sue that applies to local police.
+3. **Due process for everyone.** No one is removed, imprisoned abroad, or detained as an "enemy"
+   without a hearing.
+4. **Officers who can be identified and held to account.** A name or badge number, a body camera,
+   and the same right to sue that applies to local police.
 5. **The government doesn't kill, except to protect a life.**
 6. **We pick each other up** (THEMES.md #19). The federal government pays for disasters, fast, with no
    thresholds, no red tape, and no buts, from money nobody else can raid.
@@ -350,8 +127,8 @@ for everyone; and a government that never kills except to protect a life.**
 9. **Good and fast, not cheap** (THEMES.md #2). Decisions in months, not years.
 
 **Why this matters at the kitchen table.**
-- **When the storm hits your town,** the whole country shows up: help arrives fast, without forms to fight
-  or thresholds to meet, and the money for it can't be moved to another agency.
+- **When the storm hits your town,** the whole country shows up: help arrives fast, without forms to
+  fight or thresholds to meet, and the money for it can't be moved to another agency.
 - **Your neighbor, your coworker, or you,** if you look or sound like an immigrant: stopped only for a
   reason, never for your accent, your job, or your skin.
 - **Your family's safety,** from officers who can be identified and must answer for what they do.
@@ -373,10 +150,11 @@ While Congress writes the breakup, a reform President uses existing authority to
 ### B. Repair the damage already done
 
 **Immigration enforcement: a house cleaning before anything else.** ICE can't simply be moved or
-renamed. People have died in its operations and in its custody, and U.S. citizens have been detained. Its officers have worn masks so no one could say who did
-what. **Before any new agency is built, the old one is cleaned out, and the record is preserved
-for prosecutors.** Moving it into the Justice Department would put the agency under
-investigation in the same house as its prosecutors, so it stands alone.
+renamed. People have died in its operations and in its custody, and U.S. citizens have been
+detained. Its officers have worn masks so no one could say who did what. **Before any new agency is
+built, the old one is cleaned out, and the record is preserved for prosecutors.** Moving it into the
+Justice Department would put the agency under investigation in the same house as its prosecutors, so
+it stands alone.
 
 **The precedent:** after the Good Friday Agreement, Northern Ireland didn't reform the Royal
 Ulster Constabulary in place. An independent commission (Patten, 1999) replaced it with a new
@@ -393,7 +171,7 @@ closely overseen police services in Europe. **[VERIFY]**
    pending investigation.
 8. **Investigate and prosecute, bottom-up.** Every death, serious injury, and wrongful detention
    of a citizen since Jan. 2025 is investigated by the prosecution branch
-   (`standalone-prosecution-branch.md`), from the officer up the chain to whoever gave the
+   ([Ch. 3.1](standalone-prosecution-branch.md)), from the officer up the chain to whoever gave the
    orders. **States may prosecute too** (item 13).
 
 **The lookback reaches every level of the command structure**, with responsibility ranked:
@@ -403,7 +181,7 @@ closely overseen police services in Europe. **[VERIFY]**
   transfer, or an investigation closed without cause is prosecuted as obstruction. Charges reach
   supervisors and officials who knew and helped hide it, at every level.
 
-The investigation still starts at the bottom and works up (Ch. 4), because that's how the
+The investigation still starts at the bottom and works up ([Ch. 4](04-defense.md)), because that's how the
 evidence is built. But no level is exempt.
 
 9. **Bring back the wrongly removed** for the hearing they were denied.
@@ -421,7 +199,7 @@ does *every* one of its jobs well and fast. When one job suffers, Congress split
 it does well keeps getting done and a focused agency takes the other. We measure well and we
 measure fast, never cheap. The act makes this a standing duty: Congress reviews the structure of
 every multi-mission agency on its raw data, as part of oversight
-(`standalone-mission-accountability.md`, "Structural review").
+([the mission-accountability paper](standalone-mission-accountability.md), "Structural review").
 
 **The splits below are our recommendation, made on public evidence** (`research/ch05-studies.md`).
 Much of that evidence is published by the agencies themselves, which is part of the problem.
@@ -475,14 +253,14 @@ masks, body cameras, or use of force, and in 2025–26 they defined the departme
     - **A scorecard Congress writes**, with integrity measures: wrongful detentions of citizens,
       deaths in custody, use of force, and court-order compliance.
 
-**Hole 3: No law limiting when a federal officer may kill.** The Justice Department's policy can be changed
-by the next Attorney General, and federal officers claim immunity from state prosecution.
+**Hole 3: No law limiting when a federal officer may kill.** The Justice Department's policy can be
+changed by the next Attorney General, and federal officers claim immunity from state prosecution.
 
-12. **The deadly-force standard, in law.** No federal officer may use deadly force except to protect someone from an
-    imminent threat of death or serious injury. The only other exception is a member of the armed
-    forces acting under the law of war. The Justice Department's own policy already says this
-    **[VERIFY: DOJ deadly-force policy, 2022 update]**. Policy can be changed by the next Attorney
-    General. Make it law.
+12. **The deadly-force standard, in law.** No federal officer may use deadly force except to protect
+    someone from an imminent threat of death or serious injury. The only other exception is a member
+    of the armed forces acting under the law of war. The Justice Department's own policy already
+    says this **[VERIFY: DOJ deadly-force policy, 2022 update]**. Policy can be changed by the next
+    Attorney General. Make it law.
 
 13. **States may prosecute.** When a federal officer kills someone, the state where it happened can
     bring charges. Today, federal officers can claim "Supremacy Clause immunity" from state
@@ -506,23 +284,24 @@ hearing. These repairs stand on their own:
 17. **A data firewall:** tax, health, and voter registration data aren't available for
     immigration enforcement without a court order.
 
-**Hole 5: Disaster help tied up in thresholds, cost shares, and red tape.** Today a disaster must cross a
-damage threshold before federal aid flows, states and towns must pay a share at the moment they can least
-afford it, and survivors fight paperwork for months. Project 2025 (p. 153) and the 2026 Review Council
-would make it worse, cutting the federal share and handing the work to the states.
+**Hole 5: Disaster help tied up in thresholds, cost shares, and red tape.** Today a disaster must
+cross a damage threshold before federal aid flows, states and towns must pay a share at the moment
+they can least afford it, and survivors fight paperwork for months. Project 2025 (p. 153) and the
+2026 Review Council would make it worse, cutting the federal share and handing the work to the states.
 
-18. **The federal government pays for disasters.** When disaster strikes, the federal government pays the
-    cost of response and recovery, for the town, the state, and the family: no damage thresholds, no
-    cost-share haggling, and no buts. Survivors apply once, by phone, online, or in person, and are
-    helped on the first call (THEMES.md #14); no means-test paperwork stands between a family and a roof.
-    States and towns run the response, with federal money behind them. Mitigation that keeps the next
-    disaster smaller is paid for the same way. Rejects 5.20 and the Review Council's cost shift.
+18. **The federal government pays for disasters.** When disaster strikes, the federal government
+    pays the cost of response and recovery, for the town, the state, and the family: no damage
+    thresholds, no cost-share haggling, and no buts. Survivors apply once, by phone, online, or in
+    person, and are helped on the first call (THEMES.md #14); no means-test paperwork stands between
+    a family and a roof. States and towns run the response, with federal money behind them.
+    Mitigation that keeps the next disaster smaller is paid for the same way. Rejects 5.20 and the
+    Review Council's cost shift.
     - **Grants to replace what was lost; loans to build back better.** A grant gets people back on their
-      feet: the home, the school, the road, the shop, as they were. Anyone who wants to build back better
-      gets a low-cost loan, encouraged and paid back. Disasters open doors: after the Great Chicago Fire of
-      1871, and the fire of 1874, Chicago rebuilt in brick and stone under new fire codes, and within a
-      generation it was raising the world's first skyscrapers **[VERIFY]**. Those better ideas were
-      possible only because of the disaster.
+      feet: the home, the school, the road, the shop, as they were. Anyone who wants to build back
+      better gets a low-cost loan, encouraged and paid back. Disasters open doors: after the Great
+      Chicago Fire of 1871, and the fire of 1874, Chicago rebuilt in brick and stone under new fire
+      codes, and within a generation it was raising the world's first skyscrapers **[VERIFY]**.
+      Those better ideas were possible only because of the disaster.
     - *Legal questions to plan for:* This changes the Stafford Act's cost-share and declaration rules
       (42 U.S.C. §§ 5170, 5191) **[VERIFY]**; Congress sets the standing disaster fund so it refills
       automatically and never waits on a supplemental.
@@ -543,17 +322,17 @@ would make it worse, cutting the federal share and handing the work to the state
 
 ### E. Move forward: safe at home, and a system that makes Americans
 
-**The goal: every disaster answered fast, every border and port secure, every person treated the same under
-the law, and an immigration system that decides in months and makes citizens.** Each agency's Mission
-Scorecard measures it every year (item 12).
+**The goal: every disaster answered fast, every border and port secure, every person treated the
+same under the law, and an immigration system that decides in months and makes citizens.** Each
+agency's Mission Scorecard measures it every year (item 12).
 
 > **The story: when FEMA worked.** In the early 1990s, FEMA was a byword for failure; after Hurricane
-> Andrew, Congress considered abolishing it. A new director, an emergency manager rather than a political
-> appointee, was given a seat at the Cabinet table, a direct line to the President, and a focus on
-> preparing before disasters instead of only paying after. Within a few years FEMA was among the most
-> admired agencies in government, through the Midwest floods and the Northridge earthquake. After 2003 it
-> was folded into DHS, and two years later came Katrina **[VERIFY]**. The same agency, focused or buried,
-> made the difference.
+> Andrew, Congress considered abolishing it. A new director, an emergency manager rather than a
+> political appointee, was given a seat at the Cabinet table, a direct line to the President, and a
+> focus on preparing before disasters instead of only paying after. Within a few years FEMA was
+> among the most admired agencies in government, through the Midwest floods and the Northridge
+> earthquake. After 2003 it was folded into DHS, and two years later came Katrina **[VERIFY]**. The
+> same agency, focused or buried, made the difference.
 
 **What works:**
 
@@ -602,10 +381,10 @@ plainly where their path leads:
   life here. An immigrant may decide to leave. Moving to the citizenship track is allowed under
   clear rules: time in status, a clean record, and the same civics and English standards as
   everyone else. It's never a back door, and it's never a trap.
-- **Fast and effective.** Every person gets a decision in months, not years (item 5). A clear category is worthless if people wait a decade to learn which one
-  they're in.
+- **Fast and effective.** Every person gets a decision in months, not years (item 5). A clear
+  category is worthless if people wait a decade to learn which one they're in.
 - **No quotas set for show.** Numbers follow from the reform, set by Congress in law, not from a
-  number one President can raise or zero out. (This replaces any "refugee floor"; see Ch. 6.)
+  number one President can raise or zero out. (This replaces any "refugee floor"; see [Ch. 6](06-state.md).)
 - Project 2029 sets out the distinctions. Congress writes the details.
 
 3. **Turn enforcement around: punish the employers.** The jobs are the draw. Undocumented workers
@@ -680,30 +459,3 @@ With each agency standing on its own, each one can be built to do its job **good
     - immigration enforcement: wrongful detentions of citizens, deaths in custody, use of force, and
       court-order compliance;
     - CISA: attacks on water, power, and telecom systems stopped and reported.
-
----
-
-## 4. Decisions
-
-- **Decided (Dec. 2026):**
-  - Secret Service splits: a standalone protective service, and financial crimes to Treasury.
-  - CBP splits: Customs to Treasury, Border Patrol standalone.
-  - ICE gets a house cleaning, then a new standalone agency, not in DOJ.
-  - Congress takes up full immigration reform, starting with the undocumented already here.
-    Enforcement turns to employers. Skilled immigrants get green cards, not temporary visas.
-  - States may prosecute federal officers. Deadly force is allowed only to protect someone from
-    imminent harm, or by the military under the law of war.
-  - The criminal lookback reaches every level of the command structure. Following an illegal
-    order is bad, giving one is worse, and covering up for either is worst.
-  - Ports of entry stay with Customs, as they historically were. Border Patrol patrols the border.
-  - "Follow the data" is the standing rule Congress applies on raw data, not a one-time call by
-    Project 2029.
-- **Decided: what Homeland Security is for.** Keeping Americans safe at home, through separate, focused
-  agencies, enforcing the law impartially (p. 134).
-- **Decided: the kitchen-table test** (THEMES.md #0). Dropped in the Dec. 2026 pass: the guard rails on
-  agency lawyers and career lines of succession (insider fights, covered generally by THEMES.md #17 and
-  Ch. 1, item 14).
-
-- **Decided: the federal government pays for disasters** (user's framing; item 18; THEMES.md #19). The
-  Union is a compact among the states, and we pick each other up: no thresholds, no cost shares, no red
-  tape, and no buts.

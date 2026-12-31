@@ -2,7 +2,8 @@
 
 *Responds to: Mandate for Leadership 2025, Chapter 1, "White House Office," by Rick Dearborn, a
 former White House deputy chief of staff, pp. 23–42. The analysis of what Project 2025 proposed and
-what happened in 2025–26 is in [the companion file](p2025/01-white-house-office.md).*
+what happened in 2025–26 is in [the companion file](p2025/01-white-house-office.md). How we got
+here is in [the decisions file](decisions/01-white-house-office.md).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced (review pass, Dec. 29,
 > 2026):** every claim carries a source; the [VERIFY] tags are cleared. In the new layout (STYLE.md
@@ -70,19 +71,10 @@ Supreme Court held that a President's instructions "cannot change the nature of 
 legalize an act which without those instructions would have been a plain trespass"
 ([*Little v. Barreme*](https://www.law.cornell.edu/supremecourt/text/6/170), 1804).
 
-Even a President who doesn't like a program has to carry it out. Richard Nixon proposed the EPA
-himself in 1970
-([American Presidency Project](https://www.presidency.ucsb.edu/documents/message-the-congress-transmitting-reorganization-plan-3-1970-environmental-protection)).
-But when Congress passed the Clean Water Act in 1972, he vetoed it over its "unconscionable $24
-billion price tag," and promised to "put the brakes on budget-wrecking expenditures as much as
-possible"
-([American Presidency Project](https://www.presidency.ucsb.edu/documents/veto-the-federal-water-pollution-control-act-amendments-1972)).
-Congress overrode him within two days, 52–12 in the Senate and 247–23 in the House
-([U.S. Senate](https://www.senate.gov/legislative/vetoes/NixonR.htm)). He then ordered billions of
-the money withheld, and the Supreme Court said it had to go out: "Both must be allotted"
-([*Train v. City of New York*](https://www.law.cornell.edu/supremecourt/text/420/35), 1975). By then
-Congress had passed the Impoundment Control Act, so that no President could do it again
-([88 Stat. 297](https://www.govinfo.gov/link/statute/88/297)).
+Even a President who doesn't like a program has to carry it out. Richard Nixon vetoed the Clean
+Water Act in 1972, Congress overrode him, and when he withheld the money anyway, the Supreme Court
+ordered it paid out ([*Train v. City of New York*](https://www.law.cornell.edu/supremecourt/text/420/35),
+1975; the full story is in [Ch. 2](02-executive-office-of-the-president.md)).
 
 Pushing the experts out is also bad management. Federal programs run by political appointees get
 "systematically lower" performance ratings than programs run by career managers, who bring more
@@ -136,10 +128,10 @@ only by Congress's choice, and a President under the same law as everyone else.*
    and only until Congress can meet.
 3. **Congress chooses the wars** ([Ch. 4](04-defense.md)). The President carries them out.
 4. **No one above the law,** including the President (the fourth-branch constitutional amendment,
-   [Ch. 3A](standalone-prosecution-branch.md)).
+   [Ch. 3.1](standalone-prosecution-branch.md)).
 5. **Prosecutors don't answer to the President at all.** Federal prosecution moves to the fourth
    branch, led by an elected, nonpartisan Attorney General
-   ([Ch. 3A](standalone-prosecution-branch.md); [Ch. 17](17-justice.md)).
+   ([Ch. 3.1](standalone-prosecution-branch.md); [Ch. 17](17-justice.md)).
 6. **The President works for the public, not for their businesses.**
 7. **Experts, not loyalists,** run the agencies that serve families
    ([Ch. 3](03-central-personnel-agencies.md)).
@@ -187,7 +179,7 @@ evidence. A law barring a President from directing prosecutions is likely unenfo
 President personally.
 
 4. **No presidential immunity, in the fourth-branch constitutional amendment.** The fourth branch for
-   justice ([Ch. 3A](standalone-prosecution-branch.md); [Ch. 17](17-justice.md)) states that the
+   justice ([Ch. 3.1](standalone-prosecution-branch.md); [Ch. 17](17-justice.md)) states that the
    President, Vice President, and all federal officers are not immune from criminal prosecution for
    acts taken in office, and that official acts may be used as evidence. It folds in the immunity
    amendment introduced in the House in July 2024
@@ -216,7 +208,7 @@ President personally.
    pardon is valid only if, within 60 days, the person who accepts it gives a full, sworn, public
    account of the crimes it covers and **everyone involved** in them. Leave anything out, or answer
    "I do not recall," and the pardon is void and the case goes to court
-   ([Ch. 3A](standalone-prosecution-branch.md), Section 5). State crimes can't be pardoned by a
+   ([Ch. 3.1](standalone-prosecution-branch.md), Section 5). State crimes can't be pardoned by a
    President, so state attorneys general are an independent path.
 10. **Supreme Court accountability, aimed at conduct, not rulings.** The Justices follow the same ethics
     law as every other public servant, with mandatory recusal: no special code for Justices or for
@@ -264,7 +256,7 @@ Supreme Court struck the tariffs down on Feb. 20, 2026 ([Ch. 26](26-trade.md)).
     keeps a log of White House contacts and shares it with the inspector general, who reports improper
     ones to the Judiciary Committees;
     [Senate sponsor outline](https://www.schiff.senate.gov/wp-content/uploads/2025/09/PODA-119th-Outline.pdf)). The lasting fix is the fourth branch
-    ([Ch. 3A](standalone-prosecution-branch.md)).
+    ([Ch. 3.1](standalone-prosecution-branch.md)).
 14. **No acting officials around the law.** Close the loopholes that let a President install unconfirmed
     "acting" or "interim" officials indefinitely, including U.S. Attorneys; actions taken by unlawfully
     serving officials are void. The 2025 indictments of critics were thrown out for exactly this reason.
@@ -311,7 +303,7 @@ release it, commissioners fired despite the law protecting them.
 
 | Proposal | What it does | Model / precedent |
 |---|---|---|
-| **Fourth-branch constitutional amendment** | No immunity for the President or any officer; official acts usable as evidence. | [Ch. 3A](standalone-prosecution-branch.md) |
+| **Fourth-branch constitutional amendment** | No immunity for the President or any officer; official acts usable as evidence. | [Ch. 3.1](standalone-prosecution-branch.md) |
 | **Emergencies end when Congress can act** | 30-day expiry unless Congress extends; never for taxes, tariffs, spending, or war; sanctions go to Congress within a set time. | ARTICLE ONE Act (H.R. 3988, 118th Cong.); National Emergencies Act (1976) |
 | **Congress chooses the wars** | 20-day limit; funding cut off for unauthorized hostilities. | National Security Powers Act ([Ch. 4](04-defense.md)) |
 | **Justice Department independence** | Contacts policy in law; logs; no directing cases against named people. | Protecting Our Democracy Act (S. 2838, 119th Cong.), contacts-log title |
@@ -369,39 +361,3 @@ measures it every year (item 5).
    - acting officials serving without confirmation, and for how long;
    - political appointees, and payments from anyone with business before the government to the
      President's family or businesses.
-
----
-
-## Decisions
-
-- **Decided: what the White House is for.** Executing the laws; immediate power only in an immediate
-  emergency; wars only as Congress chooses; presidential power pared back (THEMES.md #16).
-- **Decided: the kitchen-table test cuts insider fights** (THEMES.md #0). Dropped in the Dec. 2026 pass:
-  security-clearance due process and review of revocations; press-pool and briefing-room access;
-  National Security Council staffing and process rules; Hatch Act enforcement; the White House
-  Counsel's duty; and disclosure of outside "personnel pipelines." Press freedom is covered in
-  [Ch. 8](08-media-agencies.md) and [Ch. 28](28-fcc.md).
-- **Decided: the written law wins** (THEMES.md #17). No executive order overrules a law; a made-up legal
-  argument is no defense.
-- **Decided: no presidential immunity, in the fourth-branch constitutional amendment;** the
-  full-disclosure pardon; one ethics law for everyone, Justices included ([Ch. 31](31-courts.md)).
-- **Decided: what the White House is for, in the author's words** (Dec. 29, 2026). The President
-  carries out the country's objectives; Congress sets them and oversees; Congress builds the
-  agencies and the President maintains them; the experts work out the details; Congress chooses the
-  wars. Backed by Federalist Nos. 69, 72 and 77, Washington, Jefferson and Madison, *Little v.
-  Barreme*, Nixon and the Clean Water Act, and political science research.
-- **Decided in the review pass (Dec. 29, 2026):** sanctions emergencies are handled separately
-  and go to Congress within a set time, then face the President's review (item 2); tension between
-  the branches is healthy, silence isn't (item 11); the number of political appointees is Congress's
-  to set, with the spoils-system history (item 16); GAO's Office of Mission Accountability publishes
-  the Presidential Power Scorecard; "this Administration," not "the last presidency."
-- **Decided: prosecutors don't answer to the President** (principle 5): federal prosecution moves to
-  the fourth branch ([Ch. 3A](standalone-prosecution-branch.md)).
-- **Decided: a policy document built for lawmakers and their staff,** with our own working titles
-  for bills and existing bills named as models.
-- **Checked: THEMES.md #14** (review pass, Dec. 29, 2026). The White House runs no service the public
-  calls for help; "answer anyone who calls" lives in each agency's chapter and in
-  [Ch. 3](03-central-personnel-agencies.md), item 5.
-- **Corrected in the review pass (Dec. 29, 2026):** the No Kings Act is S. 4973, not S. 4979; the House
-  immunity amendment was introduced in July 2024, not August; the two-term tradition was broken once,
-  by Franklin Roosevelt, which is why the 22nd Amendment exists.

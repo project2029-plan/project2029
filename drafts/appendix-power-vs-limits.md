@@ -2,14 +2,15 @@
 
 *Supports the Introduction, section II. Draft tally, Dec. 2026.*
 
-> **Status: DRAFT TALLY.** Classifications and statuses are our judgment from each chapter's §1 and §2.
+> **Status: DRAFT TALLY.** Classifications and statuses are our judgment from each chapter's Project 2025
+> analysis (its §1 and §2, in the companion file linked from each chapter).
 > Every "carried out" and "not done" call needs a primary source in the **[VERIFY]** pass before anything
 > goes out. Anyone can recheck it: the method and every call are below.
 
 ## Method
 
-1. **The universe:** every numbered recommendation in the Project 2025 tables in §1 of Chapters 1–30 of
-   this document (608 entries). Chapter 23's entries summarize two opposing essays (abolish vs. keep
+1. **The universe:** every numbered recommendation in the Project 2025 tables in §1 of the Project 2025
+   analysis for Chapters 1–30 of this document (608 entries). Chapter 23's entries summarize two opposing essays (abolish vs. keep
    the Export-Import Bank); only its one recommendation (abolish) is counted.
 2. **Each recommendation is sorted into one of three groups:**
    - **Gives power:** expands the control of the President or political appointees, or removes a check on
@@ -20,7 +21,7 @@
      from the government, accountability for officials.
    - **Policy direction:** everything else (tax rates, drilling, school rules, and so on). Not counted.
 3. **Each counted recommendation is marked** carried out, partly, not done (or the opposite was done), or
-   not tracked, using the chapter's §2 ("What happened, 2025–26").
+   not tracked, using §2 of the chapter's Project 2025 analysis ("What happened, 2025–26").
 4. **The score** counts only recommendations whose status is known. Carried out = 1, partly = ½.
 
 ## Results
@@ -80,7 +81,7 @@
 | 5.10 | Mass-migration emergency power. The Secretary could expel people and "waive all legal requirements of Title 8"… | Partly | asylum suspended as invasion |
 | 5.11 | Grant conditions. States and cities get DHS grants only if they honor all detainers, use E-Verify across all o… | Partly |  |
 | 5.12 | Treasury gives DHS "all tax information of illegal aliens." | Carried out | IRS-ICE data |
-| 5.13 | DoD uses "military personnel and hardware to prevent illegal crossings." (Ch. 4 response.) | Carried out |  |
+| 5.13 | DoD uses "military personnel and hardware to prevent illegal crossings." ([Ch. 4](04-defense.md) response.) | Carried out |  |
 | 5.14 | Retrain USCIS staff on fraud detection "rather than speed in processing." Pause intake when backlogs grow. Any… | Partly |  |
 | 5.16 | Restore a USCIS denaturalization unit. USCIS "will not honor court decisions" where it decides no jurisdiction… | Partly |  |
 | 6.1 | Install nominees before the Senate confirms them. Place appointees "directly into those roles, pending confirm… | Partly |  |

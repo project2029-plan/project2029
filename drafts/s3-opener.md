@@ -104,7 +104,7 @@ on investment, not on the end state of healthy people. Insurers on the federal m
 in-network claims in 2024 ([KFF](https://www.kff.org/private-insurance/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/)).
 We don't want repeat customers in our health care, and we don't want a claim denied because a mid-level
 manager needs a bonus, or a CEO needs a third yacht. I could go on, but you'll find the details in
-Ch. 14.
+[Ch. 14](14-hhs.md).
 
 ## Keep the promise
 
@@ -122,14 +122,14 @@ focus on the mission. Second, measure progress. Third, be accountable. Everythin
 
 | Chapter | The mission | The finish line |
 |---|---|---|
-| 10. Agriculture | Food on every table, and a fair living for the people who grow it | No one hungry; farmers keep more of the food dollar |
-| 11. Education | No child leaves high school asking "now what?" | Every 12th grader has an intended profession and two years of real training toward it |
-| 12. Energy | Renewables first, and solar most of all | Most power from the sun; every family's energy bill falling every year |
-| 13. EPA | You break it, you fix it, and you pay for the harm | No one profits from harming someone else's health; every lead pipe out |
-| 14. HHS | Care you can count on, at a price you can pay, from science you can trust | Everyone covered, free when you need care; life expectancy equal to our peers' |
-| 15. HUD | Build homes where housing works, and make sure nobody sleeps outside | Homelessness at zero; a first home within reach by 30 |
-| 16. Interior | Public lands stay public and are handed on in better shape | Every listed species on a path to recovery; every promise to tribes kept |
-| 17. Justice | Justice no President can subvert; every law enforced, against whoever breaks it | Every serious crime solved; the same law for everyone |
-| 18. Labor | The people who create the wealth share in it, come home safe, and have time for their families | A pension for every worker; everyone home safe |
-| 19. Transportation | Everyone gets where they need to go, safely and affordably, without owning a car | No one dies on the road |
-| 20. Veterans Affairs | The promise kept in full, for life, and the veteran never has to prove it | No veteran lost to suicide or homeless |
+| [10. Agriculture](10-agriculture.md) | Food on every table, and a fair living for the people who grow it | No one hungry; farmers keep more of the food dollar |
+| [11. Education](11-education.md) | No child leaves high school asking "now what?" | Every 12th grader has an intended profession and two years of real training toward it |
+| [12. Energy](12-energy.md) | Renewables first, and solar most of all | Most power from the sun; every family's energy bill falling every year |
+| [13. EPA](13-epa.md) | You break it, you fix it, and you pay for the harm | No one profits from harming someone else's health; every lead pipe out |
+| [14. HHS](14-hhs.md) | Care you can count on, at a price you can pay, from science you can trust | Everyone covered, free when you need care; life expectancy equal to our peers' |
+| [15. HUD](15-hud.md) | Build homes where housing works, and make sure nobody sleeps outside | Homelessness at zero; a first home within reach by 30 |
+| [16. Interior](16-interior.md) | Public lands stay public and are handed on in better shape | Every listed species on a path to recovery; every promise to tribes kept |
+| [17. Justice](17-justice.md) | Justice no President can subvert; every law enforced, against whoever breaks it | Every serious crime solved; the same law for everyone |
+| [18. Labor](18-labor.md) | The people who create the wealth share in it, come home safe, and have time for their families | A pension for every worker; everyone home safe |
+| [19. Transportation](19-transportation.md) | Everyone gets where they need to go, safely and affordably, without owning a car | No one dies on the road |
+| [20. Veterans Affairs](20-veterans-affairs.md) | The promise kept in full, for life, and the veteran never has to prove it | No veteran lost to suicide or homeless |

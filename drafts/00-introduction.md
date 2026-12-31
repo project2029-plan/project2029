@@ -3,7 +3,7 @@
 *Our opening essay. Answers Mandate for Leadership 2025, Foreword, "A Promise to America" (pp. 1–18).*
 
 > **Status: FIRST DRAFT (Dec. 2026).** Items marked **[VERIFY]** need a primary source before anything
-> goes out. The tally behind section II is in `appendix-power-vs-limits.md`.
+> goes out. The tally behind section II is in [appendix-power-vs-limits.md](appendix-power-vs-limits.md).
 
 ---
 
@@ -16,7 +16,7 @@ wanted to do, and it gave them a clear plan for what to do with their trifecta. 
 the term, every agency had a chapter, every chapter had a list, and every appointee knew which list
 was theirs.
 
-It worked. Read the scorecard at the end of the "What happened" section in any chapter of this document,
+It worked. Read the scorecard at the end of the "What happened" section in any chapter's Project 2025 analysis,
 and you'll see the same thing: the list, carried out, often in the first weeks, often further than the
 list asked.
 
@@ -27,7 +27,7 @@ act ([Congress.gov](https://www.congress.gov/bill/111th-congress/house-bill/1)),
 ([Congress.gov](https://www.congress.gov/bill/111th-congress/house-bill/4173)), and more. But they had
 one signature achievement, health care reform, and no shared plan for the rest. Even that reform was
 hard fought, compromised along the way, and didn't get at the core of the problem, which is why America
-still struggles with health care today (Ch. 14). The majority was spent arguing about what to do with
+still struggles with health care today ([Ch. 14](14-hhs.md)). The majority was spent arguing about what to do with
 it, and it was gone in two years ([House
 History](https://history.house.gov/Institution/Party-Divisions/Party-Divisions/)).
 
@@ -67,14 +67,14 @@ behind it.
 
 The pattern runs through every chapter of this document:
 - The White House took the power to tax imports, to spend or not spend, and to go to war, all of
-  which the Constitution gives Congress, and called each one an emergency (Ch. 1, 2, 4, 26).
+  which the Constitution gives Congress, and called each one an emergency ([Ch. 1](01-white-house-office.md), [2](02-executive-office-of-the-president.md), [4](04-defense.md), [26](26-trade.md)).
 - The budget office took the power to cancel laws Congress passed by not paying for them, and used a
-  shutdown to punish the states led by the other party (Ch. 2).
+  shutdown to punish the states led by the other party ([Ch. 2](02-executive-office-of-the-president.md)).
 - The department whose own chapter promised to enforce immigration law "impartially" (p. 134) detained
-  American citizens and allowed stops based on the color of a person's skin (Ch. 5).
+  American citizens and allowed stops based on the color of a person's skin ([Ch. 5](05-homeland-security.md)).
 - The administration that promised to drain the swamp watched the President take in more than a
   billion dollars from crypto businesses in a single year, while its regulators dropped their crypto
-  cases (Ch. 27;
+  cases ([Ch. 27](27-financial-regulators.md);
   [OPB/AP](https://www.opb.org/article/2026/07/02/trump-filing-shows-he-took-in-about-dollar1-2-billion-from-crypto-businesses-last-year/)).
 
 Every time, the same move: **take the power, drop the limits.** That's not conservatism. It's not any
@@ -130,7 +130,7 @@ found the source, it says so.
 
 **The President is an American like any other, under the law** (THEMES.md #1). No immunity for crimes,
 written into the Constitution, alongside a new, independent branch for justice so no President can point
-the prosecutors at their enemies or wave them away from their friends (Ch. 1, 17). Pardons stay, but a
+the prosecutors at their enemies or wave them away from their friends ([Ch. 1](01-white-house-office.md), [17](17-justice.md)). Pardons stay, but a
 pardon is valid only if the person who takes it tells the whole truth about what they did and who was
 involved, so a pardon exposes instead of hides.
 
@@ -147,7 +147,7 @@ Settled law is settled; if you want it changed, take it to Congress. A legal arg
 result you wanted is no defense when the law comes to be enforced.
 
 And when orders are broken, we investigate the way prosecutors build any case: starting at the
-bottom and working up, until we reach whoever gave the order (Ch. 4, 5).
+bottom and working up, until we reach whoever gave the order ([Ch. 4](04-defense.md), [5](05-homeland-security.md)).
 
 ### 2. A government that works for you
 
@@ -158,7 +158,7 @@ people who get student loans to students. They come from every walk of life and 
 country, and they want one thing: to serve this country in a job they're fit for. If you want your
 government to do something, it won't be done by someone you voted for. It will be done by someone
 whose job it is to carry out the law you asked your member of Congress to pass. The "deep state"
-that resisted in 2017 was following the law and keeping the government on the rails (Ch. 3).
+that resisted in 2017 was following the law and keeping the government on the rails ([Ch. 3](03-central-personnel-agencies.md)).
 
 Hollow it out and there will be more mistakes, more people unreached, more lapses, and more
 disappointment. We don't make government effective by running it like a business and cutting every
@@ -177,14 +177,14 @@ them to change a mission** Congress set (#12).
 The deepest problem Project 2025 exploited is older than 2025. **When money is speech, only the rich are
 heard** (THEMES.md #8). *Citizens United* is among the worst decisions the Supreme Court has ever made,
 alongside *Dred Scott*, and it needs a Constitutional fix the way the Constitution allows: a constitutional amendment, started
-by the states, saying plainly that money is not speech (Ch. 29).
+by the states, saying plainly that money is not speech ([Ch. 29](29-fec.md)).
 
 The same principle runs through the economy. **No kings in the marketplace:** break up the giants that
 control what we see, buy, and pay; a ladder of competition for every necessity; no permanent upper class
-that never pays its share (Ch. 22, 28, 30). **You break it, you fix it, and you pay for the harm**
+that never pays its share ([Ch. 22](22-treasury.md), [28](28-fcc.md), [30](30-ftc.md)). **You break it, you fix it, and you pay for the harm**
 (THEMES.md #11). And the House of Representatives grows until every American can know their
 representative, the way the founders intended, instead of one member for three-quarters of a million
-people (Ch. 29).
+people ([Ch. 29](29-fec.md)).
 
 ### 4. The facts matter again
 
@@ -193,7 +193,7 @@ year** (THEMES.md #7), so voters can judge whether a candidate would be a trustw
 capable leader, not just a likable one. **A truly free press,** owned by the people who report the
 news, not by the people the news is about (#10); and lies sold as news are fraud like any other.
 **Honest numbers:** the jobs report, the climate record, and the border data are reported, never
-managed (Ch. 2, 5).
+managed ([Ch. 2](02-executive-office-of-the-president.md), [5](05-homeland-security.md)).
 
 ### 5. Build the future
 
@@ -201,8 +201,8 @@ managed (Ch. 2, 5).
 the sun and the wind, and the industries of the next century will be built wherever that power is built.
 That should be here, not China. **We aim high:** schools that take every child as far as they can go,
 universities with a mission, real vocational paths, and care for everyone who's sick, with no insurance
-company standing at the door (Ch. 11, 14). **A military ready for the battlefield we face,** not the
-last one (Ch. 4). **Invent here, build here** (Ch. 21).
+company standing at the door ([Ch. 11](11-education.md), [14](14-hhs.md)). **A military ready for the battlefield we face,** not the
+last one ([Ch. 4](04-defense.md)). **Invent here, build here** ([Ch. 21](21-commerce.md)).
 
 ### 6. Stronger together
 
@@ -212,13 +212,13 @@ Civil War. The war made us indivisible, but that doesn't mean it should be painf
 marriage in which we should be greater than the sum of our parts. Every time Massachusetts helps
 Ohio, every time South Dakota meets Wyoming, our country is tied together a little tighter, with
 bonds that make us proud to be Americans. That's why, when disaster strikes, the whole country pays,
-with no thresholds and no buts (Ch. 5).
+with no thresholds and no buts ([Ch. 5](05-homeland-security.md)).
 
 **Common ground is a strength** (#4). Where Project 2025 is right, and it sometimes is, we say so,
 and we build on it. **The ties that bind** reach past our borders: an America whose word is trusted
-again, whose allies stand with it because it stands with them (Ch. 6). And **we want citizens:** an
+again, whose allies stand with it because it stands with them ([Ch. 6](06-state.md)). And **we want citizens:** an
 immigration system that exists to make Americans, with a clear path for everyone who wants to become
-one (Ch. 5).
+one ([Ch. 5](05-homeland-security.md)).
 
 ## VI. Power to the many
 
@@ -232,15 +232,15 @@ seat can judge how those promises were kept.
 **2025 was about power to the few. 2029 is about power to the many:** a path for Americans to find what
 they need in America, and for America to find what it needs in Americans.
 
-The chapters that follow are the plan. Start with the first three, the President (Ch. 1), the purse
-(Ch. 2), and the civil service (Ch. 3), because everything else runs through them. In every chapter,
-read the scorecard first: what Project 2025 promised, what it did, and what it dropped. Then read
+The chapters that follow are the plan. Start with the first three, the President ([Ch. 1](01-white-house-office.md)), the purse
+([Ch. 2](02-executive-office-of-the-president.md)), and the civil service ([Ch. 3](03-central-personnel-agencies.md)), because everything else runs through them. Every chapter links
+to its Project 2025 analysis; read the scorecard there first: what Project 2025 promised, what it did, and what it dropped. Then read
 what we'd do instead, and argue with it. That's what it's for.
 
 ---
 
 ## Open items
 
-- **[VERIFY] the tally** in `appendix-power-vs-limits.md`: every call needs a source, and 41 limits
+- **[VERIFY] the tally** in [appendix-power-vs-limits.md](appendix-power-vs-limits.md): every call needs a source, and 41 limits
   are not yet tracked.
 - **Length:** about 2,700 words, roughly 7 pages. Room to add a story per principle if wanted.

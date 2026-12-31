@@ -29,7 +29,7 @@ but it doesn't yet feel to me like a playbook on the scale of Project 2025, or o
 When I read Project 2025, I was livid, because its stated aim and the obvious end point of the changes
 it called for are in complete opposition. It promised to "halt the centralization of power in the
 federal government" (p. 887). Of the powers it proposed, 85% were taken; of the limits, 17% were
-enacted (`drafts/00-introduction.md`; `drafts/appendix-power-vs-limits.md`).
+enacted ([Introduction](00-introduction.md); [the tally](appendix-power-vs-limits.md)).
 
 The President today holds the largest concentration of power of any President in our history, more
 even than our true war Presidents, Lincoln and Roosevelt, who led in the most trying of times. And they
@@ -49,7 +49,7 @@ What I don't agree with is running away from the plan while campaigning, and the
 one. In July 2024 the candidate said, "I know nothing about Project 2025. I have no idea who is behind
 it" ([ABC News](https://abc7chicago.com/post/donald-trumps-claim-unaware-project-2025-plan-transform-government/15042798/)).
 On his first day in office, he brought back its plan to make career civil servants fireable at will
-(pp. 80–81; Ch. 3).
+(pp. 80–81; [Ch. 3](03-central-personnel-agencies.md)).
 
 That's disingenuous, and it speaks more to the Russian way of government. You are lying to me. You know
 I know you're lying to me. I know you know I know you're lying to me. They have a word for it in
@@ -111,9 +111,9 @@ information is up to us.
 
 If I had to choose, three things come first:
 
-1. **Rein in the presidency** (Ch. 1).
-2. **Deal with artificial intelligence** (Ch. 34).
-3. **Repair our soft power** (Ch. 6, 9, 23, 26).
+1. **Rein in the presidency** ([Ch. 1](01-white-house-office.md)).
+2. **Deal with artificial intelligence** ([Ch. 34](34-artificial-intelligence.md)).
+3. **Repair our soft power** ([Ch. 6](06-state.md), [9](09-usaid.md), [23](23-export-import-bank.md), [26](26-trade.md)).
 
 Winning looks like a government that works for the people first.
 

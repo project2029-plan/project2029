@@ -12,6 +12,7 @@ import re
 import yaml
 
 P2025_DIR = "drafts/p2025"
+DECISIONS_DIR = "drafts/decisions"  # a chapter's decisions: scaffolding, linked from its header
 DEFAULT_STATUS = "incomplete"
 
 # status key -> (label, what it tells the reader)
@@ -70,7 +71,7 @@ def status_for(root, src):
 
 def companion(src):
     """Where a chapter's Project 2025 analysis lives, or None for pages that don't have one."""
-    if not src.startswith("drafts/") or src.startswith(P2025_DIR + "/"):
+    if not src.startswith("drafts/") or src.startswith((P2025_DIR + "/", DECISIONS_DIR + "/")):
         return None
     return f"{P2025_DIR}/{os.path.basename(src)}"
 

@@ -1,7 +1,7 @@
 # Chapter 32 — Project 2025 analysis: Social Security
 
 *Reference for Chapter 32. What Project 2025 said about Social Security, and what happened in
-2025–26. The plan is in `drafts/32-social-security.md`.*
+2025–26. Our plan is in [the chapter](../32-social-security.md).*
 
 ---
 
@@ -30,9 +30,9 @@ are its only mentions:
 ### Where we agree
 
 - **Accurate records** (p. 241). Social Security numbers should never be falsified, and the records
-  that hold them should be protected (Ch. 32, item 14).
+  that hold them should be protected ([Ch. 32](../32-social-security.md), item 14).
 - **Stop improper payments** (THEMES.md #4), by paying the right amount the first time, not by taking
-  whole checks back (Ch. 32, item 1).
+  whole checks back ([Ch. 32](../32-social-security.md), item 1).
 
 ---
 

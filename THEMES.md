@@ -12,13 +12,13 @@ Project 2029 is about fixing what's wrong with this country. Every proposal must
 
 A reform that mostly settles fights between elites (who can search what database, what former
 officials may publish) doesn't make the cut, however good it is on paper. Example: FISA Section 702
-was dropped from Ch. 7 for this reason. When a chapter's subject feels far from daily life
+was dropped from [Ch. 7](drafts/07-intelligence-community.md) for this reason. When a chapter's subject feels far from daily life
 (intelligence, diplomacy), say plainly how it reaches the kitchen table, or leave the item out.
 
 **One pass per chapter (user, 2026-12-24).** The kitchen-table pass is the only pass. Each chapter
 gets everything at once: the kitchen-table test, the current format, the #14 check (answer anyone who
 calls), and the [VERIFY] sourcing. That way every chapter is presented the same way and nothing needs a
-second pass. Ch. 1–6 still owe their #14 check and [VERIFY] sourcing.
+second pass. [Ch. 1](drafts/01-white-house-office.md)–[6](drafts/06-state.md) still owe their #14 check and [VERIFY] sourcing.
 
 ---
 
@@ -129,7 +129,7 @@ being carried out, and have a voice beyond the next election. In each chapter, a
 Accountability is to the **law and the public**, measured independently, never to the
 President's political appointees. Federal service is a protected, well-paid, lifetime career,
 and nobody coasts.
-See `drafts/standalone-mission-accountability.md`.
+See [the mission-accountability paper](drafts/standalone-mission-accountability.md).
 
 ## 6. Small, focused agencies, answerable to Congress
 
@@ -151,7 +151,7 @@ dozens of committees becomes oversight by no one.
   public can't see. A combined agency stays together as long as it does *every* job well and
   fast. When one job falls short, Congress splits it, so the job it does well keeps getting done
   and a focused agency takes the other. This is an ongoing oversight duty, written into law
-  (`standalone-mission-accountability.md`, "Structural review"), not a one-time judgment by
+  ([the mission-accountability paper](drafts/standalone-mission-accountability.md), "Structural review"), not a one-time judgment by
   Project 2029.
 - **Our own research is illustrative, not the test.** Where Project 2029 recommends a split, we
   show the best public evidence (e.g., `research/ch05-studies.md`), much of it published by the
@@ -161,7 +161,7 @@ dozens of committees becomes oversight by no one.
   top of the line on both, its leadership answers for it, up to being fired.
 - In each chapter, ask: is this department too big for Congress to oversee? Could Congress align
   it better as separate budgets?
-- First applied to DHS (Ch. 5). Note that Project 2025 often does the reverse: it scatters the
+- First applied to DHS ([Ch. 5](drafts/05-homeland-security.md)). Note that Project 2025 often does the reverse: it scatters the
   agencies it wants smaller and consolidates the ones it wants stronger.
 
 ## 7. Facts need to matter again: civics in every grade, every year
@@ -177,7 +177,7 @@ only do that if they learned how to judge a leader, not just a friend or neighbo
   the governors check them. Washington pays for the prizes and stays out of the content.
 - Current events come home from school to the dinner table. People can have their opinions, but
   facts need to matter again.
-- First raised in Ch. 6 (State, Hole 1). Full treatment in Ch. 11 (Education).
+- First raised in [Ch. 6](drafts/06-state.md) (State, Hole 1). Full treatment in [Ch. 11](drafts/11-education.md) (Education).
 
 ## 8. The oligarchy: money is speech, so only the rich are heard
 
@@ -197,8 +197,8 @@ our politics. Everyone else gets drowned out.
 - Use the word "oligarchy." It's the user's chosen term and deliberate. Back every use with
   sourced facts about who owns what and who spends what.
 - Look for it in every chapter: who is heard by the agency, who writes the rules, whose money
-  shapes the outcome. Full treatment where it lands most directly: election law (FEC, Ch. 29) and
-  media (FCC, Ch. 28; public broadcasting, Ch. 8).
+  shapes the outcome. Full treatment where it lands most directly: election law (FEC, [Ch. 29](drafts/29-fec.md)) and
+  media (FCC, [Ch. 28](drafts/28-fcc.md); public broadcasting, [Ch. 8](drafts/08-media-agencies.md)).
 
 ## 9. Every claim sourced
 
@@ -217,9 +217,9 @@ themselves (facts need to matter again, #7).
   for buyouts, tax deferral for sellers, and bigger credits for journalist-, community-, and
   nonprofit-owned outlets.
 - **Lies sold as news are fraud, not free speech.** Time-matched corrections, with proof that they
-  worked (Ch. 8, Hole 4).
-- Key chapters: Ch. 8 (media agencies), Ch. 28 (FCC: ownership, platforms), Ch. 30 (FTC:
-  deception, antitrust), Ch. 29 (FEC: who pays for political speech).
+  worked ([Ch. 8](drafts/08-media-agencies.md), Hole 4).
+- Key chapters: [Ch. 8](drafts/08-media-agencies.md) (media agencies), [Ch. 28](drafts/28-fcc.md) (FCC: ownership, platforms), [Ch. 30](drafts/30-ftc.md) (FTC:
+  deception, antitrust), [Ch. 29](drafts/29-fec.md) (FEC: who pays for political speech).
 
 ## 11. You break it, you fix it, and you pay for the harm (externalities)
 
@@ -236,8 +236,8 @@ profit on someone else's health. (User, 2026-12-22.)
   a month, or underway in good faith on an approved plan; otherwise the facility shuts down, and the
   company keeps paying its workers.
 - **The same shape as the press rule (#10):** harm done must be repaired, fast, or the price climbs.
-- Key chapters: Ch. 13 (EPA), and anywhere a business profits by pushing its costs onto others
-  (Ch. 10 farm runoff, Ch. 12 climate, Ch. 18 workplace safety, Ch. 30 FTC).
+- Key chapters: [Ch. 13](drafts/13-epa.md) (EPA), and anywhere a business profits by pushing its costs onto others
+  ([Ch. 10](drafts/10-agriculture.md) farm runoff, [Ch. 12](drafts/12-energy.md) climate, [Ch. 18](drafts/18-labor.md) workplace safety, [Ch. 30](drafts/30-ftc.md) FTC).
 
 ## 12. Presidents keep faith with earlier decisions: no firing to change a mission
 
@@ -252,13 +252,13 @@ it his way, or run it into the ground. (User, 2026-12-23.)
 - **It's ordinary law, not a constitutional amendment.** Congress already writes laws saying whom
   a President may hire and fire: the civil service laws, and they exist for a reason. This one says
   plainly that the leaders of Congress's institutions aren't fired to change the mission.
-- **If the Court strikes it down, Congress changes the Court** (Ch. 31). The Court struck down a
+- **If the Court strikes it down, Congress changes the Court** ([Ch. 31](drafts/31-courts.md)). The Court struck down a
   Senate-consent rule in *Myers v. United States* (1926) and widened the President's removal power in
   *Trump v. Slaughter* (2026). A Court that takes away Congress's power to build lasting institutions
   is putting the government's power in one branch, not three equal ones; changing the Court is
   within Congress's power. The other option, placing institutions under Congress itself, blurs the
   line between the branches and is the last resort.
-- Key chapters: Ch. 24 (Fed), Ch. 27 (financial regulators), Ch. 28 (FCC), Ch. 29 (FEC), Ch. 30 (FTC),
+- Key chapters: [Ch. 24](drafts/24-federal-reserve.md) (Fed), [Ch. 27](drafts/27-financial-regulators.md) (financial regulators), [Ch. 28](drafts/28-fcc.md) (FCC), [Ch. 29](drafts/29-fec.md) (FEC), [Ch. 30](drafts/30-ftc.md) (FTC),
   and every agency whose leaders were fired in 2025–26.
 
 ## 13. Constitutional amendments are for big things only
@@ -268,14 +268,14 @@ amendment**. A constitutional amendment needs two-thirds of both houses and thre
 states, so the project spends that only on big-ticket items. (User, 2026-12-23.)
 - **The project's two constitutional amendments:**
   1. The fourth branch for justice, with no immunity for anyone, including the President
-     (`standalone-prosecution-branch.md`; Ch. 1, Ch. 17).
-  2. **Money is not speech,** closing *Citizens United* (Ch. 29, item 7). *Citizens United* is among the
+     ([Ch. 3.1](drafts/standalone-prosecution-branch.md); [Ch. 1](drafts/01-white-house-office.md), [Ch. 17](drafts/17-justice.md)).
+  2. **Money is not speech,** closing *Citizens United* ([Ch. 29](drafts/29-fec.md), item 7). *Citizens United* is among the
      worst decisions the Court has made, alongside *Dred Scott*. It needs a constitutional fix,
      pursued **through the states** (Article V: 34
      applications call a convention; 38 ratify). After it passes, let the laws on the books work. (User,
      2026-12-24.)
 - **Everything else is done by law.** When the Court blocks a law that keeps the branches equal,
-  the answer is reforming the Court (Ch. 31), not a constitutional amendment.
+  the answer is reforming the Court ([Ch. 31](drafts/31-courts.md)), not a constitutional amendment.
 - **Why money-in-politics is different:** a Court-reform answer still needs Congress to pass the limits,
   and Congress is the beneficiary. Going through the states is the way around it.
 
@@ -289,12 +289,12 @@ Every government agency answers anyone who calls, regardless of need. (User, 202
   aimed at need, like SNAP, stays targeted, not universal. The government checks its own wage and
   tax records and enrolls those who qualify, the way it pays a refund; the family never has to
   prove it. Anyone whose income just changed calls, a person answers, and help starts while the
-  records catch up (Ch. 10, item 16).
+  records catch up ([Ch. 10](drafts/10-agriculture.md), item 16).
 - **Loans get paid back, so anyone may borrow.** A billionaire with an idea for a corner bakery in
   his own town gets the same answer as anyone else.
-- Goes with universal programs elsewhere: one national health plan with no gatekeepers (Ch. 14);
-  never file taxes again (Ch. 22).
-- Key chapters: Ch. 25 (SBA), and every agency that serves the public.
+- Goes with universal programs elsewhere: one national health plan with no gatekeepers ([Ch. 14](drafts/14-hhs.md));
+  never file taxes again ([Ch. 22](drafts/22-treasury.md)).
+- Key chapters: [Ch. 25](drafts/25-small-business-administration.md) (SBA), and every agency that serves the public.
 
 ## 15. Experts chosen for expertise, not party balance
 
@@ -309,80 +309,84 @@ faith, so the design can't rely on it anymore. (User, 2026-12-24.)
 - **Legal questions to plan for:** the President appoints principal officers with the Senate's consent.
   Congress sets qualifications, and peers publish recommendations; the President appoints from the list
   and explains any off-list pick to the Senate. If the Court blocks it, Congress changes the Court
-  (#12; Ch. 31).
+  (#12; [Ch. 31](drafts/31-courts.md)).
 - In drafts, frame it on the record (seats left empty, members removed, one-person commissions) rather
   than as a partisan charge.
 - **Not for judges.** Federal judges are chosen as the Constitution says: the President nominates, and
   the Senate confirms. No peer commissions for judges; that's how the Federalist Society came to pick
-  them. (User, 2026-12-24; Ch. 31.)
-- Applied: Ch. 1 (accountability commission), Ch. 7 (civil liberties board), Ch. 8 (VOA and CPB boards),
-  Ch. 12 (energy and nuclear regulators), Ch. 23 (Ex-Im board), Ch. 27 (SEC, CFTC), Ch. 28 (FCC), Ch. 29 (FEC), Ch. 30 (FTC).
+  them. (User, 2026-12-24; [Ch. 31](drafts/31-courts.md).)
+- Applied: [Ch. 1](drafts/01-white-house-office.md) (accountability commission), [Ch. 7](drafts/07-intelligence-community.md) (civil liberties board), [Ch. 8](drafts/08-media-agencies.md) (VOA and CPB boards),
+  [Ch. 12](drafts/12-energy.md) (energy and nuclear regulators), [Ch. 23](drafts/23-export-import-bank.md) (Ex-Im board), [Ch. 27](drafts/27-financial-regulators.md) (SEC, CFTC), [Ch. 28](drafts/28-fcc.md) (FCC),
+  [Ch. 29](drafts/29-fec.md) (FEC), [Ch. 30](drafts/30-ftc.md) (FTC).
 
 ## 16. The President executes; Congress decides
 
 The executive branch is for executing the laws: making them happen, making sure they're followed as
 Congress intended, and stepping in when an emergency arises that Congress can't convene and debate in
-time. The President uses immediate power only in an immediate emergency, and only until Congress can act.
-As Commander in Chief, the President carries out the wars Congress chooses, not their own. Too much power
-has been concentrated in the presidency, by a deliberate choice of the last presidency, and it needs to be
-pared back, "so that we can all sleep safe in our beds knowing that the president is protecting us from
-external threats, not making his own." (User, 2026-12-24.)
-- Emergencies expire after 30 days unless Congress extends them, and are never used for Congress's powers
-  (taxes and tariffs, spending, war) (Ch. 1, item 11).
-- Congress chooses the wars (Ch. 1, item 12; Ch. 4).
-- Key chapters: Ch. 1 (opening framing), Ch. 2 (the purse), Ch. 4 (war), Ch. 26 (tariffs), Ch. 31 (courts).
+time. The President uses immediate power only in an immediate emergency, and only until Congress can
+act. As Commander in Chief, the President carries out the wars Congress chooses, not their own. Too
+much power has been concentrated in the presidency, by a deliberate choice of the last presidency,
+and it needs to be pared back, "so that we can all sleep safe in our beds knowing that the president
+is protecting us from external threats, not making his own." (User, 2026-12-24.)
+- Emergencies expire after 30 days unless Congress extends them, and are never used for Congress's
+  powers (taxes and tariffs, spending, war) ([Ch. 1](drafts/01-white-house-office.md), item 11).
+- Congress chooses the wars ([Ch. 1](drafts/01-white-house-office.md), item 12; [Ch. 4](drafts/04-defense.md)).
+- Key chapters: [Ch. 1](drafts/01-white-house-office.md) (opening framing), [Ch. 2](drafts/02-executive-office-of-the-president.md) (the purse), [Ch. 4](drafts/04-defense.md) (war), [Ch. 26](drafts/26-trade.md) (tariffs), [Ch. 31](drafts/31-courts.md)
+  (courts).
 
 ## 17. The written law wins; settled law is settled
 
 No executive order or direction ever overrules the written law. Settled law is settled: anyone who wants
 it changed takes it to Congress. A legal argument made up to get the result someone wanted is no defense
 when the time comes for enforcement. (User, 2026-12-24.)
-- **What it removes:** the shield of an executive order, an in-house legal opinion, or an agency memo that
-  contradicts a statute or a settled ruling ("the lawyers said it was fine").
+- **What it removes:** the shield of an executive order, an in-house legal opinion, or an agency
+  memo that contradicts a statute or a settled ruling ("the lawyers said it was fine").
 - **What it keeps:** anyone charged can still argue the law in court (due process). An official facing a
   genuinely open question can ask GAO or a court first and is protected for following the answer.
 - **While a dispute is settled, the law as written governs:** a GAO finding stands, and the money flows,
   until Congress or a court says otherwise.
 - Prospective only (no ex post facto).
-- Applied: Ch. 1 (item 17), Ch. 2 (items 7–8).
+- Applied: [Ch. 1](drafts/01-white-house-office.md) (item 17), [Ch. 2](drafts/02-executive-office-of-the-president.md) (items 7–8).
 
 ### Shutdowns stay the third rail (user, 2026-12-24)
 Funding the government is Congress's job. If Congress can't do it, the government isn't funded and can't
 do its work. Shutdowns hurt everyone, but so does the politics that caused them, and that pain forces
-everyone back on track. No automatic continuing funding; that would invite brinkmanship. A shutdown gives
-the President no new powers: no layoffs, cancellations, or targeting of states during a lapse (Ch. 2,
-item 9).
+everyone back on track. No automatic continuing funding; that would invite brinkmanship. A shutdown
+gives the President no new powers: no layoffs, cancellations, or targeting of states during a lapse
+([Ch. 2](drafts/02-executive-office-of-the-president.md), item 9).
 
 ## 18. Government should be big, deep, and effective
 
 The civil service *is* the government: the "deep state" we were told to fear is the letter carrier, the
 IRS employee who designs the tax form, the scientist who decides which research gets funded, the people
-who get student loans to students. They carry out the laws Congress passes; in 2017 the "deep state" that
-resisted was following the law and keeping the government on the rails. Civil service exams prove fitness
-for the job. Hollowing it out means more mistakes, more people unreached, more lapses. **Government should
-be big. It should be deep. It should be effective.** Not by "running it like a business" and cutting every
-corner, but by learning what works and what doesn't and being open and honest about both: workers report
-up their chains; everyday Americans report back to their elected officials. (User, 2026-12-24.)
+who get student loans to students. They carry out the laws Congress passes; in 2017 the "deep state"
+that resisted was following the law and keeping the government on the rails. Civil service exams
+prove fitness for the job. Hollowing it out means more mistakes, more people unreached, more lapses.
+**Government should be big. It should be deep. It should be effective.** Not by "running it like a
+business" and cutting every corner, but by learning what works and what doesn't and being open and
+honest about both: workers report up their chains; everyday Americans report back to their elected
+officials. (User, 2026-12-24.)
 - Not in conflict with #6: small, *focused* agencies answerable to Congress is about structure; #18 is
   about capacity. Many focused agencies, fully staffed.
-- Applied: Ch. 3 (opening; item 14, "learn what works, out loud"); pairs with #2, #5, #14.
+- Applied: [Ch. 3](drafts/03-central-personnel-agencies.md) (opening; item 14, "learn what works, out loud"); pairs with #2, #5, #14.
 
 ## 19. We pick each other up: the Union is a compact among the states
 
-The federal government is, in effect, a compact among the states. When the compact starts to feel onerous,
-or only its "bad" side feels real, that is how we got to the Civil War. The war made the compact
-"indivisible," but it shouldn't be painful: this is a marriage in which we're greater than the sum of our
-parts, and leaving any part to suffer alone passes up a chance to make us all stronger. "Every time
-Massachusetts helps Ohio, every time South Dakota meets Wyoming, is another opportunity to tie our country
-together tighter with bonds of love that make us all proud to be Americans." (User, 2026-12-24.)
+The federal government is, in effect, a compact among the states. When the compact starts to feel
+onerous, or only its "bad" side feels real, that is how we got to the Civil War. The war made the
+compact "indivisible," but it shouldn't be painful: this is a marriage in which we're greater than
+the sum of our parts, and leaving any part to suffer alone passes up a chance to make us all
+stronger. "Every time Massachusetts helps Ohio, every time South Dakota meets Wyoming, is another
+opportunity to tie our country together tighter with bonds of love that make us all proud to be
+Americans." (User, 2026-12-24.)
 - **The federal government pays for disasters**: no thresholds, no cost shares, no red tape, no buts
-  (Ch. 5, item 18).
+  ([Ch. 5](drafts/05-homeland-security.md), item 18).
 - **Grants to replace what was lost; loans to build back better.** Get people back on their feet with a
-  grant; anyone who wants to build back better gets a loan, encouraged and paid back. Disasters open doors
-  (the Chicago fires led to fire codes and the first skyscrapers). (User, 2026-12-24.)
+  grant; anyone who wants to build back better gets a loan, encouraged and paid back. Disasters open
+  doors (the Chicago fires led to fire codes and the first skyscrapers). (User, 2026-12-24.)
 - Federalism (states decide their own affairs) and this compact work together: states run the response;
   the whole country pays for it.
-- Pairs with #14 (answer anyone who calls) and the State chapter's "ties that bind" (Ch. 6).
+- Pairs with #14 (answer anyone who calls) and the State chapter's "ties that bind" ([Ch. 6](drafts/06-state.md)).
 
 ## 20. The filibuster is not a concern for this document
 
@@ -393,10 +397,27 @@ in knots to filibuster anything in here. (User, 2026-12-24.)
 ## 21. Existential challenges: Section 6
 
 Project 2025 is silent on some of what matters most, and these are the challenges that will arrive in
-the next presidency if they haven't already. Section 6 answers that silence: **Ch. 31, the courts;
-Ch. 32, Social Security (its retirement fund runs short in late 2032); Ch. 33, the Postal Service
-(modernize it); Ch. 34, artificial intelligence; Ch. 35, the national debt.** It gets its own section
+the next presidency if they haven't already. Section 6 answers that silence: **[Ch. 31](drafts/31-courts.md), the courts;
+[Ch. 32](drafts/32-social-security.md), Social Security (its retirement fund runs short in late 2032); [Ch. 33](drafts/33-postal-service.md), the Postal Service
+(modernize it); [Ch. 34](drafts/34-artificial-intelligence.md), artificial intelligence; [Ch. 35](drafts/35-national-debt.md), the national debt.** It gets its own section
 opener, like Sections 1–5. (User, 2026-12-26: AI and the debt added as existential challenges.)
 - **Section openers (six):** words that carry the themes go where they belong. Chapters stay lean,
   with no wasted words; the openers carry the shared themes of their section, so the chapters don't
   repeat them. (User, 2026-12-24.)
+
+## 22. Control laws, not speed limits
+
+The laws the government writes for itself are how it steers itself. They tell it how to act: spend
+what Congress appropriated, answer a subpoena, keep the records, follow the court's order. They aren't
+speeding laws, written to punish the people who break them, and most have no teeth because no one
+expected the government to break them. Failing to act the way the law says means you don't belong in
+government. If you don't want to act that way, get the law changed, or get the Supreme Court to say
+it's invalid. In the meantime, follow the law. (User, 2026-12-30.)
+- **What it means in practice:** when an official knowingly defies one of these laws, the answer is
+  personal: jail time and a lifetime bar from federal service, prosecuted by a branch the President
+  can't call off ([Ch. 3.1](drafts/standalone-prosecution-branch.md)). Elected officials are answered
+  by impeachment.
+- **The gap it closes:** spending more than Congress appropriated is a crime with up to two years in
+  prison (31 U.S.C. § 1350); refusing to spend what it appropriated carries no penalty at all.
+- Goes with THEMES.md #17 (the written law wins). Applied: [Ch. 2](drafts/02-executive-office-of-the-president.md)
+  (Hole 1, item 8). Look for it in every chapter where an agency defied a law in 2025–26.

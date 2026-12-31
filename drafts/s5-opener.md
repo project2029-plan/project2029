@@ -81,7 +81,7 @@ plan for a future that includes a change of power.
 
 | Chapter | The principle | The finish line |
 |---|---|---|
-| 27. Financial regulators | Honest money: tell the truth, play fair, pay for harm, and keep a cop on the beat for every family | Every family's money safe from tricks, scams and insiders |
-| 28. FCC | The public's airwaves, for the public; news free of the government and of the highest bidder | Every home connected at a fair price; news that answers to its community |
-| 29. FEC | One person, one vote, one voice. Money is not speech | Every voter's voice counts the same |
-| 30. FTC | No kings in the marketplace | A fair price, an honest deal and the freedom to choose, for every family, worker and small business |
+| [27. Financial regulators](27-financial-regulators.md) | Honest money: tell the truth, play fair, pay for harm, and keep a cop on the beat for every family | Every family's money safe from tricks, scams and insiders |
+| [28. FCC](28-fcc.md) | The public's airwaves, for the public; news free of the government and of the highest bidder | Every home connected at a fair price; news that answers to its community |
+| [29. FEC](29-fec.md) | One person, one vote, one voice. Money is not speech | Every voter's voice counts the same |
+| [30. FTC](30-ftc.md) | No kings in the marketplace | A fair price, an honest deal and the freedom to choose, for every family, worker and small business |

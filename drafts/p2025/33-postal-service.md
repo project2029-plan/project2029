@@ -1,7 +1,7 @@
 # Chapter 33 — Project 2025 analysis: The Postal Service
 
 *Reference for Chapter 33. What Project 2025 said about the Postal Service, and what happened in
-2025–26. The plan is in `drafts/33-postal-service.md`.*
+2025–26. Our plan is in [the chapter](../33-postal-service.md).*
 
 ---
 
@@ -27,8 +27,8 @@ mail only to stop things from being sent through it:
 ### Where we agree
 
 - **Little.** The book treats the mail as something to police, not a service to build. Project 2029
-  repeals the Comstock Act's abortion provisions (Ch. 17, decided in Ch. 14) and leaves voting rules to
-  the states and Congress (Ch. 29).
+  repeals the Comstock Act's abortion provisions ([Ch. 17](../17-justice.md), decided in [Ch. 14](../14-hhs.md)) and leaves voting rules to
+  the states and Congress ([Ch. 29](../29-fec.md)).
 
 ---
 
@@ -54,7 +54,7 @@ mail only to stop things from being sent through it:
   Security ([Route Fifty](https://www.route-fifty.com/digital-government/2026/04/trump-signs-executive-order-setting-rules-mail-voting-and-eligibility-lists/412548/)).
   A judge blocked the Postal Service's proposed rule in June 2026
   ([NPR](https://www.npr.org/2026/06/25/nx-s1-5869755/judge-blocks-postal-service-proposal-to-restrict-mail-%E2%80%A6));
-  the litigation continues (Ch. 29).
+  the litigation continues ([Ch. 29](../29-fec.md)).
 
 ### Packages from abroad cut off
 

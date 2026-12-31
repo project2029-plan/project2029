@@ -2,8 +2,9 @@
 
 *Project 2029 adds this chapter. Mandate for Leadership 2025 has no chapter on artificial intelligence.
 It mentions AI about a dozen times, almost always as a race with China or a research budget line. The
-analysis of what Project 2025 said and what happened in 2025–26 is in the companion file,
-`drafts/p2025/34-artificial-intelligence.md`.*
+analysis of what Project 2025 said and what happened in 2025–26 is in
+[the companion file](p2025/34-artificial-intelligence.md). How we got here, and what's still open, is in
+[the decisions file](decisions/34-artificial-intelligence.md).*
 
 > **Status: FIRST DRAFT, REWRITTEN (Dec. 27, 2026). Sourced:** every claim carries a source. Legal
 > questions are marked as such. Agency structure and toplines are left to Congress. Written in the
@@ -116,7 +117,7 @@ Meanwhile the industry's super PAC network raised more than $140 million to shap
 5. **A person decides to use lethal force.** Never a machine on its own.
 6. **You break it, you fix it** (THEMES.md #11). Whoever profits from AI pays for the harm it does,
    the power it uses, and the work it was built on.
-7. **The states can go further, and no kings of AI** (federalism; Ch. 30). Congress sets the floor,
+7. **The states can go further, and no kings of AI** (federalism; [Ch. 30](30-ftc.md)). Congress sets the floor,
    never a ceiling.
 8. **Anyone who calls gets an answer (THEMES.md #14).** A family scammed by a cloned voice, a worker
    whose job changed, or a parent worried about a chatbot reaches a person who acts.
@@ -135,9 +136,9 @@ Meanwhile the industry's super PAC network raised more than $140 million to shap
 ### A. Roll back (day-one executive actions)
 
 1. **Stop suing the states.** Revoke the December 2025 order, end the task force's suits, and restore
-   states' broadband money (`drafts/p2025/34-artificial-intelligence.md`, §2).
+   states' broadband money ([the Project 2025 analysis](p2025/34-artificial-intelligence.md), §2).
 2. **Stop selling advanced AI chips to China.** End the pay-for-permission deal. Export licenses are
-   decided on national security, never sold for a cut of the proceeds (Ch. 21).
+   decided on national security, never sold for a cut of the proceeds ([Ch. 21](21-commerce.md)).
 3. **Test before release, starting now.** The government's AI testing center resumes testing the most
    powerful systems before release, with the companies' cooperation until the law below passes.
 
@@ -164,7 +165,8 @@ the office that once gave Congress its own technology advice has been closed sin
      funds ([American Prospect](https://prospect.org/2026/12/08/revive-the-office-of-technology-assessment/)).
 
 **Hole 2: The most powerful systems are released with no test.** Only two states require a safety
-plan, and no law requires a test before release (`drafts/p2025/34-artificial-intelligence.md`, §2).
+plan, and no law requires a test before release ([the Project 2025
+analysis](p2025/34-artificial-intelligence.md), §2).
 
 7. **Tested before release, by experts.** Experts need to do expert things. The largest AI systems,
    above a threshold the experts set and update, are tested before release by people chosen for their
@@ -194,7 +196,7 @@ the work AI does first (Stanford, above).
    the people who know it, so there's still a next generation of experts. Employers give notice
    before layoffs driven by automation, as the law already requires for mass layoffs
    ([Labor Department](https://www.dol.gov/agencies/eta/layoffs/warn)). Workers whose jobs are cut get
-   paid training for the next one and wage insurance while they get there (Ch. 11; Ch. 18).
+   paid training for the next one and wage insurance while they get there ([Ch. 11](11-education.md); [Ch. 18](18-labor.md)).
    - **Help that finds them.** The government's own unemployment and payroll records show who lost a
      job to a layoff. They're contacted with the training, the wage insurance, and a person to call;
      they don't have to find the program first.
@@ -204,7 +206,7 @@ it replaces (MIT, above).
 
 10. **Protected places to think.** While we figure out what we need, some places stay protected:
     - **Schools** teach children to read, write, reason and calculate on their own first, and test
-      what a child can do without a machine (Ch. 11).
+      what a child can do without a machine ([Ch. 11](11-education.md)).
     - **Research:** public fellowships pay people to do the slow, deliberate work of science and
       mathematics, to understand what the machines find and to ask the next question.
     - **Judgment:** a person who can explain it signs off on anything AI does in medicine, law,
@@ -222,7 +224,7 @@ it replaces (MIT, above).
 12. **Faking a real person to deceive is fraud.** Cloning a real person's voice or face to defraud,
     harass, or deceive is illegal, building on the 2025 law on intimate images. Large platforms label
     AI-made images, audio, and video. A fake meant to mislead voters about a candidate or about how to
-    vote is election fraud (Ch. 29). Parody and art stay protected.
+    vote is election fraud ([Ch. 29](29-fec.md)). Parody and art stay protected.
 
 **Hole 8: Machines make decisions about people, and no one explains them.**
 
@@ -234,7 +236,7 @@ it replaces (MIT, above).
 country's electricity by 2028 (Energy Department, above).
 
 14. **Data centers pay their own way.** A new data center brings its own new clean power, solar and
-    batteries first (THEMES.md #3; Ch. 12), pays for the grid upgrades it needs, and reports the water
+    batteries first (THEMES.md #3; [Ch. 12](12-energy.md)), pays for the grid upgrades it needs, and reports the water
     it uses. Household rates can't rise to serve it.
 
 **Hole 10: The work AI was built on was taken without asking.** The largest payouts so far have come
@@ -250,12 +252,12 @@ centers sits off the companies' books (Axios, above).
 
 16. **No bailouts, and the books open.** AI companies and their lenders disclose the debt behind the
     data centers and the deals in which companies buy from each other. The financial regulators test
-    whether the banks can survive an AI bust (Ch. 27). If it pops, no taxpayer bails out the investors;
+    whether the banks can survive an AI bust ([Ch. 27](27-financial-regulators.md)). If it pops, no taxpayer bails out the investors;
     the help goes to workers and towns.
 
 **Hole 12: A handful of companies own the chips, the computing power, and the models.**
 
-17. **No kings of AI.** The antitrust ladder (Ch. 30) applies: no company controls the chips, the cloud,
+17. **No kings of AI.** The antitrust ladder ([Ch. 30](30-ftc.md)) applies: no company controls the chips, the cloud,
     and the models together where that shuts out rivals. A public research cloud gives universities,
     small firms, and the public the computing power to build too.
 
@@ -275,10 +277,10 @@ Something has to be done about that.
 
 19. **A tax on the work machines do.** When AI does the work people were paid to do, the gains are
     taxed, so the revenue the country loses on wages comes back. It pays for the jobs items here,
-    for the study of a floor at every age (Ch. 32, E3), and for the services that wage taxes used to
-    carry. Ch. 32 already taxes investment income from the first dollar for Social Security; this
+    for the study of a floor at every age ([Ch. 32](32-social-security.md), E3), and for the services that wage taxes used to
+    carry. [Ch. 32](32-social-security.md) already taxes investment income from the first dollar for Social Security; this
     covers the rest. Its design (on profits, on automation, or both) and its rate are Congress's call
-    (Ch. 22).
+    ([Ch. 22](22-treasury.md)).
 
 ### D. Guard rails (legislation)
 
@@ -288,14 +290,14 @@ Something has to be done about that.
 | **Tested before release** | Tests of the largest systems by experts chosen for expertise; safety plans; 72-hour incident reports; whistleblower protection | California SB 53 (2025); New York RAISE Act (2025); FDA review |
 | **A person decides** | Lethal force only on a human decision; Congress reviews new autonomous weapons | Today a Pentagon policy only ([CRS](https://www.everycrsreport.com/files/2026-03-26_IF11150_0677884f3fd1fd2c1df4d9c8f7228fe07e407c42.pdf)) |
 | **Keep the first rung** | Paid apprenticeships; notice of automation layoffs; paid training; wage insurance | [WARN Act](https://www.dol.gov/agencies/eta/layoffs/warn) |
-| **Protected places to think** | Schools teach and test without machines first; public research fellowships; a person signs off | Ch. 11 |
+| **Protected places to think** | Schools teach and test without machines first; public research fellowships; a person signs off | [Ch. 11](11-education.md) |
 | **Safe for kids** | No unsafe companion features for minors; crisis help; liability | California and New York chatbot laws |
 | **Faking a person is fraud** | Deceptive voice and face clones illegal; labels on AI media; election fakes are fraud | TAKE IT DOWN Act (2025) |
 | **A person answers** | Notice, plain-language reasons, and human appeal for big decisions | Credit-denial notices ([Equal Credit Opportunity Act](https://www.law.cornell.edu/uscode/text/15/1691)) |
 | **Data centers pay their own way** | Own clean power, own grid upgrades, water reported, no household rate rise | |
 | **Creators paid** | Disclosure of training data; consent; payment | [Copyright Office](https://www.copyright.gov/ai/) |
-| **No bailouts, books open** | Disclosure of AI debt and deals; bank stress tests; no bailout of investors | Ch. 27 |
-| **No kings of AI** | Antitrust across chips, cloud, and models; a public research cloud | Ch. 30; [NAIRR pilot](https://nairrpilot.org/) |
+| **No bailouts, books open** | Disclosure of AI debt and deals; bank stress tests; no bailout of investors | [Ch. 27](27-financial-regulators.md) |
+| **No kings of AI** | Antitrust across chips, cloud, and models; a public research cloud | [Ch. 30](30-ftc.md); [NAIRR pilot](https://nairrpilot.org/) |
 | **Export controls by law** | Chip exports decided on security, never for a fee | Project 2025, pp. 852–853 |
 | **States can go further** | A federal floor, never a ceiling | The Senate's 99–1 vote (2025) |
 
@@ -362,30 +364,3 @@ tax on the work machines do (items 14–16, 19).
 Sources: [Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/);
 [Energy Department](https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers);
 [CRS](https://www.everycrsreport.com/files/2026-03-26_IF11150_0677884f3fd1fd2c1df4d9c8f7228fe07e407c42.pdf).
-
----
-
-## Decisions (Dec. 27, 2026)
-
-- **What the chapter is for:** AI is a force multiplier and a giant change to how we work and live,
-  and we have more questions than answers. Congress has to take up the hard problems before they solve
-  themselves in ways we don't like.
-- **A standing committee in Congress,** with the knowledge to regulate, and protected from the
-  industry's influence (item 6).
-- **AI in weapons is now in** (item 8), moved from "Ch. 4 if anywhere."
-- **Data centers, copyright and the bubble are in** (items 14–16). Copyright had been left out as
-  small stuff.
-- **Expertise:** where tomorrow's experts and junior workers learn (items 9–10).
-- **"Pockets protected from their influence" means both:** Congress's AI experts protected from
-  industry money (item 6), and places where people still learn and do the work themselves (item 10).
-- **A tax on the work machines do** (item 19). When one worker can do the work of hundreds, tax revenue
-  drops but prices don't. Something has to be done; how is Congress's call.
-- **Testing:** experts need to do expert things (THEMES.md #15). Which agency is Congress's call
-  (item 7).
-
-## Still open
-
-- **Ch. 18 is silent on AI** by an earlier decision; this chapter carries the jobs items (item 9).
-- **#14.** A person answers every AI-driven decision (item 13), and workers who lose jobs are found
-  from the government's own records (item 9).
-- **Kitchen-table test.** Every item touches a job, a child, a bill, a family's money or a vote.

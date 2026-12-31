@@ -16,17 +16,17 @@ country's independence. They wrote the presidency with him in mind, and with who
 they still hemmed in his powers. Congress holds the purse and the power to declare war, and a President
 can be impeached and removed
 ([National Archives](https://www.archives.gov/founding-docs/constitution-transcript)). They wrote checks
-and balances into the Constitution on purpose: "Ambition must be made to counteract ambition"
-([Federalist No. 51](https://avalon.law.yale.edu/18th_century/fed51.asp)). They did it for the father
-of our country, with his blessing. He presided over the convention, and his name is first among the
-signers ([National Archives](https://www.archives.gov/founding-docs/constitution-transcript)).
+and balances into the Constitution on purpose. As James Madison put it, "Ambition must be made to
+counteract ambition" ([Federalist No. 51](https://avalon.law.yale.edu/18th_century/fed51.asp)). They
+did it for the father of our country, with his blessing. He presided over the convention, and his
+name is first among the signers ([National Archives](https://www.archives.gov/founding-docs/constitution-transcript)).
 
 In the 250 years since, the power of the President has grown. Project 2025 leaned into that, and tried
 to take even more power into the presidency. Over the past two years that power has been used, and the
 results are pretty clear: of the powers Project 2025 proposed, 85% were taken; of the limits, 17% were
-enacted (`drafts/00-introduction.md`; `drafts/appendix-power-vs-limits.md`). Some of the checks and
-balances may come back whenever the White House and Congress belong to different parties, but likely
-only until the same party holds both again, and then they may disappear again.
+enacted ([Introduction](00-introduction.md); [the tally](appendix-power-vs-limits.md)). Some of the
+checks and balances may come back whenever the White House and Congress belong to different parties,
+but likely only until the same party holds both again, and then they may disappear again.
 
 Not only is this not what our founders intended, it's what they rebelled against in the first place.
 The Declaration of Independence charged the King with refusing "his Assent to Laws, the most wholesome
@@ -40,7 +40,7 @@ place to go: a place for debate, discussion and disagreement. If Congress can't 
 law, we don't have one, and the issue is handled by the states, each in its own way
 ([Tenth Amendment](https://www.archives.gov/founding-docs/bill-of-rights-transcript)). If that's slow
 and scattershot, that was the point. The federal government was built to make it hard to get things
-done, so that only the most important and most agreed-on things would get done. In the founders' own
+done, so that only the most important and most agreed-on things would get done. In Alexander Hamilton's
 words: "The injury which may possibly be done by defeating a few good laws, will be amply compensated
 by the advantage of preventing a number of bad ones"
 ([Federalist No. 73](https://avalon.law.yale.edu/18th_century/fed73.asp)).
@@ -63,6 +63,20 @@ American lives, about 2% of the country
 
 That can happen again. A President who can overturn laws and norms and overrule states by executive
 order, without Congress, or expressly against Congress, is a recipe for another civil war.
+
+That isn't only my view. A task force set up by the CIA, the Political Instability Task Force, built a
+model to predict which countries would fall into political violence. Of everything it tested, two
+factors mattered most: a partial democracy, one that holds elections but has elements of autocracy,
+and political parties organized around race, religion, or ethnicity instead of ideas. A country with
+both was "at high risk of political instability and political violence," says the political scientist
+Barbara F. Walter, who served on the task force and wrote *How Civil Wars Start*. On the measure the
+task force used, the United States slid into the partial-democracy zone in Dec. 2020, in part because
+the executive branch refused to comply with Congress's subpoenas, which she calls "the main check on
+executive power"
+([Foreign Policy](https://foreignpolicy.com/2024/08/29/barbara-f-walter-civil-war-united-states/)).
+In March 2026, the V-Dem Institute found American democracy falling faster than any democracy in
+modern times, and summed up this President's second term as "a rapid concentration of powers in the
+presidency" ([V-Dem](https://v-dem.net/news/press-release-democratic-backsliding-reaches-western-democracies-with-us-decline-unprecedented/)).
 
 ## We can all feel it
 
@@ -99,7 +113,8 @@ This section covers how I'd suggest we do that.
 
 | Chapter | The goal |
 |---|---|
-| 1. The White House Office | The President executes; Congress decides. Emergency power for real emergencies only, wars only by Congress's choice, and a President under the same law as everyone else |
-| 2. The Executive Office of the President | Every dollar Congress votes reaches the people it was voted for, on time, and every government service is good and fast |
-| 3. The central personnel agencies | The best public servants in the world, hired in weeks, paid to stay, judged on how well they serve, and answering anyone who calls |
-| A fourth branch | Justice no President can subvert: federal prosecution led by an elected, nonpartisan Attorney General, with no one immune |
+| [1. The White House Office](01-white-house-office.md) | The President executes; Congress decides. Emergency power for real emergencies only, wars only by Congress's choice, and a President under the same law as everyone else |
+| [2. The Executive Office of the President](02-executive-office-of-the-president.md) | Every dollar Congress votes reaches the people it was voted for, on time, and every government service is good and fast |
+| [2.1. The power of the purse](standalone-power-of-the-purse.md) | Congress controls the budget again, no matter which party holds the White House: every dollar it votes is spent as it voted |
+| [3. The central personnel agencies](03-central-personnel-agencies.md) | The best public servants in the world, hired in weeks, paid to stay, judged on how well they serve, and answering anyone who calls |
+| [3.1. A fourth branch](standalone-prosecution-branch.md) | Justice no President can subvert: federal prosecution led by an elected, nonpartisan Attorney General, with no one immune |
