@@ -20,7 +20,7 @@
   items:
     - { file: drafts/s1-opener.md, title: "Section 1 opener", status: reviewed }
     - { file: drafts/01-white-house-office.md, status: reviewed }
-    - drafts/02-executive-office-of-the-president.md
+    - { file: drafts/02-executive-office-of-the-president.md, status: reviewed }
     - drafts/standalone-power-of-the-purse.md
     - drafts/03-central-personnel-agencies.md
     - drafts/standalone-prosecution-branch.md
