@@ -47,4 +47,9 @@ scaffolding. The chapter is the main read; this file is for anyone tracking how 
   (the budget director's testimony), the Court didn't mean what it meant (Justice Scalia on *Train*),
   and one party held the White House and both chambers. Note: *Train* was decided on the 1972 law, not
   the Constitution; Scalia's reading in *Clinton v. City of New York* is the source for the line.
-
+- **Decided: a cut takes 60 Senate votes, and every day of withholding is a separate offense**
+  (Dec. 30, 2026, the author). A spending deal takes both parties to make, so undoing one takes 60
+  votes too. It's written into the Impoundment Control Act as its own rule, not left to the Senate's
+  other rules. The daily penalty (up to $10,000, paid by the official) comes from the Senate's Stop
+  Illegal Impoundments Act (Dec. 2026); so does the 60-vote idea, which that bill reaches by repealing
+  the fast-track. Both added to item 7–8 and to [Ch. 2.1](../standalone-power-of-the-purse.md).

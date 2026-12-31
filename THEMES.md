@@ -394,6 +394,10 @@ Don't consider it. Don't write about it, and never soften an idea or its languag
 Conservatives can choose to filibuster; that's their choice to make. They'd have to twist themselves
 in knots to filibuster anything in here. (User, 2026-12-24.)
 
+The 60-vote rule for cutting money Congress has appropriated ([Ch. 2](drafts/02-executive-office-of-the-president.md)
+item 7; [Ch. 2.1](drafts/standalone-power-of-the-purse.md) row 3) is its own written requirement, not
+the filibuster, and doesn't depend on it. (User, 2026-12-30.)
+
 ## 21. Existential challenges: Section 6
 
 Project 2025 is silent on some of what matters most, and these are the challenges that will arrive in

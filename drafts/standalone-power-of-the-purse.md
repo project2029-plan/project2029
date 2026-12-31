@@ -107,17 +107,21 @@ stops the next President from doing the same thing.
 
 | # | Reform | What it does |
 |---|---|---|
-| 1 | **Enforcement with teeth** | Expedited judicial review of impoundment claims. A clear right of action for affected states, grantees, and the House and Senate. GAO can sue too, but a lawsuit is the start, not the teeth (row 5). |
+| 1 | **Enforcement with teeth** | Expedited judicial review of impoundment claims. A clear right of action for affected states, grantees, and the House and Senate. GAO can sue too, but a lawsuit is the start, not the teeth (row 6). |
 | 2 | **End pocket rescissions** | Any rescission proposal sent within 45 days of fiscal year-end automatically extends the funds' availability until Congress acts. |
-| 3 | **Permanent apportionment transparency** | All apportionments and footnotes posted publicly within two business days. No "deliberative" exemptions. |
-| 4 | **Career sign-off** | Apportionment holds require a written legal basis signed by a career official and are reported to the Appropriations Committees within 3 days. |
-| 5 | **Personal accountability** | Knowingly withholding appropriated money after a GAO finding or a court order is contempt of Congress: up to two years in prison, the same as for spending too much under the Anti-Deficiency Act ([31 U.S.C. § 1350](https://www.law.cornell.edu/uscode/text/31/1350)), and a lifetime bar from federal service. Prosecuted by a prosecutor the President can't call off ([Ch. 3.1](standalone-prosecution-branch.md)). |
-| 6 | **A shutdown is not a weapon** | Shutdowns stay: funding the government is Congress's job, and the pressure of a shutdown is what brings everyone back. But a lapse gives the President no new powers: no layoffs, grant cancellations, project terminations, or targeting of states. A GAO finding stands, and the money flows, until Congress or a court says otherwise; no executive order or in-house legal memo is a defense against the written law. |
-| 7 | **Make it whole** | Restore availability of funds that expired because they were unlawfully withheld. |
+| 3 | **A cut takes 60 votes** | Cancelling money Congress has appropriated takes 60 votes in the Senate, written into the Impoundment Control Act itself, so it holds whatever the Senate's other rules say. A spending deal takes both parties to make; undoing it should take both parties too. Today the Act's fast-track lets a simple majority cancel it ([2 U.S.C. § 688](https://www.law.cornell.edu/uscode/text/2/688)). |
+| 4 | **Permanent apportionment transparency** | All apportionments and footnotes posted publicly within two business days. No "deliberative" exemptions. |
+| 5 | **Career sign-off** | Apportionment holds require a written legal basis signed by a career official and are reported to the Appropriations Committees within 3 days. |
+| 6 | **Personal accountability** | Knowingly withholding appropriated money after a GAO finding or a court order is contempt of Congress: up to two years in prison, the same as for spending too much under the Anti-Deficiency Act ([31 U.S.C. § 1350](https://www.law.cornell.edu/uscode/text/31/1350)), and a lifetime bar from federal service. A fine of up to $10,000, paid by the official, not the agency, and every day the money stays held is a separate offense ([Stop Illegal Impoundments Act](https://www.budget.senate.gov/wp-content/uploads/2026/12/Stop-Illegal-Impoundments-Act-Legislative-Text.pdf), § 107). Prosecuted by a prosecutor the President can't call off ([Ch. 3.1](standalone-prosecution-branch.md)). |
+| 7 | **A shutdown is not a weapon** | Shutdowns stay: funding the government is Congress's job, and the pressure of a shutdown is what brings everyone back. But a lapse gives the President no new powers: no layoffs, grant cancellations, project terminations, or targeting of states. A GAO finding stands, and the money flows, until Congress or a court says otherwise; no executive order or in-house legal memo is a defense against the written law. |
+| 8 | **Make it whole** | Restore availability of funds that expired because they were unlawfully withheld. |
 
 **Models to build on:** the Congressional Power of the Purse Act, now Title XXII of the Protecting
 Our Democracy Act ([S. 2838, 119th Cong.](https://www.govinfo.gov/app/details/BILLS-119s2838is);
 [House Budget Committee Democrats](https://democrats-budget.house.gov/sites/evo-subsites/democrats-budget.house.gov/files/evo-media-document/2025-9-9-hbc-section-by-section-congressional-power-of-the-purse-act.pdf));
+the Stop Illegal Impoundments Act, introduced in the Senate in Dec. 2026, for the 60-vote rule and
+the daily penalty ([bill text](https://www.budget.senate.gov/wp-content/uploads/2026/12/Stop-Illegal-Impoundments-Act-Legislative-Text.pdf);
+[section-by-section](https://www.budget.senate.gov/wp-content/uploads/2026/12/Stop-Illegal-Impoundments-Act-Section-by-Section-FINAL.pdf));
 and the Government Employee Fair Treatment Act of 2019 for back pay
 ([Pub. L. 116-1](https://www.govinfo.gov/link/plaw/116/public/1)).
 

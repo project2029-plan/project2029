@@ -215,6 +215,12 @@ Supreme Court to say it's invalid. In the meantime, follow the law.
      In Sept. 2026 the Senate Appropriations chair, a Republican, said lawmakers were "already looking
      at language" targeting pocket rescissions for the next funding deal
      ([Roll Call](https://rollcall.com/2026/09/29/appropriators-seek-ways-to-curb-trumps-spending-cancellations/)).
+   - **A cut takes 60 votes in the Senate.** Cancelling money Congress has appropriated takes 60
+     votes, written into the Impoundment Control Act itself, so it holds whatever the Senate's other
+     rules say. A spending deal takes both parties to make; undoing it should take both parties too.
+     Today the Act's fast-track lets a simple majority cancel it
+     ([2 U.S.C. § 688](https://www.law.cornell.edu/uscode/text/2/688); model: the Stop Illegal
+     Impoundments Act, § 101, [section-by-section](https://www.budget.senate.gov/wp-content/uploads/2026/12/Stop-Illegal-Impoundments-Act-Section-by-Section-FINAL.pdf)).
    - **A GAO finding stands until Congress or a court says otherwise.** The money flows while the
      dispute is settled. In Sept. 2026 the budget office simply declared GAO wrong and kept the money;
      an administration that disagrees with the law takes it to Congress, not into the budget.
@@ -224,6 +230,9 @@ Supreme Court to say it's invalid. In the meantime, follow the law.
    - **Jail time.** The penalty matches the one for spending too much: up to two years in prison
      ([31 U.S.C. § 1350](https://www.law.cornell.edu/uscode/text/31/1350)). Today contempt of Congress
      carries one to twelve months ([2 U.S.C. § 192](https://www.law.cornell.edu/uscode/text/2/192)).
+   - **A fine for every day.** Up to $10,000, paid by the official, not the agency, and every day the
+     money stays held is a separate offense (model: the Stop Illegal Impoundments Act, § 107,
+     [bill text](https://www.budget.senate.gov/wp-content/uploads/2026/12/Stop-Illegal-Impoundments-Act-Legislative-Text.pdf)).
    - **Barred from government for good.** Anyone convicted loses their federal job and can never hold
      another (model: the penalty for destroying federal records,
      [18 U.S.C. § 2071](https://www.law.cornell.edu/uscode/text/18/2071)).
@@ -294,7 +303,7 @@ Congress use.
 
 | Proposal | What it does | Model / precedent |
 |---|---|---|
-| **Impoundment Control Act with teeth** | Fast review; right to sue; no pocket rescissions; GAO findings stand. Withholding money after a GAO finding or court order is contempt of Congress: up to two years in prison, barred from federal service for good, prosecuted by the independent prosecution branch. | Congressional Power of the Purse Act (Title XXII of the Protecting Our Democracy Act, S. 2838, 119th Cong.); Anti-Deficiency Act penalties (31 U.S.C. § 1350); 18 U.S.C. § 2071 |
+| **Impoundment Control Act with teeth** | Fast review; right to sue; no pocket rescissions; a cut takes 60 Senate votes; GAO findings stand. Withholding money after a GAO finding or court order is contempt of Congress: up to two years in prison, a fine for every day the money is held, barred from federal service for good, prosecuted by the independent prosecution branch. | Congressional Power of the Purse Act (Title XXII of the Protecting Our Democracy Act, S. 2838, 119th Cong.); Stop Illegal Impoundments Act (Dec. 2026); Anti-Deficiency Act penalties (31 U.S.C. § 1350); 18 U.S.C. § 2071 |
 | **The money in public** | All apportionments posted within two business days, permanently. | The 2022 and 2023 appropriations laws, which a court enforced in 2025 ([Bloomberg Law](https://news.bloomberglaw.com/litigation/omb-must-comply-with-order-to-publicly-disclose-agency-spending)) |
 | **A shutdown is not a weapon** | Shutdowns stay; no layoffs, cancellations, or targeting of states during a lapse; back pay; only life and safety keep running. | Government Employee Fair Treatment Act (2019, Pub. L. 116-1) |
 | **No budget, no pay** | Members' pay held in escrow during a shutdown. | No Budget, No Pay Act of 2013 (Pub. L. 113-3); S. 88, 119th Cong. |
