@@ -140,7 +140,7 @@ the table, and our call:
 | **Tax investment income the same, from the first dollar** | A version starting at high incomes, with the cap, closed about three-quarters of the gap while raising benefits; starting at zero raises more ([CRFB](https://www.crfb.org/blogs/bernie-sanderss-social-security-expansion-act)) | **Yes** (item 6) |
 | **Raise benefits for those with least** | A minimum benefit, a fairer inflation index ([CBPP](https://cbpp.org/research/social-security/social-security-2100-an-overview)) | **Yes** (items 7–8) |
 | **Raise the retirement age** | Cuts every check; hits shorter-lived workers hardest ([National Academies](https://www.nationalacademies.org/news/2015/09/new-report-examines-implications-of-growing-gap-in-life-span-by-income-for-entitlement-programs)) | **No.** Bring it back to 65 (item 9) |
-| **Borrow to invest in stocks** | A $1.5 trillion borrowed fund; "does virtually nothing" for the gap, and fails 83% of the time if stocks earn 4% ([Boston College CRR](https://crr.bc.edu/the-cassidy-kaine-proposal-does-virtually-nothing-to-solve-social-securitys-financing-problems/)) | **No** |
+| **Borrow to invest in stocks** | A $1.5 trillion borrowed investment fund, under an assumed real return of 4% for 75 years, would be unlikely to cover a large amount of Social Security's funding gap ([Boston College CRR](https://crr.bc.edu/the-cassidy-kaine-proposal-does-virtually-nothing-to-solve-social-securitys-financing-problems/)) | **No** |
 | **Means-test it** | Turns an earned pension into welfare | **No** |
 | **Do nothing** | An automatic cut of about 22% in late 2032 ([SSA Trustees](https://www.ssa.gov/OACT/TRSUM/index.html)) | **No** |
 

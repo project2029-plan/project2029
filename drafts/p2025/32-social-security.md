@@ -96,7 +96,8 @@ are its only mentions:
   keeps the system whole for 75 years
   ([Sanders fact sheet](https://www.sanders.senate.gov/wp-content/uploads/Social-Security-Expansion-Act-one-pager-2025.pdf)).
 - **A borrowed $1.5 trillion stock fund,** proposed by two senators from both parties; Boston
-  College's retirement center found it "does virtually nothing" for the shortfall
+  College's retirement center found that, under an assumed real return of 4% for 75 years, it would
+  be unlikely to cover a large amount of Social Security's funding gap
   ([Boston College CRR](https://crr.bc.edu/the-cassidy-kaine-proposal-does-virtually-nothing-to-solve-social-securitys-financing-problems/)).
 - **SSI savings limits** and **caregiver credits:** bipartisan and Democratic bills, not passed
   ([AARP](https://www.aarp.org/social-security/ssi-reform-legislation/);
