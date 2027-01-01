@@ -269,6 +269,30 @@ Everyone pays for this, including the voters it's aimed at.
 27. **Fannie Mae and Freddie Mac stay public** (rejects p. 706; [Ch. 21](21-commerce.md), Hole 1). The mortgage system
     families depend on isn't sold off.
 
+**Hole 8: Wars are fought on credit, and the veterans get the bill.** America used to pay for its
+wars as it fought them: excess-profits taxes in both world wars, up to 95%, and in Korea
+([Senate Finance Committee](https://www.finance.senate.gov/imo/media/doc/SRpt81-2679.pdf)), and a 10% surcharge on income taxes for Vietnam in 1968, which
+a family of four earning under $5,000 didn't pay ([President's signing statement](https://www.presidency.ucsb.edu/documents/statement-the-president-upon-signing-the-tax-bill)). The
+wars in Iraq and Afghanistan were paid for with borrowing while taxes were cut. The disability,
+survivor, and burial benefits already promised to veterans are worth $7.3 trillion, with nothing set
+aside ([Treasury](https://fiscal.treasury.gov/system/files/2026-04/2025-note-13-financial-statements.pdf), note 13; [Ch. 20](20-veterans-affairs.md), Hole 6).
+
+28. **No war vote without a war tax.** When Congress authorizes the use of force ([Ch. 4](04-defense.md)), the same
+    vote sets a surcharge on income taxes to pay the war's cost, including the lifetime care of those
+    who serve ([Ch. 20](20-veterans-affairs.md), item 21). It takes effect automatically with the authorization. It is a
+    share of the tax you already owe, so a family that owes no income tax pays nothing and it falls
+    hardest at the top. It ends when the war's bill, care included, is paid, not when the shooting
+    stops. Congress sets the rate; it can't vote for the war without it.
+29. **War profits pay for our veterans.** In a war, the money goes to the companies that build what
+    we fight with, so that's where the care is paid from ([Ch. 20](20-veterans-affairs.md), item 22). We need those
+    companies strong and ready ([Ch. 4](04-defense.md)), so normal profits are left alone and nothing changes in
+    peacetime.
+    - **Only war profits.** A share of profits above a company's prewar average goes into the
+      Veterans Trust Fund, as excess profits were taxed in both world wars and Korea.
+    - **Short wars pay best.** The share rises the longer the war runs, so the companies do best when
+      the war is fast and short.
+    - **Out of profit.** It can't be billed back to the government as a cost of the contract.
+
 ### D. Guard rails (legislation)
 
 | Proposal | What it does | Model / precedent |
@@ -291,6 +315,8 @@ Everyone pays for this, including the voters it's aimed at.
 | **Foreign loans need Congress** | Above a set limit. | |
 | **The family statement** | What came in, went out, was borrowed, and was delivered; tax breaks counted. | Project 2025 (p. 702) |
 | **Mortgage backbone stays public** | Fannie Mae and Freddie Mac not sold. | |
+| **No war vote without a war tax** | A surcharge on income tax set in the war vote; ends when the war's bill, care included, is paid. | Vietnam War surcharge (1968); Korean War taxes (1950–51) |
+| **War profits pay for veterans** | In a war, a share of profits above the prewar average to the Veterans Trust Fund, rising the longer the war runs; nothing in peacetime. | Excess-profits taxes (1940–45, 1950–53) |
 
 ### E. Move forward: one America
 

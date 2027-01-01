@@ -19,6 +19,10 @@ chapter is the main read; this file is for anyone tracking how it took shape.*
 - **Decided: the two Santas end.** Tax cuts are paid for like spending, and the family statement
   shows who got what (Hole 7).
 - **Decided: big picture, not brackets.** Who pays which rate is Congress's call.
+- **Decided (Jan. 1, 2027; [Ch. 20](../20-veterans-affairs.md)): wars are paid for as they're fought.** No war vote
+  without a war tax (item 28), and in a war a share of profits above the prewar average goes to the
+  Veterans Trust Fund, rising the longer the war runs (item 29). Not a penalty on weapons makers:
+  it's where the war money goes, and short wars should pay them best.
 - **Decided ([Ch. 18](../18-labor.md)): the 40-to-1 pay rule** and pensions.
 - **Decided ([Ch. 14](../14-hhs.md)): free care for everyone and the monthly child payment;** Project 2025's cap on
   tax-free benefits (p. 697) no longer matters once health care doesn't come through a job.

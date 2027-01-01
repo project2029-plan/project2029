@@ -20,6 +20,14 @@ The chapter is the main read; this file is for anyone tracking how it took shape
   benefits follow automatically. Experts make expert decisions (Hole 2).
 - **Decided: the money for veterans' lifetime care is set aside** whenever Congress authorizes force
   (Hole 6).
+- **Decided (Jan. 1, 2027): the maximal version.** A Veterans Trust Fund (items 19–22) that takes
+  on the $7.3 trillion already promised, is paid into for every year of service, is filled in war by
+  a war tax (no war vote without one), and in a war gets a share of weapons makers' profits above
+  their prewar average, rising the longer the war runs. Not blame: the companies didn't cause the war,
+  and we need them strong or we'll have no weapons when we need them. It's where the money goes in a
+  war, and they should do best when wars are fast and short. Nothing changes in peacetime. Built on a veterans trust fund proposed in
+  Democracy Journal (2016), which called paying a 40-year obligation from annual revenue poor
+  financial management and proposed a war-spending surcharge or a higher top rate to fund it.
 - **Decided: what the VA is for.** Keeping the nation's promise to the people it sent: care for life,
   as good as anyone can give, without ever making a veteran fight for it.
 - **Decided: anyone who calls gets an answer** (principle 9; THEMES.md #14). Veterans are enrolled at

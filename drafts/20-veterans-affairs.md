@@ -27,7 +27,8 @@ battle," in Lincoln's words, and for everyone who served.
 3. **Every American has free care** ([Ch. 14](14-hhs.md)), veterans included. The VA is the nation's expert in
    what service does to people.
 4. **Care decisions belong to the veteran and the doctor** ([Ch. 14](14-hhs.md)).
-5. **The cost of war includes the care.** Congress counts it when it decides to go to war ([Ch. 4](04-defense.md)).
+5. **The cost of war includes the care.** Congress counts it when it decides to go to war ([Ch. 4](04-defense.md)),
+   and the war pays for it ([Ch. 22](22-treasury.md)).
 6. **Enough staff, paid to stay, and protected when they speak up.**
 7. **Judged on results** (THEMES.md #5). Doctors are judged by their patients' health ([Ch. 14](14-hhs.md)).
 8. **Big fights for big benefits.** We leave the small stuff alone.
@@ -130,10 +131,28 @@ a seven-year high.
 **Hole 6: The cost of war is counted after the war.** Care for the veterans of a war peaks decades
 after it ends, 30 to 40 years later, as veterans age
 ([Costs of War](https://watson.brown.edu/costsofwar/files/cow/imce/papers/2021/Costs%20of%20War_Bilmes_Long-Term%20Costs%20of%20Care%20for%20Vets_Aug%202021.pdf)).
+The disability, survivor, and burial benefits already promised to veterans are worth $7.3 trillion
+today, and not a dollar is set aside to pay them ([Treasury](https://fiscal.treasury.gov/system/files/2026-04/2025-note-13-financial-statements.pdf), note 13). From the Civil War
+through Vietnam, America raised taxes to pay for its wars. The wars in Iraq and Afghanistan were
+paid for with borrowing while taxes were cut, and the care was left for later
+([Democracy Journal](https://democracyjournal.org/magazine/39/a-trust-fund-for-veterans/)).
 
-19. **The bill for war includes the care.** When Congress authorizes the use of force
-    ([Ch. 4](04-defense.md)), it receives an estimate of the lifetime cost of caring for those who will serve, and sets
-    the money aside. Veterans' care is funded so it never runs short and never stops in a shutdown.
+19. **A Veterans Trust Fund keeps the promise.** Veterans' care and compensation are paid from a
+    trust fund, not from each year's budget, so they never run short and never stop in a shutdown. The
+    fund takes on the promises already made, all $7.3 trillion, and pays every claim as it comes due.
+    The model is the Military Retirement Fund, paid for in advance since 1984.
+20. **Every year of service is paid for when it's served.** Each year the defense budget pays into
+    the fund the lifetime cost of care that year's service will bring, as it already does for
+    military retirement. Peace or war, the cost of sending someone is counted when we send them.
+21. **The bill for war includes the care.** When Congress authorizes the use of force
+    ([Ch. 4](04-defense.md)), it receives an estimate of the lifetime cost of caring for those who will serve, and a
+    war tax pays for it ([Ch. 22](22-treasury.md), item 28). No war vote without a war tax. The tax ends when the
+    care is paid for, not when the shooting stops.
+22. **The care is paid from where the war money goes.** In a war, the money flows to the companies
+    that build what we fight with. So a share of their profits above the prewar average goes into the
+    fund, and the share grows the longer the war runs: a fast, short war leaves the most with the
+    companies that helped win it. Normal profits are left alone, and nothing changes in peacetime; we
+    need those companies strong and ready ([Ch. 4](04-defense.md); [Ch. 22](22-treasury.md), item 29).
 
 ### D. Guard rails (legislation)
 
@@ -150,7 +169,10 @@ after it ends, 30 to 40 years later, as veterans age
 | **Staff by need** | Published staffing by facility; competitive pay; protected term for the health chief. | Project 2025 (pp. 647–648) |
 | **Whistleblowers protected** | Keeps the accountability office. | VA Accountability and Whistleblower Protection Act (2017) |
 | **No one leaves without a path** | Care, claim, work or school, and a home at discharge; caregivers paid. | |
-| **The bill for war includes the care** | Lifetime care estimated and set aside with every use of force; never stops in a shutdown. | |
+| **A Veterans Trust Fund** | Pays every claim as it comes due, the promises already made included; never stops in a shutdown. | Military Retirement Fund (1984); a veterans trust fund proposed in [Democracy Journal](https://democracyjournal.org/magazine/39/a-trust-fund-for-veterans/) (2016) |
+| **Every year of service paid for** | The defense budget pays in the lifetime cost of care for each year of service. | Military Retirement Fund ([DoD actuaries](https://actuary.defense.gov/Portals/15/Quad%20Report%202024%20final.pdf)) |
+| **The bill for war includes the care** | Lifetime care estimated with every use of force; a war tax pays it ([Ch. 22](22-treasury.md)). | Vietnam War income tax surcharge (1968) |
+| **War profits pay for veterans** | In a war, a share of profits above the prewar average goes into the fund, rising the longer the war runs ([Ch. 22](22-treasury.md)). | Excess-profits taxes (1940–45, 1950–53) |
 
 ### E. Move forward: the promise kept
 
@@ -222,6 +244,7 @@ Sources: [VA claims](https://news.va.gov/press-room/va-in-fy-2026-processes-the-
     - staffing against need, by facility;
     - homeless veterans;
     - veterans working or in school a year after leaving the service;
-    - the wounded and injured of every conflict, counted honestly.
+    - the wounded and injured of every conflict, counted honestly;
+    - the Veterans Trust Fund: what's been promised, and what's set aside to pay it.
 
     Congress sets the targets; the department is judged on them (THEMES.md #5).
