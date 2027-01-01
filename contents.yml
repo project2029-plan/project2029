@@ -27,7 +27,7 @@
 
 - section: "Section 2: The Common Defense"
   items:
-    - { file: drafts/s2-opener.md, title: "Section 2 opener" }
+    - { file: drafts/s2-opener.md, title: "Section 2 opener", status: reviewed }
     - drafts/04-defense.md
     - drafts/05-homeland-security.md
     - drafts/06-state.md
