@@ -6,8 +6,8 @@ of what Project 2025 proposed and what happened in 2025–26 is in [the companio
 file](p2025/04-defense.md). How we got here is in [the decisions file](decisions/04-defense.md).*
 
 > **Status: REVIEWED, decisions in (kitchen-table pass, Dec. 2026). Sourced (review pass, Jan. 1,
-> 2027):** every claim carries a source; the [VERIFY] tags are cleared. Awaiting the author's
-> read-through.
+> 2027):** every claim carries a source; the [VERIFY] tags are cleared. Read through by the author,
+> Jan. 1, 2027.
 
 ---
 

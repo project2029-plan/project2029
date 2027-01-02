@@ -25,3 +25,8 @@ The chapter is the main read; this file is for anyone tracking how it took shape
 - **Decided: the federal government pays for disasters** (user's framing; item 18; THEMES.md #19). The
   Union is a compact among the states, and we pick each other up: no thresholds, no cost shares, no red
   tape, and no buts.
+
+- **New opening (author, Jan. 1, 2027).** The chapter now opens with the author's question,
+  "What is homeland security?", and the answer to whether its builders knew. They designed the
+  department in secret (spring 2002), wrote a terrorism-only definition six weeks after proposing
+  it, and ten years later CRS found no single definition. Sources are in the chapter.

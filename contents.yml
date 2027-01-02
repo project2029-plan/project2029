@@ -29,7 +29,7 @@
   items:
     - { file: drafts/s2-opener.md, title: "Section 2 opener", status: reviewed }
     - { file: drafts/04-defense.md, status: reviewed }
-    - drafts/05-homeland-security.md
+    - { file: drafts/05-homeland-security.md, status: reviewed }
     - drafts/06-state.md
     - drafts/07-intelligence-community.md
     - drafts/08-media-agencies.md

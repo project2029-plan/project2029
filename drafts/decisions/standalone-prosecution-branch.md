@@ -27,7 +27,7 @@ chapter points to. Items 1 and 2 went back into the chapter, Section 3, item 2, 
    Special Trial Counsel, in operation since Dec. 2023,
    [Army](https://www.army.mil/article/272713/army)). Civilian officials, who aren't under the
    military code, answer to the prosecution branch. When a chain of orders reaches a civilian, the
-   military prosecutors hand over what they've found ([Ch. 4](../04-defense.md), item 12).
+   military prosecutors hand over what they've found ([Ch. 4](../04-defense.md), item 11).
 4. **A nonpartisan office.** *Decided (Dec. 2026):* a nonpartisan ballot, and qualifications to run
    (years as a prosecutor or judge). State experience shows elected AGs often become partisan
    figures. We as a nation need to prevent this office from becoming partisan: it's a crew of

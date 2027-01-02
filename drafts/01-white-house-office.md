@@ -26,10 +26,10 @@ country's objectives. A President can set objectives, and where Congress hasn't 
 objectives should stand. But every objective a President sets is subject to Congress's oversight,
 and no President can or should steer the country alone. The President is there for emergencies, and
 to keep the country steady while Congress works out a solution. If the President can solve the
-problem, that's great, but the job is to carry out the objectives Congress sets. Political scientists
-have shown that this oversight is by design: Congress watches the agencies itself, and counts on the
-people they serve to sound the alarm when something goes wrong
-([McCubbins and Schwartz, *American Journal of Political Science*, 1984](https://doi.org/10.2307/2110792)).
+problem, that's great, but the job is to carry out the objectives Congress sets. Political
+scientists have shown that this oversight is by design: Congress watches the agencies itself, and
+counts on the people they serve to sound the alarm when something goes wrong ([McCubbins and
+Schwartz, *American Journal of Political Science*, 1984](https://doi.org/10.2307/2110792)).
 
 ### Congress builds; the President maintains
 
@@ -73,15 +73,16 @@ legalize an act which without those instructions would have been a plain trespas
 
 Even a President who doesn't like a program has to carry it out. Richard Nixon vetoed the Clean
 Water Act in 1972, Congress overrode him, and when he withheld the money anyway, the Supreme Court
-ordered it paid out ([*Train v. City of New York*](https://www.law.cornell.edu/supremecourt/text/420/35),
-1975; the full story is in [Ch. 2](02-executive-office-of-the-president.md)).
+ordered it paid out ([*Train v. City of New
+York*](https://www.law.cornell.edu/supremecourt/text/420/35), 1975; the full story is in [Ch.
+2](02-executive-office-of-the-president.md)).
 
 Pushing the experts out is also bad management. Federal programs run by political appointees get
 "systematically lower" performance ratings than programs run by career managers, who bring more
-direct experience and longer tenure
-([Lewis, *Journal of Politics*, 2007](https://doi.org/10.1111/j.1468-2508.2007.00608.x)), and
-programs run by campaign and party loyalists score lower still
-([Gallo and Lewis, *Journal of Public Administration Research and Theory*, 2012](https://doi.org/10.1093/jopart/mur010)).
+direct experience and longer tenure ([Lewis, *Journal of Politics*,
+2007](https://doi.org/10.1111/j.1468-2508.2007.00608.x)), and programs run by campaign and party
+loyalists score lower still ([Gallo and Lewis, *Journal of Public Administration Research and
+Theory*, 2012](https://doi.org/10.1093/jopart/mur010)).
 
 ### Safe in our beds
 
@@ -119,13 +120,13 @@ likely to fight, or makes it more likely
 
 ### The principle
 
-**Principle: the President executes; Congress decides. Emergency power for real emergencies only, wars
-only by Congress's choice, and a President under the same law as everyone else.**
+**Principle: the President executes; Congress decides. Emergency power for real emergencies only,
+wars only by Congress's choice, and a President under the same law as everyone else.**
 
-1. **Execute the laws,** as Congress wrote them, faithfully, whether the President likes them or not. No
-   executive order overrules a law, and settled law is settled (THEMES.md #17).
-2. **Emergency power for emergencies.** Immediate power only for a threat that can't wait for Congress,
-   and only until Congress can meet.
+1. **Execute the laws,** as Congress wrote them, faithfully, whether the President likes them or
+   not. No executive order overrules a law, and settled law is settled (THEMES.md #17).
+2. **Emergency power for emergencies.** Immediate power only for a threat that can't wait for
+   Congress, and only until Congress can meet.
 3. **Congress chooses the wars** ([Ch. 4](04-defense.md)). The President carries them out.
 4. **No one above the law,** including the President (the fourth-branch constitutional amendment,
    [Ch. 3.1](standalone-prosecution-branch.md)).
@@ -135,15 +136,16 @@ only by Congress's choice, and a President under the same law as everyone else.*
 6. **The President works for the public, not for their businesses.**
 7. **Experts, not loyalists,** run the agencies that serve families
    ([Ch. 3](03-central-personnel-agencies.md)).
-8. **Big fights for big benefits.** Insider fights over clearances, press seating, and staff charts are
-   left out (THEMES.md #0).
+8. **Big fights for big benefits.** Insider fights over clearances, press seating, and staff charts
+   are left out (THEMES.md #0).
 
 ### Why this matters at the kitchen table
 
 - **Your son or daughter in uniform,** and whether the country decided to send them.
 - **The prices you pay,** when a President can tax imports by declaring an emergency
   ([Ch. 26](26-trade.md)).
-- **Your safety,** when the President is protecting us from outside threats instead of making new ones.
+- **Your safety,** when the President is protecting us from outside threats instead of making new
+  ones.
 - **Your right to speak,** when prosecutors can't be sent after a President's critics.
 - **Your government,** working for you and not for the President's family business.
 
@@ -151,125 +153,129 @@ only by Congress's choice, and a President under the same law as everyone else.*
 
 ### A. Roll back (day-one executive actions)
 
-1. **The Justice Department contacts policy, in its strictest form,** published. Contact about specific
-   investigations or prosecutions is limited to the White House Counsel and the Attorney General or
-   Deputy, and logged.
+1. **The Justice Department contacts policy, in its strictest form,** published. Contact about
+   specific investigations or prosecutions is limited to the White House Counsel and the Attorney
+   General or Deputy, and logged.
 2. **End the emergencies that aren't.** Revoke every national emergency declaration that isn't an
-   immediate threat Congress can't meet in time, and send the underlying questions (tariffs, spending,
-   energy, the border) to Congress. The rule for every emergency: act, and act quickly. Stabilize the
-   situation. Protect Americans from harm. Then let Congress decide the right course.
+   immediate threat Congress can't meet in time, and send the underlying questions (tariffs,
+   spending, energy, the border) to Congress. The rule for every emergency: act, and act quickly.
+   Stabilize the situation. Protect Americans from harm. Then let Congress decide the right course.
    - **Sanctions are handled separately.** Most of the emergencies in force carry sanctions: as of
-     Sept. 2025, 46 ran on the International Emergency Economic Powers Act, the law behind nearly all
-     U.S. sanctions ([CRS](https://www.everycrsreport.com/reports/R45618.html)). They stay in place on
-     day one, and the President asks Congress to decide each one within a set time. If Congress
-     doesn't act in time, the President reviews each one and ends any that isn't a real emergency.
-     Sanctions from the President's pen are temporary measures, not policy; treating them as policy
-     gives a President a power no President should have. Lasting sanctions are Congress's to write.
+     Sept. 2025, 46 ran on the International Emergency Economic Powers Act, the law behind nearly
+     all U.S. sanctions ([CRS](https://www.everycrsreport.com/reports/R45618.html)). They stay in
+     place on day one, and the President asks Congress to decide each one within a set time. If
+     Congress doesn't act in time, the President reviews each one and ends any that isn't a real
+     emergency. Sanctions from the President's pen are temporary measures, not policy; treating them
+     as policy gives a President a power no President should have. Lasting sanctions are Congress's
+     to write.
 3. **Every war goes to Congress.** On day one, the President asks Congress to authorize or end every
    use of force it hasn't voted for, starting with Iran, and ends what Congress won't authorize
    ([Ch. 4](04-defense.md)).
 
 ### B. Repair the damage already done
 
-**The hole under everything:** *Trump v. United States* (2024;
-[Supreme Court](https://www.supremecourt.gov/opinions/23pdf/23-939_e2pg.pdf)) held that a President has absolute
-immunity for "core" constitutional acts, explicitly including directing the Justice Department, and
-presumptive immunity for all other official acts, and barred official acts from being used as
-evidence. A law barring a President from directing prosecutions is likely unenforceable against the
-President personally.
+**The hole under everything:** *Trump v. United States* (2024; [Supreme
+Court](https://www.supremecourt.gov/opinions/23pdf/23-939_e2pg.pdf)) held that a President has
+absolute immunity for "core" constitutional acts, explicitly including directing the Justice
+Department, and presumptive immunity for all other official acts, and barred official acts from
+being used as evidence. A law barring a President from directing prosecutions is likely
+unenforceable against the President personally.
 
-4. **No presidential immunity, in the fourth-branch constitutional amendment.** The fourth branch for
-   justice ([Ch. 3.1](standalone-prosecution-branch.md); [Ch. 17](17-justice.md)) states that the
-   President, Vice President, and all federal officers are not immune from criminal prosecution for
-   acts taken in office, and that official acts may be used as evidence. It folds in the immunity
-   amendment introduced in the House in July 2024
-   ([H.J.Res. 193, 118th Cong.](https://www.govinfo.gov/content/pkg/BILLS-118hjres193ih/html/BILLS-118hjres193ih.htm))
-   and again in July 2025
-   ([House Administration Committee Democrats](https://democrats-cha.house.gov/media/press-releases/top-dem-reintroduces-presidential-accountability-amendment-130-original)).
-5. **A law to go with it: no kings.** Declare by statute that the President has no criminal immunity for
-   federal crimes, and set how such cases are heard (model: the No Kings Act,
-   [S. 4973, 118th Cong.](https://www.govinfo.gov/content/pkg/BILLS-118s4973pcs/html/BILLS-118s4973pcs.htm)). A law alone can't overturn a constitutional ruling; it forces the question and pairs with
-   the constitutional amendment and court reform ([Ch. 31](31-courts.md)).
-6. **Preserve the record now.** Enforce the Presidential Records Act, protect whistleblowers, and direct
-   inspectors general to preserve documents on White House–Justice Department contacts, prosecutions of
-   critics, and pardons.
+4. **No presidential immunity, in the fourth-branch constitutional amendment.** The fourth branch
+   for justice ([Ch. 3.1](standalone-prosecution-branch.md); [Ch. 17](17-justice.md)) states that
+   the President, Vice President, and all federal officers are not immune from criminal prosecution
+   for acts taken in office, and that official acts may be used as evidence. It folds in the
+   immunity amendment introduced in the House in July 2024 ([H.J.Res. 193, 118th
+   Cong.](https://www.govinfo.gov/content/pkg/BILLS-118hjres193ih/html/BILLS-118hjres193ih.htm)) and
+   again in July 2025 ([House Administration Committee
+   Democrats](https://democrats-cha.house.gov/media/press-releases/top-dem-reintroduces-presidential-accountability-amendment-130-original)).
+5. **A law to go with it: no kings.** Declare by statute that the President has no criminal immunity
+   for federal crimes, and set how such cases are heard (model: the No Kings Act, [S. 4973, 118th
+   Cong.](https://www.govinfo.gov/content/pkg/BILLS-118s4973pcs/html/BILLS-118s4973pcs.htm)). A law
+   alone can't overturn a constitutional ruling; it forces the question and pairs with the
+   constitutional amendment and court reform ([Ch. 31](31-courts.md)).
+6. **Preserve the record now.** Enforce the Presidential Records Act, protect whistleblowers, and
+   direct inspectors general to preserve documents on White House–Justice Department contacts,
+   prosecutions of critics, and pardons.
 7. **Stop the clock for officials.** Extend statutes of limitations for federal crimes committed by
-   federal officers, and pause them while the official serves or is protected by the officeholder. This
-   must pass before existing limits run out ([*Stogner v. California*](https://www.law.cornell.edu/supremecourt/text/539/607), 2003, bars
-   reviving expired ones).
-   Most federal crimes have a five-year limit
-   ([18 U.S.C. § 3282](https://www.law.cornell.edu/uscode/text/18/3282)), so 2025 conduct starts
-   running out in 2030. No ex post facto.
+   federal officers, and pause them while the official serves or is protected by the officeholder.
+   This must pass before existing limits run out ([*Stogner v.
+   California*](https://www.law.cornell.edu/supremecourt/text/539/607), 2003, bars reviving expired
+   ones). Most federal crimes have a five-year limit ([18 U.S.C. §
+   3282](https://www.law.cornell.edu/uscode/text/18/3282)), so 2025 conduct starts running out in
+   2030. No ex post facto.
 8. **An independent accountability commission.** Members chosen for their expertise (investigators,
    prosecutors, judges) and recommended by their peers, not by party (THEMES.md #15), with the 9/11
-   Commission's tools: subpoena power and authority to make criminal referrals. Its mandate: use of the
-   Justice Department against critics, and pardons connected to donations or payments.
+   Commission's tools: subpoena power and authority to make criminal referrals. Its mandate: use of
+   the Justice Department against critics, and pardons connected to donations or payments.
 9. **The full-disclosure pardon.** The pardon power stays unlimited in *who* can be pardoned. A
    pardon is valid only if, within 60 days, the person who accepts it gives a full, sworn, public
    account of the crimes it covers and **everyone involved** in them. Leave anything out, or answer
    "I do not recall," and the pardon is void and the case goes to court
    ([Ch. 3.1](standalone-prosecution-branch.md), Section 5). State crimes can't be pardoned by a
    President, so state attorneys general are an independent path.
-10. **Supreme Court accountability, aimed at conduct, not rulings.** The Justices follow the same ethics
-    law as every other public servant, with mandatory recusal: no special code for Justices or for
-    janitors ([Ch. 31](31-courts.md), item 12). Willful violations of the disclosure rules for gifts
-    and travel are referred for prosecution. Impeachment where conduct warrants it. Rulings are
-    answered by law and court reform ([Ch. 31](31-courts.md)).
+10. **Supreme Court accountability, aimed at conduct, not rulings.** The Justices follow the same
+    ethics law as every other public servant, with mandatory recusal: no special code for Justices
+    or for janitors ([Ch. 31](31-courts.md), item 12). Willful violations of the disclosure rules
+    for gifts and travel are referred for prosecution. Impeachment where conduct warrants it.
+    Rulings are answered by law and court reform ([Ch. 31](31-courts.md)).
 
 ### C. Repair the holes (structural fixes)
 
 **Hole 1: Emergency powers with no end.** A President can declare a national emergency for almost
-anything and keep it for years. As of Dec. 3, 2026, 51 are in force, the oldest from 1979
-([Brennan Center](https://www.brennancenter.org/our-work/research-reports/declared-national-emergencies-under-national-emergencies-act)). In 2025 a
-declared emergency was used to tax imports, a power the Constitution gives Congress, until the
-Supreme Court struck the tariffs down on Feb. 20, 2026 ([Ch. 26](26-trade.md)).
+anything and keep it for years. As of Dec. 3, 2026, 51 are in force, the oldest from 1979 ([Brennan
+Center](https://www.brennancenter.org/our-work/research-reports/declared-national-emergencies-under-national-emergencies-act)).
+In 2025 a declared emergency was used to tax imports, a power the Constitution gives Congress, until
+the Supreme Court struck the tariffs down on Feb. 20, 2026 ([Ch. 26](26-trade.md)).
 
-11. **Emergencies end when Congress can act.** A national emergency declaration expires after 30 days
-    unless Congress votes to extend it. No emergency may be used for powers the Constitution gives
-    Congress: taxes and tariffs, spending, or war. Each declaration states the threat, the powers
-    used, and why Congress can't act in time (model: the ARTICLE ONE Act,
-    [H.R. 3988, 118th Cong.](https://www.govinfo.gov/content/pkg/BILLS-118hr3988rh/html/BILLS-118hr3988rh.htm),
-        under which an emergency lapses after 30 days without Congress's approval). That bill exempts
+11. **Emergencies end when Congress can act.** A national emergency declaration expires after 30
+    days unless Congress votes to extend it. No emergency may be used for powers the Constitution
+    gives Congress: taxes and tariffs, spending, or war. Each declaration states the threat, the
+    powers used, and why Congress can't act in time (model: the ARTICLE ONE Act, [H.R. 3988, 118th
+    Cong.](https://www.govinfo.gov/content/pkg/BILLS-118hr3988rh/html/BILLS-118hr3988rh.htm), under
+    which an emergency lapses after 30 days without Congress's approval). That bill exempts
     sanctions; ours covers them too, once Congress has had its set time (item 2).
     - *Tension, not silence.* If Congress passes its own answer within the 30 days and the President
-      vetoes it, the temporary measures stand while the two branches work it out. That tension is how
-      the system is supposed to work. What isn't is silence. The emergency declared when Iran took
-      American embassy staff hostage in 1979 is in its fifth decade, and until 2023 Congress had never
-      even tried to end an emergency of its kind
+      vetoes it, the temporary measures stand while the two branches work it out. That tension is
+      how the system is supposed to work. What isn't is silence. The emergency declared when Iran
+      took American embassy staff hostage in 1979 is in its fifth decade, and until 2023 Congress
+      had never even tried to end an emergency of its kind
       ([CRS](https://www.everycrsreport.com/reports/R45618.html)). That's a black eye for every
       President and every Congress since, and a silly way to run a country.
 
 **Hole 2: Wars without a vote.** The War Powers Resolution has failed for fifty years
 ([Ch. 4](04-defense.md)).
 
-12. **Congress chooses the wars** ([Ch. 4](04-defense.md), item 11). Hostilities end automatically
+12. **Congress chooses the wars** ([Ch. 4](04-defense.md), item 10). Hostilities end automatically
     after 20 days unless Congress authorizes them, and funding is cut off for wars Congress hasn't
-    voted for. The President keeps the power to repel a sudden attack, the emergency the founders meant.
+    voted for. The President keeps the power to repel a sudden attack, the emergency the founders
+    meant.
 
 **Hole 3: The Justice Department can be aimed by the President.**
 
 13. **Justice Department independence, by law.** The contacts policy in statute; every White
     House–Justice Department contact on a specific matter logged and reported to the Judiciary
     Committees and the inspector general; no President or staff may direct an investigation or
-    prosecution of a named person (model: the Protecting Our Democracy Act,
-    [S. 2838, 119th Cong.](https://www.govinfo.gov/app/details/BILLS-119s2838is), whose Attorney General
-    keeps a log of White House contacts and shares it with the inspector general, who reports improper
-    ones to the Judiciary Committees;
-    [Senate sponsor outline](https://www.schiff.senate.gov/wp-content/uploads/2025/09/PODA-119th-Outline.pdf)). The lasting fix is the fourth branch
-    ([Ch. 3.1](standalone-prosecution-branch.md)).
-14. **No acting officials around the law.** Close the loopholes that let a President install unconfirmed
-    "acting" or "interim" officials indefinitely, including U.S. Attorneys; actions taken by unlawfully
-    serving officials are void. The 2025 indictments of critics were thrown out for exactly this reason.
+    prosecution of a named person (model: the Protecting Our Democracy Act, [S. 2838, 119th
+    Cong.](https://www.govinfo.gov/app/details/BILLS-119s2838is), whose Attorney General keeps a log
+    of White House contacts and shares it with the inspector general, who reports improper ones to
+    the Judiciary Committees; [Senate sponsor
+    outline](https://www.schiff.senate.gov/wp-content/uploads/2025/09/PODA-119th-Outline.pdf)). The
+    lasting fix is the fourth branch ([Ch. 3.1](standalone-prosecution-branch.md)).
+14. **No acting officials around the law.** Close the loopholes that let a President install
+    unconfirmed "acting" or "interim" officials indefinitely, including U.S. Attorneys; actions
+    taken by unlawfully serving officials are void. The 2025 indictments of critics were thrown out
+    for exactly this reason.
 
 **Hole 4: The President's business and the public's business mix.**
 
 15. **The President works for the public.** Federal conflict-of-interest law applies to the
     President and Vice President: a blind trust or divestment, public tax returns, and no crypto
-    coins of their own or individual stocks for them or their families
-    ([Ch. 27](27-financial-regulators.md), item 12). The emoluments clauses get an enforcement
-    mechanism, with standing for Congress. A payment to the President's family, library, or
-    businesses by anyone with a matter before the government is a bribe ([Ch. 28](28-fcc.md), item 8;
-    [Ch. 29](29-fec.md), item 10).
+    coins of their own or individual stocks for them or their families ([Ch.
+    27](27-financial-regulators.md), item 12). The emoluments clauses get an enforcement mechanism,
+    with standing for Congress. A payment to the President's family, library, or businesses by
+    anyone with a matter before the government is a bribe ([Ch. 28](28-fcc.md), item 8; [Ch.
+    29](29-fec.md), item 10).
 
 **Hole 5: Loyalists, not experts, run the agencies.**
 
@@ -277,27 +283,28 @@ Supreme Court struck the tariffs down on Feb. 20, 2026 ([Ch. 26](26-trade.md)).
     Congress sets, converting many to career positions, so the agencies that serve families are run
     by people who know the work ([Ch. 3](03-central-personnel-agencies.md)). In Jan. 2026, about
     2,570 Schedule C and noncareer senior appointees were serving, roughly 1,000 more than at the
-    same point in the 2017–2021 term
-    ([Government Executive](https://www.govexec.com/management/2026/03/number-political-appointees-surge-and-career-ses-ranks-shrink-one-nonprofit-warns-institutional-consequences/412496)).
-    - *We walked away from this system for a reason.* Under the "spoils system," government jobs were
-      the reward for political support, and the people who held them were made to spend ever more
-      time and money on politics. In 1881 President James A. Garfield was assassinated by a
-      disappointed job seeker. Two years later Congress passed the Pendleton Act: federal jobs filled
-      on merit, by competitive exam; no firing or demotion for political reasons; and no one required
-      to give political service or money
-      ([National Archives](https://www.archives.gov/milestone-documents/pendleton-act)).
+    same point in the 2017–2021 term ([Government
+    Executive](https://www.govexec.com/management/2026/03/number-political-appointees-surge-and-career-ses-ranks-shrink-one-nonprofit-warns-institutional-consequences/412496)).
+    - *We walked away from this system for a reason.* Under the "spoils system," government jobs
+      were the reward for political support, and the people who held them were made to spend ever
+      more time and money on politics. In 1881 President James A. Garfield was assassinated by a
+      disappointed job seeker. Two years later Congress passed the Pendleton Act: federal jobs
+      filled on merit, by competitive exam; no firing or demotion for political reasons; and no one
+      required to give political service or money ([National
+      Archives](https://www.archives.gov/milestone-documents/pendleton-act)).
 
-**Hole 6: A legal memo can be used to overrule the law.** In 2025–26 executive orders and in-house legal
-opinions were used to set aside written law: tariffs Congress never voted, money withheld after GAO said
-release it, commissioners fired despite the law protecting them.
+**Hole 6: A legal memo can be used to overrule the law.** In 2025–26 executive orders and in-house
+legal opinions were used to set aside written law: tariffs Congress never voted, money withheld
+after GAO said release it, commissioners fired despite the law protecting them.
 
 17. **The written law wins** (THEMES.md #17). No executive order or direction overrules a statute.
     Settled law is settled: a President who wants it changed takes it to Congress. When the law is
     enforced, an executive order, an in-house legal opinion, or an agency memo that contradicts the
     written law or a settled ruling is no defense.
-    - *Legal questions to plan for:* Anyone charged keeps the right to argue the law in court; what goes
-      away is the shield of a memo written to reach a chosen result. An official facing a genuinely open
-      question can ask a court or GAO first and is protected for following the answer. Prospective only.
+    - *Legal questions to plan for:* Anyone charged keeps the right to argue the law in court; what
+      goes away is the shield of a memo written to reach a chosen result. An official facing a
+      genuinely open question can ask a court or GAO first and is protected for following the
+      answer. Prospective only.
 
 ### D. Guard rails (legislation)
 
@@ -320,11 +327,11 @@ threats, and gives back power when the emergency is over.** The Presidential Pow
 measures it every year (item 5).
 
 > **The story: the man who gave power back.** In 1783, with the war won and an army that would have
-> followed him anywhere, George Washington resigned his commission to Congress and went home. Told he
-> might do it, King George III is said to have answered that if he did, he would be the greatest man in
-> the world. The story comes secondhand, from the painter Benjamin West, and another telling has the
-> King calling him "the greatest character of the age"
-> ([Library of Congress](https://blogs.loc.gov/manuscripts/2022/12/george-washington-the-greatest-man-in-the-world/)).
+> followed him anywhere, George Washington resigned his commission to Congress and went home. Told
+> he might do it, King George III is said to have answered that if he did, he would be the greatest
+> man in the world. The story comes secondhand, from the painter Benjamin West, and another telling
+> has the King calling him "the greatest character of the age" ([Library of
+> Congress](https://blogs.loc.gov/manuscripts/2022/12/george-washington-the-greatest-man-in-the-world/)).
 > Thirteen years later he did it again, stepping down after two terms when he could have stayed for
 > life. The presidency was built by a man who knew when to hand power back.
 
@@ -338,8 +345,8 @@ measures it every year (item 5).
 
 #### E1. Under the law
 
-1. **No immunity, no prosecutions of critics, and pardons that expose instead of hide** (B; Hole 3); the
-   written law wins over any order or memo (Hole 6).
+1. **No immunity, no prosecutions of critics, and pardons that expose instead of hide** (B; Hole 3);
+   the written law wins over any order or memo (Hole 6).
 
 #### E2. Power where it belongs
 
